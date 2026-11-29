@@ -13,17 +13,26 @@ describe("scanForSensitiveData", () => {
     expect(r.findings.join(" ")).toContain("10-digit");
   });
 
-  it("blocks PHI keywords", () => {
+  it("warns, without blocking, on health terms", () => {
     for (const w of ["medical", "Diagnosis", "hospital", "prescription"]) {
-      expect(scanForSensitiveData(`question about ${w} rules`).blocked).toBe(true);
+      const r = scanForSensitiveData(`question about ${w} rules`);
+      expect(r.blocked).toBe(false);
+      expect(r.warn).toBe(true);
+      expect(r.message).toContain("Press Ask again");
     }
+  });
+
+  it("blocks an ID even when a health term is present", () => {
+    const r = scanForSensitiveData("medical record for 123-45-6789");
+    expect(r.blocked).toBe(true);
+    expect(r.warn).toBe(false);
   });
 
   it("allows ordinary admin questions", () => {
     const r = scanForSensitiveData(
       "How many days of leave do Reserve Marines earn on ADT orders?"
     );
-    expect(r).toEqual({ blocked: false, findings: [], message: "" });
+    expect(r).toEqual({ blocked: false, warn: false, findings: [], message: "" });
   });
 
   it("says why it blocked and cites the MARADMIN", () => {

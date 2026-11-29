@@ -47,6 +47,7 @@ function AskForm() {
   const [busy, setBusy] = React.useState(false);
   const [error, setError] = React.useState("");
   const [answer, setAnswer] = React.useState<Answer | null>(null);
+  const [confirmedQuestion, setConfirmedQuestion] = React.useState<string | null>(null);
 
   const saveKey = async () => {
     const k = keyInput.trim();
@@ -78,9 +79,17 @@ function AskForm() {
     if (!q || !key) return;
     const scan = scanForSensitiveData(q);
     if (scan.blocked) {
+      setConfirmedQuestion(null);
       setError(scan.message);
       return;
     }
+    // A health term asks once. A second press on the same text sends it.
+    if (scan.warn && confirmedQuestion !== q) {
+      setConfirmedQuestion(q);
+      setError(scan.message);
+      return;
+    }
+    setConfirmedQuestion(null);
     setBusy(true);
     setError("");
     setAnswer(null);

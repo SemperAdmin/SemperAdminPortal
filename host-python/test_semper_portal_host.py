@@ -352,6 +352,22 @@ class HostTests(unittest.TestCase):
         self.assertEqual(r.status, 200)
         self.assertEqual(len(b.hits), 1)
 
+    def test_rebound_host_name_refused(self):
+        # DNS rebinding: another site's name pointed at 127.0.0.1 arrives with
+        # that name in Host and its own origin's Sec-Fetch-Site "same-origin".
+        b = self.backend(lambda s, body: reply(s, 200, b"{}"))
+        srv = self.host("none", b.port)
+        port = srv.server_address[1]
+        for method, path, body in (("POST", "/api/v1/chat/completions", b"{}"),
+                                   ("GET", "/api/v1/models", None),
+                                   ("GET", "/", None)):
+            r, _ = call(srv, method, path, body, {"Host": "evil.example:%d" % port,
+                                                  "Sec-Fetch-Site": "same-origin"})
+            self.assertEqual(r.status, 421, method + " " + path)
+        r, _ = call(srv, "GET", "/api/v1/models", None, {"Host": "localhost:%d" % port})
+        self.assertEqual(r.status, 421)
+        self.assertEqual(b.hits, [], "a rebound request reached the gateway")
+
     def test_same_origin_passes(self):
         b = self.backend(lambda s, body: reply(s, 200, b"{}", [("Content-Type", "application/json")]))
         srv = self.host("none", b.port)

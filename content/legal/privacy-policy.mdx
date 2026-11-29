@@ -1,7 +1,7 @@
 ---
 title: Privacy Policy
 slug: privacy-policy
-summary: How Semper Admin Portal collects, stores, and protects data. Your browser stores role preference, viewing history, checklist progress, and a session log. The hosting platforms keep standard access logs. No third-party tracking.
+summary: How Semper Admin Portal collects, stores, and protects data. Your browser stores role preference, viewing history, checklist progress, and a session log. The hosting platforms keep standard access logs. No third-party tracking. Opt-in Ask the Portal sends your question to GenAI.mil through a helper on your computer.
 type: terms
 roles: [marine, leader, commander, admin]
 lastVerified: "2026-06-02"
@@ -14,7 +14,7 @@ source:
 
 ### You Control All Data Storage
 
-This site stores data exclusively in your browser's local storage. You control what is stored and can delete it at any time. No data travels to a backend server or external service.
+This site stores data exclusively in your browser's local storage. You control what is stored and delete it at any time. No data travels to a backend server or external service, with one opt-in exception, Ask the Portal, described below.
 
 ### Data Stored in Your Browser
 
@@ -32,6 +32,15 @@ None of these values contain personal information. Your role selection is a cate
 ### Data You Voluntarily Enter in Tools
 
 Some tools on this site (PDF Letter Builder, Naval Letter Builder) accept text input. This data stays entirely in your browser. It does not reach our servers or any external service. When you export a PDF or DOCX file, the file is generated locally and downloaded to your computer. We never see the data you entered.
+
+### Ask the Portal (GenAI.mil)
+
+Ask the Portal is off unless you start it. It works only from a helper program you run on your own computer, at `http://127.0.0.1:8766`. When you press Ask, the page sends your question, excerpts from the matching Portal pages, and your GenAI.mil key to the helper. The helper forwards them to GenAI.mil and returns the answer.
+
+- Your key stays in page memory. The page never writes it to browser storage. Reloading the page clears it.
+- The helper stores nothing and logs no question, answer, or key.
+- GenAI.mil processes the question under its own terms. GenAI.mil is approved for CUI, not PII or PHI (MARADMIN 018/26). Do not enter names, SSNs, EDIPIs, or health details. The page blocks questions holding a number shaped like an SSN or EDIPI.
+- The cloud.gov and GitHub Pages copies of this site never contact GenAI.mil.
 
 ## Third-Party Data Processing
 

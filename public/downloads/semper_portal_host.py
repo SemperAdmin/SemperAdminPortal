@@ -485,7 +485,18 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
     # ---- routing
 
+    def _host_ok(self) -> bool:
+        # DNS rebinding guard. A page on another site whose name is rebound to
+        # 127.0.0.1 reaches this port with its own name in Host. Only the
+        # address this host opened in the browser is served.
+        if self.headers.get("Host") == self.server.origin[len("http://"):]:
+            return True
+        self._write_err(421, "Open this page at %s." % self.server.origin)
+        return False
+
     def do_GET(self):
+        if not self._host_ok():
+            return
         if self._is_api():
             return self._api()
         if self.server.webroot:
@@ -493,6 +504,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         return self._mirror(head=False)
 
     def do_HEAD(self):
+        if not self._host_ok():
+            return
         if self._is_api():
             return self._write_err(405, "Use GET or POST on API paths.")
         if self.server.webroot:
@@ -500,6 +513,8 @@ class Handler(http.server.SimpleHTTPRequestHandler):
         return self._mirror(head=True)
 
     def do_POST(self):
+        if not self._host_ok():
+            return
         if self._is_api():
             return self._api()
         return self._write_err(405, "Only the API paths accept POST.")
