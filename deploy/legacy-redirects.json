@@ -4,6 +4,11 @@
   "minClients": 2,
   "redirects": [
     {
+      "from": "/ask/",
+      "to": "/gunnybot/",
+      "rule": "manual"
+    },
+    {
       "from": "/admin/i-and-i/accession/1/",
       "to": "/admin/i-and-i/accession/",
       "rule": "ancestor"

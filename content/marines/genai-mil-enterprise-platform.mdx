@@ -1,9 +1,9 @@
 ---
 title: "GenAI.mil Enterprise Platform"
 slug: "genai-mil-enterprise-platform"
-summary: "Plain-language walkthrough of the GenAI.mil enterprise generative SI platform. Per MARADMIN 018/26 (signed 21 January 2026, supersedes MARADMIN 496/24). Department of War (DoW) fielded GenAI.mil as the enterprise platform. Authorized for ALL Marines, civilians, and contractors using government-furnished equipment. Approved for Controlled Unclassified Information (CUI) ONLY. NOT approved for PII, PHI, or classified information. Login at https://genai.mil. NIPRGPT is sunsetting. Per MARADMIN 018/26."
+summary: "GenAI.mil is the Marine Corps enterprise generative SI platform. The current authorization covers CUI and 36 PII categories. It bars PHI and classified information. It supersedes MARADMIN 018/26 on data types."
 roles: ["marine", "leader", "commander", "admin"]
-lastVerified: "2026-05-15"
+lastVerified: "2026-11-29"
 topic: "genai-mil-enterprise-platform"
 sourcePolicy: "MARADMIN 018/26"
 sourceChapter: "Enterprise GenAI"
@@ -15,6 +15,7 @@ references:
   - "DoN Guidance on Use of GenAI and LLM - 6 September 2023"
   - "MCO 5231.4 (Marine Corps Data and Artificial Intelligence)"
   - "MARADMIN 496/24"
+  - "GenAI.mil Platform Data-Handling Authorization, as provided by the Portal SME - 29 November 2026"
   - "MARADMIN 325/26 (Enterprise AI, Data, and Software Information Resource Manual) - 21 July 2026"
 source:
   title: "MARADMIN 018/26 - Enterprise Generative Artificial Intelligence Availability and Governance"
@@ -28,14 +29,14 @@ Per MARADMIN 521/26<Citation source="MARADMIN 521/26" />, the Marine Corps uses 
 
 ## Start Here If You Are New to GenAI.mil
 
-GENAI.MIL is the Marine Corps ENTERPRISE GENERATIVE SI PLATFORM. Per MARADMIN 018/26 (signed 21 January 2026 by Lieutenant General M. G. Carter, DC I, supersedes MARADMIN 496/24). The Department of War (DoW) fielded GenAI.mil as the enterprise platform. The Marine Corps consolidates all duplicative, general-purpose GenAI usage onto GenAI.mil to optimize resources and standardize user experience. AUTHORIZED FOR ALL Marines, civilians, and contractors using GOVERNMENT-FURNISHED EQUIPMENT. APPROVED for processing CONTROLLED UNCLASSIFIED INFORMATION (CUI). NOT APPROVED for Personally Identifiable Information (PII), Protected Health Information (PHI), or CLASSIFIED information. Login at https://genai.mil. NIPRGPT is sunsetting and will no longer be available. Other authorized GenAI platforms (CamoGPT and others) that meet government system requirements continue to be authorized for their approved purpose. Per MARADMIN 018/26.
+GENAI.MIL is the Marine Corps ENTERPRISE GENERATIVE SI PLATFORM. Per MARADMIN 018/26 (signed 21 January 2026 by Lieutenant General M. G. Carter, DC I, supersedes MARADMIN 496/24). The Department of War (DoW) fielded GenAI.mil as the enterprise platform. The Marine Corps consolidates all duplicative, general-purpose GenAI usage onto GenAI.mil to optimize resources and standardize user experience. AUTHORIZED FOR ALL Marines, civilians, and contractors using GOVERNMENT-FURNISHED EQUIPMENT. AUTHORIZED to process CONTROLLED UNCLASSIFIED INFORMATION (CUI) and 36 categories of Personally Identifiable Information (PII). NOT AUTHORIZED for Protected Health Information (PHI) or CLASSIFIED information. The current GenAI.mil authorization supersedes MARADMIN 018/26 on data types. Login at https://genai.mil. NIPRGPT is sunsetting and will no longer be available. Other authorized GenAI platforms (CamoGPT and others) that meet government system requirements continue to be authorized for their approved purpose. Per MARADMIN 018/26.
 
 This page walks you through GenAI.mil from your seat as a Marine. By the end you will know.
 
 - What GenAI.mil is and where it sits
 - Authorization scope (who can use it)
-- Approved data types (CUI only)
-- Prohibited data types (PII, PHI, classified)
+- Authorized data types (CUI and 36 PII categories)
+- Prohibited data types (PHI, classified)
 - Current capabilities
 - Future capabilities (higher classification, Marine Corps data, agentic SI, API access)
 - Login and support
@@ -43,7 +44,7 @@ This page walks you through GenAI.mil from your seat as a Marine. By the end you
 - NIPRGPT sunsetting
 - CamoGPT and other authorized systems
 
-Every fact on this page comes from MARADMIN 018/26, MARADMIN 056/25, DoD Interim Guidance on Use of Generative AI (15 October 2023), DoN Guidance on Use of GenAI and LLM (6 September 2023), and MCO 5231.4.
+Every fact on this page comes from MARADMIN 018/26, the GenAI.mil Platform Data-Handling Authorization<Citation source="GenAI.mil Data Handling Authorization" /> (for data types), MARADMIN 056/25, DoD Interim Guidance on Use of Generative AI (15 October 2023), DoN Guidance on Use of GenAI and LLM (6 September 2023), and MCO 5231.4.
 
 ## What GenAI.mil Is
 
@@ -76,26 +77,65 @@ GenAI.mil is authorized for immediate use by.
 
 USE ONLY ON GOVERNMENT-FURNISHED EQUIPMENT. Personal devices are NOT authorized for GenAI.mil access.
 
-## Approved Data Types
+## Authorized Data Types
 
-GenAI.mil is APPROVED for processing Controlled Unclassified Information (CUI). CUI includes the broad category of information that requires safeguarding but is not classified.
+The current GenAI.mil authorization sets which data types the platform processes. It supersedes MARADMIN 018/26 on data types. The Portal SME provided it on 29 November 2026.
+
+### What MARADMIN 018/26 Said
+
+Per MARADMIN 018/26 paragraph 3.a, GenAI.mil was approved for Controlled Unclassified Information (CUI) only. The MARADMIN barred Personally Identifiable Information (PII), Protected Health Information (PHI), and classified information.
+
+### What the Current Authorization Says
+
+GenAI.mil is authorized to process CUI and the following PII categories.
+
+- Biometrics.
+- Birth Date.
+- Child Information.
+- Citizenship.
+- Disability Information.
+- DoD ID Number.
+- Driver's License.
+- Education Information.
+- Emergency Contact.
+- Employment Information.
+- Financial Information.
+- Home/Cell Phone.
+- Law Enforcement Information.
+- Legal Status.
+- Mailing/Home Address.
+- Marital Status.
+- Medical Information.
+- Military Records.
+- Mother's Middle/Maiden Name.
+- Name(s).
+- Official Duty Address.
+- Official Duty Telephone.
+- Other ID Number.
+- Passport Information.
+- Personal E-mail Address.
+- Photo.
+- Place of Birth.
+- Position/Title.
+- Race/Ethnicity.
+- Rank/Grade.
+- Records.
+- Religious Preference.
+- Security Information.
+- Sex.
+- Social Security Number.
+- Work E-mail Address.
 
 ### What This Means In Practice
 
-- Not all administrative work, planning, analysis, or drafting is CUI.
-- Check the CUI marking on the source material.
+- Not all administrative work, planning, analysis, or drafting is CUI. Check the CUI marking on the source material.
+- Submit PII only when the category appears in the list above.
+- Submit only the PII the task needs.
+- Medical Information appears in the PII list. Protected Health Information (PHI) stays prohibited, so keep medical records and healthcare data out of GenAI.mil.
 
 ## Prohibited Data Types
 
-GenAI.mil is NOT APPROVED for handling.
-
-### Personally Identifiable Information (PII)
-
-- Social Security numbers.
-- Date of birth.
-- Home address.
-- Personal email and phone.
-- Other identifying information.
+GenAI.mil is NOT AUTHORIZED for handling.
 
 ### Protected Health Information (PHI)
 
@@ -113,7 +153,7 @@ GenAI.mil is NOT APPROVED for handling.
 
 ### Consequence of Misuse
 
-Submitting PII, PHI, or classified information to GenAI.mil is a security violation and may result in administrative or disciplinary action.
+Submitting PHI or classified information to GenAI.mil is a security violation and leads to administrative or disciplinary action.
 
 ## Current Capabilities
 
@@ -251,9 +291,9 @@ GenAI.mil supports a wide range of work. Examples.
 
 ### Submitting Prohibited Data
 
-The most serious error. Submitting PII, PHI, or classified information violates platform terms and may have security consequences.
+The most serious error. Submitting PHI or classified information violates platform terms and carries security consequences.
 
-Mitigation. Before uploading or pasting, check that the information is CUI or below. When in doubt, do not submit.
+Mitigation. Before uploading or pasting, check that the information is CUI or an authorized PII category, and that it holds no PHI. When in doubt, do not submit.
 
 ### Failing to Verify Output
 
@@ -283,10 +323,10 @@ DoD CUI policy, DoDI 5200.48<Citation source="DoDI 5200.48" />, bars CUI from co
 
 ## Quick Reference
 
-- Authority. MARADMIN 018/26.
+- Authority. MARADMIN 018/26 and the GenAI.mil Platform Data-Handling Authorization (data types).
 - URL. https://genai.mil.
-- Authorized for. CUI only.
-- Prohibited for. PII, PHI, classified.
+- Authorized for. CUI and 36 PII categories.
+- Prohibited for. PHI, classified.
 - Equipment. Government-furnished only.
 - Users. Marines, DoD civilians, contractors.
 - Help desk. osw.genai@mail.mil.

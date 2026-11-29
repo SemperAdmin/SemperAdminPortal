@@ -8,5 +8,5 @@ module.exports = {
   generateRobotsTxt: true,
   outDir: "out",
   trailingSlash: true,
-  exclude: ["/404"],
+  exclude: ["/404", "/ask", "/ask/"],
 };

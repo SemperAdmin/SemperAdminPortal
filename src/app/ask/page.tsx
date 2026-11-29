@@ -1,24 +1,28 @@
 import type { Metadata } from "next";
-import { AskPortal } from "@/components/domain/ask-portal";
-import { PageHeader } from "@/components/domain/page-header";
-import { StatusPill } from "@/components/ui/status-pill";
+import Link from "next/link";
+
+// Ask GunnyBot moved to /gunnybot/. A static export emits no HTTP redirects,
+// so GitHub Pages gets this stub with a meta refresh. Cloud.gov redirects at
+// nginx (deploy/legacy-redirects.json) and drops this page from its export.
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
 export const metadata: Metadata = {
-  title: "Ask GunnyBot",
-  description:
-    "Ask a question and get an answer built only from Portal pages, with citations. Uses GenAI.mil through a local helper.",
+  title: "Ask GunnyBot has moved",
+  robots: { index: false, follow: true },
 };
 
-export default function AskPage() {
+export default function AskMovedPage() {
   return (
-    <div className="mx-auto max-w-3xl">
-      <PageHeader
-        eyebrow="Reference"
-        tags={<StatusPill status="info" label="GenAI.mil" />}
-        title="ASK THE PORTAL"
-        summary="Get an answer drawn only from Portal pages, with each claim cited. If the Portal does not cover your question, you get that answer instead."
-      />
-      <AskPortal />
+    <div className="mx-auto max-w-3xl space-y-4">
+      <meta httpEquiv="refresh" content={`0;url=${BASE_PATH}/gunnybot/`} />
+      <h1 className="text-[28px] font-bold">Ask GunnyBot has moved</h1>
+      <p>
+        You are being sent to the new page. If nothing happens, open{" "}
+        <Link href="/gunnybot/" className="underline">
+          Ask GunnyBot
+        </Link>
+        .
+      </p>
     </div>
   );
 }

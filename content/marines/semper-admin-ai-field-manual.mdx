@@ -3,7 +3,7 @@ title: "Semper Admin AI Field Manual"
 slug: "semper-admin-ai-field-manual"
 summary: "The Semper Admin AI Field Manual v3.0. 100 prompts across 10 categories. 53 pages. The operational SI prompt standard for United States Marine Corps administration. Built by Marines for Marines under the Semper Admin project at github.com/semperadmin. Five pillars: Accuracy over Speed, Verification before Submission, Accountability Stays with the Marine, Designed for the Fight, Open and Improving. CUI ceiling. Use only on DoD-authorized secured LLM systems with current ATO. Per NAVMC 5239.1, MARADMIN 018/26, EO 13556, and 32 CFR Part 2002."
 roles: ["marine", "leader", "commander", "admin"]
-lastVerified: "2026-05-15"
+lastVerified: "2026-11-29"
 topic: "semper-admin-ai-field-manual"
 sourcePolicy: "NAVMC 5239.1"
 sourceChapter: "AI Prompt Standard"
@@ -166,14 +166,14 @@ The Field Manual enforces a clear classification framework per EO 13556, 32 CFR 
 ### CUI
 
 - System required. DoD-authorized secured LLM ONLY. Verify ATO before use.
-- Example content. NJP packages, separation actions, legal proceedings. Per MARADMIN 018/26<Citation source="MARADMIN 018/26" /> paragraph 3.a, GenAI.mil is approved for CUI but not for PII or PHI. Keep pay records and medical information out of the platform.
+- Example content. NJP packages, separation actions, legal proceedings. MARADMIN 018/26<Citation source="MARADMIN 018/26" /> paragraph 3.a approved GenAI.mil for CUI only. The current GenAI.mil authorization<Citation source="GenAI.mil Data Handling Authorization" /> supersedes it on data types. GenAI.mil is authorized for CUI and 36 PII categories, including financial information and military records. It is not authorized for PHI. Keep medical records and healthcare data out of the platform.
 - Handling controls. Banner mark all outputs. Destroy per CUI Registry. Log all access.
 
 ### Non-Negotiable Rules
 
 1. System Authorization. Verify your LLM system holds an ATO for CUI before processing any CUI-tagged prompt.
 2. No Classified Input. No prompt in the library handles SECRET or above. If your input is classified, stop.
-3. PII Stays Out. Per MARADMIN 018/26 paragraph 3.a, the platform is not approved for PII or PHI. Leave PII as [PLACEHOLDER] variables and fill them only after the output leaves the platform.
+3. PHI Stays Out. The current GenAI.mil authorization<Citation source="GenAI.mil Data Handling Authorization" /> covers CUI and 36 PII categories. It does not cover PHI. Keep PHI out of every prompt. Send only the PII the task needs. Leave the rest as [PLACEHOLDER] variables.
 4. Mark All Outputs. Any output from a CUI or FOUO prompt must be banner-marked before saving or transmitting.
 5. Destruction Required. CUI outputs must be destroyed per CUI Registry requirements. Log the destruction.
 
@@ -228,7 +228,7 @@ Read the prompt body before filling variables. Confirm the output is what you ne
 
 ### Step 3. Fill Your Placeholders
 
-Replace every non-PII [PLACEHOLDER] with your real value before sending. Fill PII placeholders only after the output leaves the platform, in a secure document. Never leave a bracket unfilled in the final product. Be specific.
+Replace every non-PII [PLACEHOLDER] with your real value before sending. Fill any placeholder you left for PII or PHI after the output leaves the platform, in a secure document. Never leave a bracket unfilled in the final product. Be specific.
 
 ### Step 4. Attach a Persona Card (Optional)
 
