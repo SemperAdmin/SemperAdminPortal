@@ -1,54 +1,48 @@
 /**
- * Outbound screen for the question text. GenAI.mil is authorized for CUI and
- * for PII, including names, SSNs and DoD ID numbers. It is not authorized for
- * PHI. Heuristic, not a guarantee. It reads the user's text only, never the
- * Portal excerpts.
+ * Pre-send screen, matching SemperScribe's GunnyBot (src/lib/gunnybot/redaction.ts
+ * and security-utils.ts). Scope is deliberately narrow: high-confidence
+ * structured identifiers only, meaning an SSN (separated, or nine bare digits)
+ * and a 10-digit EDIPI. A finding does not block. The user acknowledges it and
+ * chooses: edit the text, or press Ask again to send anyway.
  *
- * Nothing is blocked outright. A health term asks the user once to confirm
- * the question holds no protected health information, then sends on the
- * second press. Questions about medical separation or health-record policy
- * are fine.
+ * No health-keyword check. SemperScribe dropped it because bare substrings
+ * (Branch Health Clinic, medical readiness, hospitality) tripped constantly.
+ * It reads the user's text only, never the Portal excerpts.
  */
 
-export const PHI_RULE =
+export const DATA_RULE =
   "GenAI.mil is authorized for CUI and PII, including names, SSNs and DoD ID numbers. It is not authorized for PHI.";
 
-export const PHI_KEYWORDS = [
-  "medical",
-  "health",
-  "diagnosis",
-  "prognosis",
-  "treatment",
-  "clinic",
-  "hospital",
-  "patient",
-  "medication",
-  "prescription",
-  "surgery",
-] as const;
+const SSN = /\b\d{3}[-\s]\d{2}[-\s]\d{4}\b/;
+// Nine digits with no digit on either side, so a 10-digit EDIPI or a longer
+// number never trips it. Lower confidence, reported under its own label.
+const SSN_UNSEPARATED = /(?<!\d)\d{9}(?!\d)/;
+const EDIPI = /\b\d{10}\b/;
 
 export interface PiiScanResult {
+  /** Always false. Findings ask, never block. Kept so callers need no change. */
   blocked: boolean;
+  /** True when the user must acknowledge before the text is sent. */
   warn: boolean;
   findings: string[];
   message: string;
 }
 
 export function scanForSensitiveData(text: string): PiiScanResult {
-  const lower = text.toLowerCase();
-  const terms = PHI_KEYWORDS.filter((kw) => lower.includes(kw)).map((kw) => `the health term "${kw}"`);
-  if (terms.length > 0) {
-    return {
-      blocked: false,
-      warn: true,
-      findings: terms,
-      message:
-        "Your question contains " +
-        terms.join(", ") +
-        ". " +
-        PHI_RULE +
-        " Make sure it holds no protected health information, such as a person's diagnosis or treatment record. Press Ask again to send it.",
-    };
-  }
-  return { blocked: false, warn: false, findings: [], message: "" };
+  const findings: string[] = [];
+  if (SSN.test(text)) findings.push("Possible SSN detected");
+  if (SSN_UNSEPARATED.test(text)) findings.push("Possible SSN (nine digits, unseparated)");
+  if (EDIPI.test(text)) findings.push("Possible EDIPI detected");
+  if (findings.length === 0) return { blocked: false, warn: false, findings, message: "" };
+  return {
+    blocked: false,
+    warn: true,
+    findings,
+    message:
+      "Sensitive identifier detected: " +
+      findings.join(", ") +
+      ". Sending it transmits it out of your browser to GenAI.mil under your key. You are responsible for what you submit. " +
+      "This check looks only for SSN and EDIPI patterns and does not certify the text is free of CUI, PII, PHI or classified material. " +
+      "Edit the text, or press Ask again to send anyway.",
+  };
 }
