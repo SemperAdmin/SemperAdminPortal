@@ -2,18 +2,18 @@
 
 One file, `semper_portal_host.py`. It uses only Python's standard library, so it needs nothing installed beyond Python 3.9 or later.
 
-It serves the Portal on `http://127.0.0.1:8766` and forwards the Ask the Portal page's calls to `https://api.genai.mil`. The page and the API share one address. That means the browser does no cross-site (CORS) check, and the page finds the helper by itself. GenAI.mil refuses calls made straight from a browser, which is why the helper exists.
+It serves the Portal on `http://127.0.0.1:8766` and forwards the Ask GunnyBot page's calls to `https://api.genai.mil`. The page and the API share one address. That means the browser does no cross-site (CORS) check, and the page finds the helper by itself. GenAI.mil refuses calls made straight from a browser, which is why the helper exists.
 
 ## Run it on a Marine Corps network (MCEN) workstation
 
-1. On the Ask the Portal page, download `semper_portal_host.py` and `start_semper_portal_host.bat`, and save both in your Downloads folder.
+1. On the Ask GunnyBot page, download `semper_portal_host.py` and `start_semper_portal_host.bat`, and save both in your Downloads folder.
 2. Double-click `start_semper_portal_host.bat`. It finds Python, Anaconda included, and starts the helper.
    Or, in PowerShell, in the folder where you saved the script, run:
    ```powershell
    py -I semper_portal_host.py
    ```
    If `py` is not found, use `python` instead.
-3. A browser tab opens on `http://127.0.0.1:8766`. Open Ask the Portal in that tab.
+3. A browser tab opens on `http://127.0.0.1:8766`. Open Ask GunnyBot in that tab.
 4. Paste your STARK key and ask a question.
 5. Leave the window open. Closing it, or pressing Ctrl+C, stops the helper.
 
@@ -21,7 +21,7 @@ The page itself is fetched from `semper-admin-portal.app.cloud.gov` through the 
 
 The browser keeps role, terms and checklist progress separately for each address. What you saved at the cloud.gov address does not show in the helper's tab.
 
-Do not enter PII or PHI. GenAI.mil is approved for CUI, not PII or PHI (MARADMIN 018/26). Ask the Portal blocks a question that looks like an SSN, a 10-digit ID or a health term before it is sent.
+Do not enter PII or PHI. GenAI.mil is approved for CUI, not PII or PHI (MARADMIN 018/26). Ask GunnyBot blocks a question that looks like an SSN, a 10-digit ID or a health term before it is sent.
 
 ## Outbound routes
 

@@ -2,7 +2,7 @@ import type { IndexEntry } from "@/lib/search/score";
 import type { ChatMessage } from "./client";
 
 /**
- * Retrieval for Ask the Portal. Ranks the static search index
+ * Retrieval for Ask GunnyBot. Ranks the static search index
  * (src/generated/search-index.json, the same index /search reads) with a
  * small BM25 over title, aliases, summary and references, then reads the
  * full text of the top pages from the site itself. The exported HTML is the

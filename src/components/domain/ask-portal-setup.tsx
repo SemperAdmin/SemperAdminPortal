@@ -15,7 +15,7 @@ import {
 
 /**
  * Setup steps for the local helper, shown while the page is not served from
- * loopback. GenAI.mil refuses browser calls, so Ask the Portal runs from a
+ * loopback. GenAI.mil refuses browser calls, so Ask GunnyBot runs from a
  * small helper on the user's own computer.
  */
 export function AskPortalSetup() {
@@ -37,7 +37,7 @@ export function AskPortalSetup() {
       className="space-y-4 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface-1)] p-5 text-sm"
     >
       <h2 id="ask-setup-title" className="text-[22px] font-bold">
-        Set up Ask the Portal on this computer
+        Set up Ask GunnyBot on this computer
       </h2>
       <p className="text-[var(--color-muted-foreground)]">
         GenAI.mil only answers through a small helper running on your own computer. You set it up
@@ -103,7 +103,7 @@ export function AskPortalSetup() {
         </li>
         <li>
           A new tab opens at <span className="font-mono">{HOST_DEFAULT_ORIGIN}</span>. Use the
-          Portal in that tab, and open Ask the Portal there.
+          Portal in that tab, and open Ask GunnyBot there.
         </li>
         <li>Keep the helper window open while you use it. Closing the window stops the helper.</li>
       </ol>

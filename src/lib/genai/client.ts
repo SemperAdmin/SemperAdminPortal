@@ -55,7 +55,7 @@ export function loopbackApiBase(): string | null {
 }
 
 const NOT_LOCAL =
-  "Blocked. This page is not running from the local helper, and the Portal never sends your key or question to a remote address. Open Ask the Portal from the helper's http://127.0.0.1 address.";
+  "Blocked. This page is not running from the local helper, and the Portal never sends your key or question to a remote address. Open Ask GunnyBot from the helper's http://127.0.0.1 address.";
 
 function redact(text: string, key: string): string {
   return key.length === 0 ? text : text.split(key).join("[redacted-key]");

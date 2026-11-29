@@ -1,12 +1,12 @@
 @echo off
-rem Starts the Semper Admin Portal local host (semper_portal_host.py) for Ask the Portal.
+rem Starts the Semper Admin Portal local host (semper_portal_host.py) for Ask GunnyBot.
 rem
 rem Double-click this file. It looks for semper_portal_host.py next to this
 rem file, then in your Downloads folder, finds Python (Anaconda included),
 rem and starts the helper. Keep this window open while you use the Portal;
 rem closing it stops the helper.
 rem
-rem Python is looked for the same way as the PowerShell command in the Ask the Portal page:
+rem Python is looked for the same way as the PowerShell command in the Ask GunnyBot page:
 rem python.exe or py.exe on PATH, skipping the Microsoft Store placeholder
 rem under WindowsApps, then the registry keys Python installs write (PEP 514).
 setlocal

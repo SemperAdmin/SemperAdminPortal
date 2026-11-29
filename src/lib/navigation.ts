@@ -131,7 +131,7 @@ export const NAV_ITEMS: NavItem[] = [
     phase: 6,
   },
   {
-    label: "Ask the Portal",
+    label: "Ask GunnyBot",
     href: "/ask",
     description: "Ask a question and get an answer cited to Portal pages. Needs the local helper and a GenAI.mil key.",
     icon: MessageSquareText,
@@ -203,7 +203,7 @@ export interface ReferenceLink {
  */
 export const REFERENCE_LINKS: ReferenceLink[] = [
   { label: "Search", href: "/search" },
-  { label: "Ask the Portal", href: "/ask" },
+  { label: "Ask GunnyBot", href: "/ask" },
   { label: "What changed", href: "/updates" },
   { label: "Citations Index", href: "/citations" },
   { label: "Tools", href: "/tools" },

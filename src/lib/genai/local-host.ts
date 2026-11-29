@@ -1,5 +1,5 @@
 /**
- * The Semper Admin Portal local host, as Ask the Portal offers it.
+ * The Semper Admin Portal local host, as Ask GunnyBot offers it.
  *
  * GenAI.mil refuses calls made straight from a browser, so the page needs a
  * helper on the user's own computer (host-python/semper_portal_host.py). The

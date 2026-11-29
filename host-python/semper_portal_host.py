@@ -3,7 +3,7 @@
 
 WHAT IT DOES
     Serves the Semper Admin Portal page on http://127.0.0.1:<port> and forwards
-    the Ask the Portal page's /api/* calls to https://api.genai.mil. The page
+    the Ask GunnyBot page's /api/* calls to https://api.genai.mil. The page
     and the API share one origin, so the browser runs no CORS check, sends no
     preflight and shows no local-network prompt. The page detects the helper
     on its own when it comes from this host. Nothing to type but the key.
@@ -378,9 +378,9 @@ def explain_401(body: bytes) -> str:
         return reason + ". Open this link, sign in with your CAC to unlock the key, then retry: " + unlock
     if msg:
         return ("GenAI.mil refused the key with 401: %s. Check, unlock or reissue the key at "
-                "https://genai.mil/stark/user-ui, then save it again on the Ask the Portal page and retry." % msg)
+                "https://genai.mil/stark/user-ui, then save it again on the Ask GunnyBot page and retry." % msg)
     return ("GenAI.mil refused the key with 401. STARK keys expire and can be locked. Check, unlock or "
-            "reissue the key at https://genai.mil/stark/user-ui, then save it again on the Ask the Portal page and retry.")
+            "reissue the key at https://genai.mil/stark/user-ui, then save it again on the Ask GunnyBot page and retry.")
 
 
 def explain_failure(err: BaseException) -> str:
@@ -575,7 +575,7 @@ class Handler(http.server.SimpleHTTPRequestHandler):
 
         auth = self.headers.get("Authorization")
         if not auth:
-            return self._write_err(401, "No API key was sent. Save your GenAI.mil key on the Ask the Portal page.")
+            return self._write_err(401, "No API key was sent. Save your GenAI.mil key on the Ask GunnyBot page.")
 
         body = b""
         if self.command == "POST":
@@ -729,7 +729,7 @@ def main(argv=None) -> int:
               "this tab." % port)
     print("Semper Admin Portal local host %s (Python %s)" % (VERSION, sys.version.split()[0]))
     print("Semper Admin Portal is running at " + srv.origin)
-    print("Ask the Portal finds the helper by itself when opened from this address.")
+    print("Ask GunnyBot finds the helper by itself when opened from this address.")
     print("Page source: " + (os.path.abspath(webroot) if webroot else args.site + " (fetched through the proxy)"))
     print("Outbound proxy setting: %s. Start with --proxy quan, pndl, fstr, or none to change it."
           % describe_mode(mode))

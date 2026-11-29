@@ -4,7 +4,7 @@ import { PageHeader } from "@/components/domain/page-header";
 import { StatusPill } from "@/components/ui/status-pill";
 
 export const metadata: Metadata = {
-  title: "Ask the Portal",
+  title: "Ask GunnyBot",
   description:
     "Ask a question and get an answer built only from Portal pages, with citations. Uses GenAI.mil through a local helper.",
 };
