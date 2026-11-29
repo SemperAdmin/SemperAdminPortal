@@ -229,7 +229,7 @@ export async function chat(params: {
         (requestId ? ` Request ID ${requestId}.` : ""),
     };
   }
-  return { ok: true, text: content, requestId };
+  return { ok: true, text: toPlainText(content), requestId };
 }
 
 /** GET /v1/models. Assist-lane models are left out of the list. */
@@ -269,4 +269,25 @@ export async function listModels(
   } catch {
     return { ok: false, error: "GenAI.mil returned a model list that is not JSON." };
   }
+}
+
+// Model answers are shown as plain text. Strip Markdown the model adds
+// anyway: headings, rules, bullets, bold and italic markers, backticks and
+// link syntax. [n] citations are kept.
+export function toPlainText(text: string): string {
+  let s = String(text ?? "").replace(/\r\n/g, '\n');
+  s = s.replace(/^[ \t]*```[^\n]*$/gm, "");
+  s = s.replace(/^[ \t]{0,3}([-*_])([ \t]*\1){2,}[ \t]*$/gm, "");
+  s = s.replace(/^[ \t]{0,3}#{1,6}[ \t]+/gm, "");
+  s = s.replace(/^[ \t]{0,3}>[ \t]?/gm, "");
+  s = s.replace(/^([ \t]*)[*+][ \t]+/gm, "$1- ");
+  s = s.replace(/\*\*\*(\S(?:[\s\S]*?\S)?)\*\*\*/g, "$1");
+  s = s.replace(/\*\*(\S(?:[\s\S]*?\S)?)\*\*/g, "$1");
+  s = s.replace(/__(\S(?:[\s\S]*?\S)?)__/g, "$1");
+  s = s.replace(/(^|[^\w*])\*(\S(?:[^*\n]*?\S)?)\*(?![\w*])/gm, "$1$2");
+  s = s.replace(/`([^`\n]+)`/g, "$1");
+  s = s.replace(/\[([^\]\n]+)\]\((https?:[^)\s]+)\)/g, "$1 ($2)");
+  s = s.replace(/[ \t]+$/gm, "");
+  s = s.replace(/\n{3,}/g, '\n\n');
+  return s.trim();
 }
