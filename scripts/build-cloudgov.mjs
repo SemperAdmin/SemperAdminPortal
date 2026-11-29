@@ -50,6 +50,9 @@ cpSync("deploy/Staticfile", path.join(OUT, "Staticfile"));
 // emits no HTTP redirects (`redirects()` is unsupported with output: 'export').
 // GitHub Pages builds do not get them. The writer fails the build if a target
 // page is missing or a redirect would shadow a live page.
+// The GitHub Pages stub at /ask/ would shadow its own redirect, so drop it
+// from this export first. nginx serves the 301 instead.
+rmSync(path.join(PUBLIC, "ask"), { recursive: true, force: true });
 const redirectCount = writeLegacyRedirects({
   publicDir: PUBLIC,
   includeDir: path.join(OUT, "nginx", "conf", "includes"),
