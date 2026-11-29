@@ -49,7 +49,7 @@ goto end
 echo Starting Semper Admin Portal local host with "%PY%"
 echo A Semper Admin Portal tab opens in your browser. Keep this window open while you use the Portal.
 echo.
-"%PY%" "%SCRIPT%"
+"%PY%" -I "%SCRIPT%"
 
 :end
 echo.
