@@ -14,6 +14,7 @@ import {
   FileText,
   Link2,
   Megaphone,
+  MessageSquareText,
   type LucideIcon,
 } from "lucide-react";
 import type { Role } from "@/lib/roles";
@@ -130,6 +131,15 @@ export const NAV_ITEMS: NavItem[] = [
     phase: 6,
   },
   {
+    label: "Ask GunnyBot",
+    href: "/ask",
+    description: "Ask a question and get an answer cited to Portal pages. Needs the local helper and a GenAI.mil key.",
+    icon: MessageSquareText,
+    roles: [...ROLES],
+    ready: true,
+    phase: 11,
+  },
+  {
     label: "What changed",
     href: "/updates",
     description: "Policy changes, corrections, and new coverage from the last 90 days.",
@@ -193,6 +203,7 @@ export interface ReferenceLink {
  */
 export const REFERENCE_LINKS: ReferenceLink[] = [
   { label: "Search", href: "/search" },
+  { label: "Ask GunnyBot", href: "/ask" },
   { label: "What changed", href: "/updates" },
   { label: "Citations Index", href: "/citations" },
   { label: "Tools", href: "/tools" },
