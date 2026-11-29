@@ -21,7 +21,7 @@ The page itself is fetched from `semper-admin-portal.app.cloud.gov` through the 
 
 The browser keeps role, terms and checklist progress separately for each address. What you saved at the cloud.gov address does not show in the helper's tab.
 
-Do not enter PII or PHI. GenAI.mil is approved for CUI, not PII or PHI (MARADMIN 018/26). Ask GunnyBot blocks a question that looks like an SSN, a 10-digit ID or a health term before it is sent.
+GenAI.mil is authorized for CUI and PII, including names, SSNs and DoD ID numbers. It is not authorized for PHI. Do not enter PHI. Before sending text that looks like an SSN or EDIPI, the page asks you to confirm, as SemperScribe does. You are responsible for what you submit.
 
 ## Outbound routes
 

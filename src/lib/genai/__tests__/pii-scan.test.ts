@@ -1,43 +1,32 @@
 import { describe, it, expect } from "vitest";
-import { scanForSensitiveData } from "../pii-scan";
+import { scanForSensitiveData, DATA_RULE } from "../pii-scan";
 
+// Same rules as SemperScribe's GunnyBot screen (redaction.ts, security-utils.ts).
 describe("scanForSensitiveData", () => {
-  it("blocks SSN-like numbers with and without dashes", () => {
-    expect(scanForSensitiveData("my ssn is 123-45-6789").blocked).toBe(true);
-    expect(scanForSensitiveData("123456789 is the number").blocked).toBe(true);
-  });
-
-  it("blocks a 10-digit EDIPI-like number", () => {
-    const r = scanForSensitiveData("EDIPI 1234567890 needs a page 11");
-    expect(r.blocked).toBe(true);
-    expect(r.findings.join(" ")).toContain("10-digit");
-  });
-
-  it("warns, without blocking, on health terms", () => {
-    for (const w of ["medical", "Diagnosis", "hospital", "prescription"]) {
-      const r = scanForSensitiveData(`question about ${w} rules`);
+  it("asks, never blocks, on an SSN with dashes or spaces", () => {
+    for (const q of ["my ssn is 123-45-6789", "ssn 123 45 6789"]) {
+      const r = scanForSensitiveData(q);
       expect(r.blocked).toBe(false);
       expect(r.warn).toBe(true);
-      expect(r.message).toContain("Press Ask again");
+      expect(r.findings).toContain("Possible SSN detected");
+      expect(r.message).toContain("press Ask again to send anyway");
+      expect(r.message).toContain("You are responsible for what you submit");
     }
   });
 
-  it("blocks an ID even when a health term is present", () => {
-    const r = scanForSensitiveData("medical record for 123-45-6789");
-    expect(r.blocked).toBe(true);
-    expect(r.warn).toBe(false);
+  it("flags nine bare digits as an unseparated SSN, but not a 10-digit EDIPI", () => {
+    expect(scanForSensitiveData("ssn 123456789").findings).toEqual(["Possible SSN (nine digits, unseparated)"]);
+    expect(scanForSensitiveData("EDIPI 1234567890 for a page 11").findings).toEqual(["Possible EDIPI detected"]);
   });
 
-  it("allows ordinary admin questions", () => {
-    const r = scanForSensitiveData(
-      "How many days of leave do Reserve Marines earn on ADT orders?"
-    );
-    expect(r).toEqual({ blocked: false, warn: false, findings: [], message: "" });
+  it("does not check health keywords", () => {
+    for (const q of ["Branch Health Clinic hours", "medical separation rules", "hospitality allowance"]) {
+      expect(scanForSensitiveData(q)).toEqual({ blocked: false, warn: false, findings: [], message: "" });
+    }
   });
 
-  it("says why it blocked and cites the MARADMIN", () => {
-    const r = scanForSensitiveData("123-45-6789");
-    expect(r.message).toContain("MARADMIN 018/26");
-    expect(r.message).toContain("Not sent");
+  it("states the data rule", () => {
+    expect(DATA_RULE).toContain("CUI and PII");
+    expect(DATA_RULE).toContain("not authorized for PHI");
   });
 });

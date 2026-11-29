@@ -114,7 +114,7 @@ function AskForm() {
   return (
     <div className="space-y-6" data-testid="ask-portal-form">
       <Callout variant="danger" title="Handling rule">
-        Do not enter PII or PHI. GenAI.mil is approved for CUI, not PII/PHI (MARADMIN 018/26).
+        GenAI.mil is authorized for CUI and PII, including names, SSNs and DoD ID numbers. Do not enter PHI (protected health information).
       </Callout>
 
       <section className="space-y-2" aria-labelledby="ask-key-title">

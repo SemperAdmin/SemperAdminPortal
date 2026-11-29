@@ -1,68 +1,48 @@
 /**
- * Outbound screen for the question text. GenAI.mil is approved for CUI, not
- * PII or PHI (MARADMIN 018/26). Heuristic, not a guarantee: ported from the
- * screen in the Fitness Report Evaluator. It reads the user's text only, never
- * the Portal excerpts, which hold no personal data.
+ * Pre-send screen, matching SemperScribe's GunnyBot (src/lib/gunnybot/redaction.ts
+ * and security-utils.ts). Scope is deliberately narrow: high-confidence
+ * structured identifiers only, meaning an SSN (separated, or nine bare digits)
+ * and a 10-digit EDIPI. A finding does not block. The user acknowledges it and
+ * chooses: edit the text, or press Ask again to send anyway.
  *
- * Two outcomes:
- * - blocked: a number shaped like an SSN or a 10-digit EDIPI. Never sent.
- * - warn: a health term. Portal questions about medical separation or health
- *   records are policy questions, so the page asks the user to confirm the
- *   question names no person before sending.
+ * No health-keyword check. SemperScribe dropped it because bare substrings
+ * (Branch Health Clinic, medical readiness, hospitality) tripped constantly.
+ * It reads the user's text only, never the Portal excerpts.
  */
 
-const SSN = /\b\d{3}-?\d{2}-?\d{4}\b/;
+export const DATA_RULE =
+  "GenAI.mil is authorized for CUI and PII, including names, SSNs and DoD ID numbers. It is not authorized for PHI.";
+
+const SSN = /\b\d{3}[-\s]\d{2}[-\s]\d{4}\b/;
+// Nine digits with no digit on either side, so a 10-digit EDIPI or a longer
+// number never trips it. Lower confidence, reported under its own label.
+const SSN_UNSEPARATED = /(?<!\d)\d{9}(?!\d)/;
 const EDIPI = /\b\d{10}\b/;
-export const PHI_KEYWORDS = [
-  "medical",
-  "health",
-  "diagnosis",
-  "prognosis",
-  "treatment",
-  "clinic",
-  "hospital",
-  "patient",
-  "medication",
-  "prescription",
-  "surgery",
-] as const;
 
 export interface PiiScanResult {
+  /** Always false. Findings ask, never block. Kept so callers need no change. */
   blocked: boolean;
+  /** True when the user must acknowledge before the text is sent. */
   warn: boolean;
   findings: string[];
   message: string;
 }
 
 export function scanForSensitiveData(text: string): PiiScanResult {
-  const ids: string[] = [];
-  if (SSN.test(text)) ids.push("a possible SSN");
-  if (EDIPI.test(text)) ids.push("a possible 10-digit ID (EDIPI)");
-  if (ids.length > 0) {
-    return {
-      blocked: true,
-      warn: false,
-      findings: ids,
-      message:
-        "Not sent. Your question contains " +
-        ids.join(", ") +
-        ". GenAI.mil is approved for CUI, not PII or PHI (MARADMIN 018/26). " +
-        "Remove the personal detail and ask about the rule instead.",
-    };
-  }
-  const lower = text.toLowerCase();
-  const terms = PHI_KEYWORDS.filter((kw) => lower.includes(kw)).map((kw) => `the health term "${kw}"`);
-  if (terms.length > 0) {
-    return {
-      blocked: false,
-      warn: true,
-      findings: terms,
-      message:
-        "Your question contains " +
-        terms.join(", ") +
-        ". Ask about the rule, not a person. GenAI.mil is approved for CUI, not PII or PHI " +
-        "(MARADMIN 018/26). Press Ask again to send it.",
-    };
-  }
-  return { blocked: false, warn: false, findings: [], message: "" };
+  const findings: string[] = [];
+  if (SSN.test(text)) findings.push("Possible SSN detected");
+  if (SSN_UNSEPARATED.test(text)) findings.push("Possible SSN (nine digits, unseparated)");
+  if (EDIPI.test(text)) findings.push("Possible EDIPI detected");
+  if (findings.length === 0) return { blocked: false, warn: false, findings, message: "" };
+  return {
+    blocked: false,
+    warn: true,
+    findings,
+    message:
+      "Sensitive identifier detected: " +
+      findings.join(", ") +
+      ". Sending it transmits it out of your browser to GenAI.mil under your key. You are responsible for what you submit. " +
+      "This check looks only for SSN and EDIPI patterns and does not certify the text is free of CUI, PII, PHI or classified material. " +
+      "Edit the text, or press Ask again to send anyway.",
+  };
 }

@@ -28,7 +28,7 @@ GenAI.mil refuses calls made straight from a browser, so the page runs from a sm
 2. Double-click the `.bat` file. A tab opens at `http://127.0.0.1:8766`.
 3. Open Ask GunnyBot in that tab, paste your STARK key, and ask. The key stays in memory and you enter it again after a reload.
 
-Do not enter PII or PHI. GenAI.mil is approved for CUI, not PII or PHI (MARADMIN 018/26). The page blocks a question that looks like an SSN, a 10-digit ID or a health term. Answers are not authoritative: confirm against the cited policy. See [host-python/README.md](host-python/README.md) for the helper's security model and tests.
+GenAI.mil is authorized for CUI and PII, including names, SSNs and DoD ID numbers. It is not authorized for PHI. Do not enter PHI. Before sending text that looks like an SSN or EDIPI, the page asks you to confirm, as SemperScribe does. You are responsible for what you submit. Answers are not authoritative: confirm against the cited policy. See [host-python/README.md](host-python/README.md) for the helper's security model and tests.
 
 ## Privacy and security
 
