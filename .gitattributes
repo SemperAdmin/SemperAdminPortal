@@ -1,0 +1,8 @@
+# Python helper scripts are byte-identical LF everywhere. The served copy in
+# public/downloads/ is held to host-python/ by tests/genai-local-host.test.ts.
+host-python/*.py text eol=lf
+public/downloads/*.py text eol=lf
+
+# Windows batch files need CRLF: cmd.exe misreads labels and goto in LF-only
+# batch files. Served for download as public/downloads/*.bat.
+*.bat text eol=crlf
