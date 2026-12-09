@@ -6,7 +6,7 @@ import { StatusPill } from "@/components/ui/status-pill";
 export const metadata: Metadata = {
   title: "Ask GunnyBot",
   description:
-    "Ask a question and get an answer built only from Portal pages, with citations. Uses GenAI.mil through a local helper.",
+    "Ask a question and get an answer built only from Portal pages, with citations. Uses GenAI.mil through a local helper that is not yet available.",
 };
 
 export default function AskPage() {

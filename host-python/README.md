@@ -4,9 +4,11 @@ One file, `semper_portal_host.py`. It uses only Python's standard library, so it
 
 It serves the Portal on `http://127.0.0.1:8766` and forwards the Ask GunnyBot page's calls to `https://api.genai.mil`. The page and the API share one address. That means the browser does no cross-site (CORS) check, and the page finds the helper by itself. GenAI.mil refuses calls made straight from a browser, which is why the helper exists.
 
+> **Status: not distributed.** The helper is not offered for download from the site until this app has an approval to operate (`HELPER_DOWNLOAD_ENABLED` is false in `src/lib/genai/local-host.ts`). The steps below are kept for when that changes.
+
 ## Run it on a Marine Corps network (MCEN) workstation
 
-1. On the Ask GunnyBot page, download `semper_portal_host.py` and `start_semper_portal_host.bat`, and save both in your Downloads folder.
+1. Once distribution is approved, download `semper_portal_host.py` and `start_semper_portal_host.bat`, and save both in your Downloads folder.
 2. Double-click `start_semper_portal_host.bat`. It finds Python, Anaconda included, and starts the helper.
    Or, in PowerShell, in the folder where you saved the script, run:
    ```powershell

@@ -1,13 +1,20 @@
 /**
- * The Semper Admin Portal local host, as Ask GunnyBot offers it.
+ * The Semper Admin Portal local host, as Ask GunnyBot describes it.
  *
  * GenAI.mil refuses calls made straight from a browser, so the page needs a
- * helper on the user's own computer (host-python/semper_portal_host.py). The
- * site serves a copy of that file next to the page, so the download matches
- * the deployed version and works where GitHub is blocked.
- * tests/genai-local-host.test.ts holds the served copy byte for byte to the
- * source and the port below to the script's default.
+ * helper on the user's own computer (host-python/semper_portal_host.py).
+ *
+ * The helper is NOT offered for download until the app has an approval to
+ * operate. The site no longer serves the script or its launcher. The source
+ * and tests stay in host-python/ for when the flag below is turned back on
+ * (which also means serving the files from public/downloads again).
  */
+
+/**
+ * Master switch for the helper download and its run instructions. While
+ * false, no download address or run step is rendered anywhere.
+ */
+export const HELPER_DOWNLOAD_ENABLED = false;
 
 export const HOST_SCRIPT_NAME = "semper_portal_host.py";
 
@@ -20,8 +27,8 @@ export const HOST_DEFAULT_PORT = 8766;
 export const HOST_DEFAULT_ORIGIN = `http://127.0.0.1:${HOST_DEFAULT_PORT}`;
 
 /**
- * The double-click starter. Checked out as CRLF (.gitattributes): cmd.exe
- * misreads labels in an LF-only batch file.
+ * The double-click starter, kept in host-python/. Checked out as CRLF
+ * (.gitattributes): cmd.exe misreads labels in an LF-only batch file.
  */
 export const HOST_LAUNCHER_NAME = "start_semper_portal_host.bat";
 

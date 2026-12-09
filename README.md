@@ -22,11 +22,9 @@ Open the live site in a current browser and choose a role. No account is needed.
 
 Ask GunnyBot answers a question using only Portal pages, with each claim cited to the page it came from. It sends your question and short excerpts of the matching pages to GenAI.mil. It is the one feature that makes network requests of its own, and it only works from the local helper described here.
 
-GenAI.mil refuses calls made straight from a browser, so the page runs from a small Python helper on your own computer. The helper serves the Portal at `http://127.0.0.1:8766` and forwards the page's `/api` calls to GenAI.mil. It needs Python 3.9 or later.
+GenAI.mil refuses calls made straight from a browser, so Ask GunnyBot needs a small helper that runs on your own computer. It would serve the Portal on the loopback address `127.0.0.1` only, forward the page's calls to GenAI.mil and nowhere else, and keep your key in memory.
 
-1. Open Ask GunnyBot on the deployed site and download `semper_portal_host.py` and `start_semper_portal_host.bat` into your Downloads folder.
-2. Double-click the `.bat` file. A tab opens at `http://127.0.0.1:8766`.
-3. Open Ask GunnyBot in that tab, paste your STARK key, and ask. The key stays in memory and you enter it again after a reload.
+**The helper download is disabled pending an approval to operate.** The site does not serve the helper or its launcher, and the page gives no download or run steps. The source and tests stay in [host-python/](host-python/README.md); the switch is `HELPER_DOWNLOAD_ENABLED` in `src/lib/genai/local-host.ts`.
 
 GenAI.mil is authorized for CUI and PII, including names, SSNs and DoD ID numbers. It is not authorized for PHI. Do not enter PHI. Before sending text that looks like an SSN or EDIPI, the page asks you to confirm, as SemperScribe does. You are responsible for what you submit. Answers are not authoritative: confirm against the cited policy. See [host-python/README.md](host-python/README.md) for the helper's security model and tests.
 

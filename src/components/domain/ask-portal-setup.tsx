@@ -4,6 +4,7 @@ import * as React from "react";
 import { Copy, Download, ExternalLink } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import {
+  HELPER_DOWNLOAD_ENABLED,
   HOST_DEFAULT_ORIGIN,
   HOST_LAUNCHER_NAME,
   HOST_LAUNCH_COMMAND,
@@ -18,7 +19,41 @@ import {
  * loopback. GenAI.mil refuses browser calls, so Ask GunnyBot runs from a
  * small helper on the user's own computer.
  */
-export function AskPortalSetup() {
+export function AskPortalSetup({
+  downloadEnabled = HELPER_DOWNLOAD_ENABLED,
+}: {
+  downloadEnabled?: boolean;
+}) {
+  if (!downloadEnabled) return <HelperUnavailable />;
+  return <HelperSetup />;
+}
+
+/** Shown while the helper is not approved for download. No links, no run steps. */
+function HelperUnavailable() {
+  return (
+    <section
+      aria-labelledby="ask-setup-title"
+      data-testid="ask-portal-unavailable"
+      className="space-y-4 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface-1)] p-5 text-sm"
+    >
+      <h2 id="ask-setup-title" className="text-[22px] font-bold">
+        Ask GunnyBot is not available yet
+      </h2>
+      <p className="text-[var(--color-muted-foreground)]">
+        GunnyBot answers questions using GenAI.mil through a small helper that runs on your own
+        computer. The helper is not available for download until this app is approved for official
+        use.
+      </p>
+      <p className="text-[var(--color-muted-foreground)]">
+        How it would work: the helper runs only on your computer and listens only on the local
+        loopback address (127.0.0.1). It talks to GenAI.mil and nothing else. Your key is kept in
+        memory, never saved, and you enter it again after a reload.
+      </p>
+    </section>
+  );
+}
+
+function HelperSetup() {
   const [copied, setCopied] = React.useState(false);
 
   const copy = async () => {
