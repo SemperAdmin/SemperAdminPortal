@@ -1,13 +1,17 @@
 /**
- * The local host download. public/downloads/semper_portal_host.py must be the
- * same file as host-python/semper_portal_host.py, the one with the tests: a
- * stale copy would hand users a helper nobody tested. The port the page names
- * must also be the one the script binds by default.
+ * The local host helper is not offered for download until the app has an
+ * approval to operate. These tests hold that: the flag is off, no copy of the
+ * helper sits in public/downloads, and the setup panel renders no link to it.
+ * The port the page names must still be the one the script binds by default.
  */
 import { describe, it, expect } from "vitest";
-import { readFileSync } from "node:fs";
+import { readFileSync, existsSync } from "node:fs";
+import { renderToStaticMarkup } from "react-dom/server";
+import { createElement } from "react";
+import { AskPortalSetup } from "@/components/domain/ask-portal-setup";
 import path from "node:path";
 import {
+  HELPER_DOWNLOAD_ENABLED,
   HOST_SCRIPT_NAME,
   HOST_DEFAULT_PORT,
   HOST_DEFAULT_ORIGIN,
@@ -21,11 +25,31 @@ import {
 
 const root = process.cwd();
 const source = readFileSync(path.join(root, "host-python", HOST_SCRIPT_NAME));
-const served = readFileSync(path.join(root, "public", "downloads", HOST_SCRIPT_NAME));
 
-describe("local host download", () => {
-  it("serves the tested script byte for byte", () => {
-    expect(served.equals(source)).toBe(true);
+describe("local host download (disabled pending approval)", () => {
+  it("keeps the download flag off", () => {
+    expect(HELPER_DOWNLOAD_ENABLED).toBe(false);
+  });
+
+  it("does not serve the helper files from public/downloads", () => {
+    for (const name of [HOST_SCRIPT_NAME, HOST_LAUNCHER_NAME]) {
+      expect(existsSync(path.join(root, "public", "downloads", name)), name).toBe(false);
+    }
+    expect(existsSync(path.join(root, "host-python", HOST_SCRIPT_NAME))).toBe(true);
+  });
+
+  it("renders no link to the helper with the flag off", () => {
+    const html = renderToStaticMarkup(createElement(AskPortalSetup, { downloadEnabled: false }));
+    expect(html).toContain("not available for download");
+    expect(html).not.toMatch(/<a[\s>]/);
+    expect(html).not.toContain("href=");
+    expect(html).not.toMatch(/downloads\/|\.py|\.bat|PowerShell|Downloads folder/i);
+  });
+
+  it("renders no link by default", () => {
+    const html = renderToStaticMarkup(createElement(AskPortalSetup));
+    expect(html).not.toContain("href=");
+    expect(html).not.toMatch(/\.py|\.bat/);
   });
 
   it("names the port the script binds by default", () => {
@@ -63,9 +87,9 @@ describe("local host download", () => {
     expect(depth(HOST_LAUNCH_COMMAND, "{", "}")).toBe(0);
   });
 
-  it("serves a CRLF, ASCII batch starter that runs the script", () => {
+  it("keeps a CRLF, ASCII batch starter in host-python that runs the script", () => {
     const bat = readFileSync(
-      path.join(root, "public", "downloads", HOST_LAUNCHER_NAME)
+      path.join(root, "host-python", HOST_LAUNCHER_NAME)
     ).toString("latin1");
     expect(bat.replace(/\r\n/g, "")).not.toMatch(/\n/);
     expect(/^[\x09\x0a\x0d\x20-\x7e]*$/.test(bat)).toBe(true);

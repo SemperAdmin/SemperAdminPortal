@@ -133,7 +133,7 @@ export const NAV_ITEMS: NavItem[] = [
   {
     label: "Ask GunnyBot",
     href: "/gunnybot",
-    description: "Ask a question and get an answer cited to Portal pages. Needs the local helper and a GenAI.mil key.",
+    description: "Ask a question and get an answer cited to Portal pages. Not available until the app is approved for official use.",
     icon: MessageSquareText,
     roles: [...ROLES],
     ready: true,

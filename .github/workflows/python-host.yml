@@ -9,12 +9,10 @@ on:
     branches: [main]
     paths:
       - 'host-python/**'
-      - 'public/downloads/**'
       - '.github/workflows/python-host.yml'
   pull_request:
     paths:
       - 'host-python/**'
-      - 'public/downloads/**'
       - '.github/workflows/python-host.yml'
 
 permissions:
@@ -42,9 +40,6 @@ jobs:
       # rather than let them skip, if a runner image ever drops it.
       - name: openssl present
         run: openssl version
-
-      - name: Served copy matches the tested source
-        run: python -I -c "import sys; a=open('host-python/semper_portal_host.py','rb').read(); b=open('public/downloads/semper_portal_host.py','rb').read(); sys.exit(0 if a==b else 'public/downloads copy differs from host-python')"
 
       - name: Compile
         run: python -I -m py_compile host-python/semper_portal_host.py
