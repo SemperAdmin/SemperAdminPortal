@@ -130,4 +130,9 @@ jobs:
           # has to stay relative (or https), never http, or the router drops TLS.
           loc=$(curl -sS -o /dev/null -w '%{redirect_url}' "${APP_ROUTE}legal/terms")
           case "$loc" in http://*) echo "::error::${APP_ROUTE}legal/terms redirects to $loc, an http downgrade"; exit 1;; esac
-          curl -sSI "$APP_ROUTE" | grep -qi '^strict-transport-security:' || echo "::warning::No Strict-Transport-Security header on $APP_ROUTE"
+          # Security headers come from includes/security-headers.conf. A missing
+          # one means the include did not ship, so fail the deploy.
+          hdrs=$(curl -sSI "$APP_ROUTE")
+          for h in strict-transport-security content-security-policy x-content-type-options x-frame-options; do
+            echo "$hdrs" | grep -qi "^$h:" || { echo "::error::No $h header on $APP_ROUTE"; exit 1; }
+          done

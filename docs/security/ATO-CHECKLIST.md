@@ -50,11 +50,11 @@ This checklist tracks every action required before the Semper Admin Portal recei
 |----|------|--------|-------|-------|
 | INFRA-01 | Migrate from GitHub Pages to authorized server | OPEN | Infrastructure | GitHub Pages cannot enforce HTTP headers or TLS client certs |
 | INFRA-02 | Host on DoD-approved infrastructure | OPEN | Infrastructure | Options: AWS GovCloud, Azure Government, on-prem |
-| INFRA-03 | Configure HSTS header | OPEN | Infrastructure | Strict-Transport-Security: max-age=31536000; includeSubDomains |
-| INFRA-04 | Configure X-Frame-Options: DENY | OPEN | Infrastructure | Replaces current JS frame-buster |
-| INFRA-05 | Configure X-Content-Type-Options: nosniff | OPEN | Infrastructure | Currently in HTML meta (less effective than header) |
-| INFRA-06 | Configure Referrer-Policy | OPEN | Infrastructure | strict-origin-when-cross-origin |
-| INFRA-07 | Configure Permissions-Policy | OPEN | Infrastructure | Disable geolocation, microphone, camera |
+| INFRA-03 | Configure HSTS header | Implemented (cloud.gov nginx include; not available on GitHub Pages) | Infrastructure | Strict-Transport-Security: max-age=31536000; includeSubDomains. Source: deploy/nginx/conf/includes/security-headers.conf |
+| INFRA-04 | Configure X-Frame-Options: DENY | Implemented (cloud.gov nginx include; not available on GitHub Pages) | Infrastructure | Also CSP frame-ancestors 'none'. The JS frame-buster remains as a fallback for GitHub Pages |
+| INFRA-05 | Configure X-Content-Type-Options: nosniff | Implemented (cloud.gov nginx include; not available on GitHub Pages) | Infrastructure | Sent as an HTTP response header. GitHub Pages cannot send it, and a meta tag does not honor nosniff |
+| INFRA-06 | Configure Referrer-Policy | Implemented (cloud.gov nginx include; not available on GitHub Pages) | Infrastructure | strict-origin-when-cross-origin |
+| INFRA-07 | Configure Permissions-Policy | Implemented (cloud.gov nginx include; not available on GitHub Pages) | Infrastructure | Disables geolocation, microphone, camera, payment, usb and other device APIs |
 | INFRA-08 | WAF deployment | OPEN | Infrastructure | AWS WAF or equivalent. Rate limiting: 100 req/min/IP |
 | INFRA-09 | DDoS protection | OPEN | Infrastructure | CloudFront or Cloudflare in front of server |
 | INFRA-10 | TLS 1.2 minimum enforced | OPEN | Infrastructure | Disable SSL 3.0, TLS 1.0, TLS 1.1 |
