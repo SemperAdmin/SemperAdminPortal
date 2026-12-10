@@ -85,6 +85,12 @@ jobs:
       - name: Build for cloud.gov
         run: npm run build:cloudgov
 
+      - name: GenAI guard (no GenAI client in the bundle)
+        # Build runs with GENAI_ENABLED unset. Fails on any GenAI endpoint or
+        # loopback helper address in out/ (site, nginx config, Staticfile).
+        # See scripts/check-genai-strings.mjs.
+        run: node scripts/check-genai-strings.mjs out
+
       - name: Prove the bundle
         run: |
           test -f out/public/index.html || { echo "::error::out/public/index.html missing; build:cloudgov did not move the export under out/public"; exit 1; }

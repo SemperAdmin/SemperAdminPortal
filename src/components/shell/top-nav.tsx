@@ -50,15 +50,15 @@ export function TopNav({ onOpenPalette, onOpenSideNav }: TopNavProps) {
           <Menu className="size-5" />
         </Button>
 
-        <Logo />
+        <Logo className="lg:shrink-0" />
 
-        <RoleSwitcher className="hidden lg:flex" />
+        <RoleSwitcher className="hidden shrink-0 lg:flex" />
 
         <ReferenceMenu />
 
         <div className="ml-auto flex items-center gap-2">
           <div className="hidden sm:block">
-            <SearchBox onOpenPalette={onOpenPalette} className="w-56 md:w-72 lg:w-96" />
+            <SearchBox onOpenPalette={onOpenPalette} className="w-56 md:w-72 lg:w-56 xl:w-96" />
           </div>
 
           <Button

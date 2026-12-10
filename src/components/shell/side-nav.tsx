@@ -126,7 +126,8 @@ export function SideNav({ open, onOpenChange }: SideNavProps) {
           </SheetHeader>
           <div className="shrink-0 border-b border-[var(--color-border)] px-3 py-3">
             <RoleSwitcher
-              className="w-full justify-between"
+              className="w-full"
+              groupClassName="flex-1 justify-between"
               onSwitched={() => onOpenChange(false)}
             />
           </div>

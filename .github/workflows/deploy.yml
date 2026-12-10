@@ -73,6 +73,11 @@ jobs:
         env:
           NEXT_TELEMETRY_DISABLED: "1"
 
+      - name: GenAI guard (no GenAI client in the bundle)
+        # Build runs with GENAI_ENABLED unset. Fails on any GenAI endpoint or
+        # loopback helper address in out/. See scripts/check-genai-strings.mjs.
+        run: node scripts/check-genai-strings.mjs out
+
       - name: Add .nojekyll
         run: touch out/.nojekyll
 

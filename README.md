@@ -18,19 +18,27 @@ A sourced, role-tagged reference for Marine Corps administration, with policy su
 
 Open the live site in a current browser and choose a role. No account is needed. Content is a reference prepared by individual subject-matter experts and is not authoritative: verify against the cited order before relying on it for a pay, records, leave, separation or other administrative decision.
 
-## Ask GunnyBot (GenAI.mil)
+## Ask GunnyBot (GenAI.mil): planned, disabled
 
-Ask GunnyBot answers a question using only Portal pages, with each claim cited to the page it came from. It sends your question and short excerpts of the matching pages to GenAI.mil. It is the one feature that makes network requests of its own, and it only works from the local helper described here.
+Ask GunnyBot is a planned capability. It would answer a question from Portal pages through GenAI.mil and a small helper on your own computer. **It is disabled and absent from every deployed build** (cloud.gov and GitHub Pages) until the app is approved for official use. The deployed `/gunnybot/` page shows a notice only. No GenAI code ships, no key is asked for, and nothing you enter leaves the browser for GenAI.
 
-GenAI.mil refuses calls made straight from a browser, so Ask GunnyBot needs a small helper that runs on your own computer. It would serve the Portal on the loopback address `127.0.0.1` only, forward the page's calls to GenAI.mil and nowhere else, and keep your key in memory.
+The helper is not offered for download. Its source and tests stay in [host-python/](host-python/README.md) and the client source stays in `src/lib/genai/` and `src/components/domain/ask-portal.tsx`.
 
-**The helper download is disabled pending an approval to operate.** The site does not serve the helper or its launcher, and the page gives no download or run steps. The source and tests stay in [host-python/](host-python/README.md); the switch is `HELPER_DOWNLOAD_ENABLED` in `src/lib/genai/local-host.ts`.
+### The `GENAI_ENABLED` build flag
 
-GenAI.mil is authorized for CUI and PII, including names, SSNs and DoD ID numbers. It is not authorized for PHI. Do not enter PHI. Before sending text that looks like an SSN or EDIPI, the page asks you to confirm, as SemperScribe does. You are responsible for what you submit. Answers are not authoritative: confirm against the cited policy. See [host-python/README.md](host-python/README.md) for the helper's security model and tests.
+GunnyBot is gated at build time, not at run time. Unless the build runs with the literal value `GENAI_ENABLED=true`, `next.config.mjs` replaces every import of `@/components/domain/ask-portal` with the notice-only `src/components/domain/ask-portal-disabled.tsx`, so the client code never enters the bundle. Unset, empty, or any other value means off.
+
+```bash
+npm run build                          # default: GunnyBot off (every deployed build)
+GENAI_ENABLED=true npm run build       # local development only, never deployed
+node scripts/check-genai-strings.mjs out   # fails if GenAI client strings reach the output
+```
+
+The PR workflow (`.github/workflows/genai-guard.yml`) and both deploy workflows build with the flag unset and run `scripts/check-genai-strings.mjs` against the output, so a deploy stops on any bundle carrying GenAI client code.
 
 ## Privacy and security
 
-- **Data flow:** apart from Ask GunnyBot (above), nothing you enter is sent to a server. Search runs in your browser against content bundled with the site, and the site makes no `fetch` or other background requests of its own. Three things reach other hosts only because of what you open or click. Video pages point the video player at the Marine Corps eLearning portal (a .mil host that needs a .mil network), so opening one makes your browser contact that host. Links to other sites, such as the other Semper Admin apps, the TemplateToolBox and the Feedback form, send nothing until you follow them. The contact link on the MCAAT page opens your own mail program.
+- **Data flow:** nothing you enter is sent to a server. Ask GunnyBot (above) is disabled in deployed builds. Search runs in your browser against content bundled with the site, and the site makes no `fetch` or other background requests of its own. Three things reach other hosts only because of what you open or click. Video pages point the video player at the Marine Corps eLearning portal (a .mil host that needs a .mil network), so opening one makes your browser contact that host. Links to other sites, such as the other Semper Admin apps, the TemplateToolBox and the Feedback form, send nothing until you follow them. The contact link on the MCAAT page opens your own mail program.
 - The browser stores your selected role, a list of up to 12 recently viewed pages, your acceptance of the terms, inspector-guide checklist progress, and a per-tab session log of role changes and exports that never leaves the browser. There are no accounts, analytics or cookies. The in-site [Cookies and Browser Storage](https://semper-admin-portal.app.cloud.gov/legal/cookies-and-storage/) page lists every key.
 - The hosting platforms (cloud.gov and GitHub Pages) keep standard web server access logs, such as IP address, time, requested page and browser type, for operations and security. Semper Admin does not add tracking of its own.
 

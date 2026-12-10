@@ -23,6 +23,21 @@ for (const file of REQUIRED_GENERATED) {
 const IS_CLOUD_GOV = process.env.DEPLOY_TARGET === "cloudgov";
 const BASE_PATH = IS_CLOUD_GOV ? "" : "/SemperAdminPortal";
 
+// GenAI build flag (POA&M 05). Off unless the build runs with the literal
+// GENAI_ENABLED=true. Off, every import of the Ask GunnyBot client
+// (src/components/domain/ask-portal.tsx) resolves to a notice-only stub at
+// build time, so the export carries no GenAI client code, key handling,
+// helper address or download link. Every deployed build runs with it off.
+// scripts/check-genai-strings.mjs proves the output in CI.
+const GENAI_ENABLED = process.env.GENAI_ENABLED === "true";
+const ASK_PORTAL_STUB = path.join(
+  process.cwd(),
+  "src",
+  "components",
+  "domain",
+  "ask-portal-disabled.tsx"
+);
+
 const nextConfig = {
   output: "export",
   ...(BASE_PATH ? { basePath: BASE_PATH, assetPrefix: BASE_PATH } : {}),
@@ -40,6 +55,29 @@ const nextConfig = {
   // the bundler from tracing into it. Remove this line once gray-matter moves to
   // 4.x, which dropped the coffee-script dependency.
   serverExternalPackages: ["gray-matter"],
+  // `next dev` runs Turbopack, which ignores the webpack hook below. The same
+  // swap there keeps dev matching the production build.
+  ...(GENAI_ENABLED
+    ? {}
+    : {
+        turbopack: {
+          resolveAlias: {
+            "@/components/domain/ask-portal":
+              "./src/components/domain/ask-portal-disabled.tsx",
+          },
+        },
+      }),
+  webpack: (config, { webpack }) => {
+    if (!GENAI_ENABLED) {
+      config.plugins.push(
+        new webpack.NormalModuleReplacementPlugin(
+          /^@\/components\/domain\/ask-portal$/,
+          ASK_PORTAL_STUB
+        )
+      );
+    }
+    return config;
+  },
 };
 
 export default nextConfig;
