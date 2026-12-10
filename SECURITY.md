@@ -42,6 +42,7 @@ The maintainers aim to acknowledge a report within 7 days and to publish a fix o
 - CI runs a regex secret scan on every push to `main`.
 - CI generates a CycloneDX SBOM and signs it with Cosign (keyless, Sigstore).
 - Dependabot opens weekly PRs against npm, pip, and GitHub Actions ecosystems.
+- CI builds the production bundle with `GENAI_ENABLED` unset and runs `scripts/check-genai-strings.mjs` against it on every pull request and in both deploy workflows. The check fails on any GenAI endpoint or loopback helper address in the output.
 
 ## Authoritative Files
 
@@ -49,6 +50,10 @@ The maintainers aim to acknowledge a report within 7 days and to publish a fix o
 - `.github/dependabot.yml` defines the SCA cadence.
 - `src/lib/security/audit-log.ts` documents the audit-log retention gap. Backend persistence is required before any DoD AU-11 claim.
 - `src/lib/security/cac-auth.ts` is a typed stub. CAC authentication is not enforced in the current static deployment.
+
+## GenAI (Ask GunnyBot)
+
+Ask GunnyBot is a planned capability. It is disabled and absent from every deployed build. The `GENAI_ENABLED` build flag defaults to off, and only the literal value `true` turns it on. Off, `next.config.mjs` swaps the GunnyBot client for a notice-only component at build time, so no GenAI client code, key handling, helper address, or helper download ships. No data leaves the browser for GenAI. The cloud.gov CSP `connect-src` allows `'self'` only. The helper source in `host-python/` and the client source in `src/lib/genai/` stay in the repository for review and are not served.
 
 ## Notes for DoD Reviewers
 

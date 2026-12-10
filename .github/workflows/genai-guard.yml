@@ -1,0 +1,66 @@
+# GenAI build-output guard (POA&M 05).
+#
+# Ask GunnyBot stays in the source as a planned capability but must be absent
+# from every production bundle. This job builds both production bundles with
+# GENAI_ENABLED unset (GitHub Pages and cloud.gov) and fails when
+# scripts/check-genai-strings.mjs finds a GenAI endpoint or loopback helper
+# address anywhere in the output. deploy.yml and deploy-cloudgov.yml run the
+# same check after their build step.
+name: GenAI guard
+
+on:
+  pull_request:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: genai-guard-${{ github.ref }}
+  cancel-in-progress: true
+
+env:
+  NEXT_TELEMETRY_DISABLED: "1"
+
+jobs:
+  guard:
+    name: Production bundles carry no GenAI client
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v7
+
+      - name: Setup Node
+        uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+
+      - name: Install dependencies
+        # Mirrors deploy.yml (npm issue 4828, Linux-only optional binaries).
+        run: |
+          npm ci --include=optional
+          npm install --no-save --include=optional --force lightningcss-linux-x64-gnu @img/sharp-linux-x64 @tailwindcss/oxide-linux-x64-gnu @tailwindcss/oxide-linux-x64-musl
+
+      - name: Guard script tests
+        run: npx vitest run scripts/__tests__/check-genai-strings.test.ts
+
+      - name: Build GitHub Pages bundle (GENAI_ENABLED unset)
+        run: |
+          unset GENAI_ENABLED
+          npm run build
+        env:
+          NEXT_PUBLIC_BASE_PATH: /SemperAdminPortal
+
+      - name: GenAI guard (GitHub Pages bundle)
+        run: node scripts/check-genai-strings.mjs out
+
+      - name: Build cloud.gov bundle (GENAI_ENABLED unset)
+        run: |
+          unset GENAI_ENABLED
+          npm run build:cloudgov
+
+      - name: GenAI guard (cloud.gov bundle)
+        run: node scripts/check-genai-strings.mjs out
