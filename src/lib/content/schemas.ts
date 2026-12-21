@@ -187,9 +187,11 @@ export const linkSchema = baseFrontmatter.extend({
  * entryType discriminator splits standard reports from portals and videos,
  * both of which share the same collection.
  *
- * category drives the eight section headers on /reports.
+ * category drives the section headers on /reports, one per category,
+ * nested under the groups in REPORT_GROUPS below.
  * cadence drives the run-schedule filter.
- * audience tags who has access at the source system level.
+ * audience tags who has access at the source system level and drives the
+ * audience filter.
  * entryType drives the render shape on the index page.
  */
 export const REPORT_CATEGORIES = [
@@ -201,8 +203,43 @@ export const REPORT_CATEGORIES = [
   "records-audits",
   "ttc",
   "tools",
+  "mcaat-admin",
+  "mcaat-special-pay",
+  "fa-checklists",
 ] as const;
 export type ReportCategory = (typeof REPORT_CATEGORIES)[number];
+
+/**
+ * Section groups on /reports. Routine reports carry the monthly and weekly
+ * S-1 work. Inspection readiness carries the MCAAT and IGMC Functional Area
+ * reports, which return leads to verify rather than inspection results.
+ * Every category belongs to exactly one group, enforced in the page.
+ */
+export const REPORT_GROUPS = [
+  {
+    id: "routine",
+    label: "Routine reports",
+    categories: [
+      "manpower",
+      "promotions",
+      "training",
+      "ompf-verification",
+      "entitlements",
+      "records-audits",
+      "ttc",
+      "tools",
+    ],
+  },
+  {
+    id: "inspection",
+    label: "Inspection readiness",
+    categories: ["mcaat-admin", "mcaat-special-pay", "fa-checklists"],
+  },
+] as const satisfies ReadonlyArray<{
+  id: string;
+  label: string;
+  categories: ReadonlyArray<ReportCategory>;
+}>;
 
 export const REPORT_CADENCES = [
   "non-routine",
