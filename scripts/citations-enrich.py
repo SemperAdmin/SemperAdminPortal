@@ -124,7 +124,7 @@ def order_body(kind, number, subj, purpose, doc_date, snap, has_url, keep="", cu
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--archive", default="E:\\GunnyBot\\Policies")
+    ap.add_argument("--archive", default=os.environ.get("AUDIT_ARCHIVE") or "D:\\GunnyBot\\Policies")
     ap.add_argument("--dry-run", action="store_true")
     ap.add_argument("--only", default="",
                     help="comma-separated entry filenames to process regardless of classification")

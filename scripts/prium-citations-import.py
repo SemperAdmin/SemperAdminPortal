@@ -21,12 +21,13 @@ The conversion carries known defects this script corrects:
 Usage:
   python scripts/prium-citations-import.py [--src PATH] [--dry-run]
 
-Default source: E:\\GunnyBot\\Policies\\PRIUM
+Default source: D:\\GunnyBot\\Policies\\PRIUM, or PRIUM under AUDIT_ARCHIVE when set
 """
 
 import argparse
 import collections
 import json
+import os
 import re
 import sys
 from pathlib import Path
@@ -206,7 +207,7 @@ Verify against the live manual before reporting a transaction:
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--src", default="E:\\GunnyBot\\Policies\\PRIUM")
+    ap.add_argument("--src", default=str(Path(os.environ.get("AUDIT_ARCHIVE") or "D:\\GunnyBot\\Policies") / "PRIUM"))
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args()
     src = Path(args.src)

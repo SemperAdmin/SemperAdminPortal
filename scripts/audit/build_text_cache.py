@@ -3,7 +3,11 @@ import json, os, sys
 from pathlib import Path
 import pymupdf
 
-ARCHIVE = Path(os.environ["AUDIT_ARCHIVE"]) if os.environ.get("AUDIT_ARCHIVE") else Path(r"E:\GunnyBot\Policies")
+# Policy archive. D: holds the current copy. The E: copy went stale after the
+# drive fault recorded in audit/2026-11-14-claims/WAVE-1-REPORT.md. Set
+# AUDIT_ARCHIVE to read from anywhere else. citations-enrich.py and
+# prium-citations-import.py share this default and this override.
+ARCHIVE = Path(os.environ["AUDIT_ARCHIVE"]) if os.environ.get("AUDIT_ARCHIVE") else Path(r"D:\GunnyBot\Policies")
 CACHE = Path(os.environ["AUDIT_TEXT_CACHE"]) if os.environ.get("AUDIT_TEXT_CACHE") else Path(__file__).resolve().parents[2] / ".superpowers" / "text-cache"
 MARK = "\n\f[[page {n}]]\n"
 SKIP_DIRS = ("_text", "_quarantine", "_broken_pdfs")
