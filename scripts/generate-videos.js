@@ -56,7 +56,18 @@ async function generateVideos() {
         summary = `Training on ${video.title}`;
       }
       if (summary.length > 160) {
-        summary = summary.substring(0, 157) + "...";
+        // The catalog owns summaries and holds them under 160 characters per
+        // CLAUDE.md 4.1. This trim is a safety net for one past the limit. It
+        // cuts at the last word break, so a page never ends mid-word, and it
+        // names the slug so the catalog entry gets fixed at the source.
+        const cut = summary.slice(0, 157);
+        const space = cut.lastIndexOf(" ");
+        summary =
+          (space > 100 ? cut.slice(0, space) : cut).replace(/[\s,.;:-]+$/, "") +
+          "...";
+        console.warn(
+          `[videos] WARN summary over 160 characters, trimmed at a word break: ${video.slug}. Shorten it in data/videos-marinenet.json.`
+        );
       }
 
       const source = video.source || {};
