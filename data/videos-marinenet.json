@@ -5047,7 +5047,7 @@
   {
     "slug": "manage-users-ia",
     "title": "Manage users IA",
-    "summary": "Managing user Information Assurance training dates. The IA training date carries forward into DoD E-ICAM, where the supervisor validates it at approval and recertification.",
+    "summary": "Managing user Information Assurance training dates. The IA date carries into DoD E-ICAM, where the supervisor validates it at approval and recertification.",
     "roles": [
       "admin",
       "leader"
@@ -6936,7 +6936,7 @@
   {
     "slug": "processing-suli-promotions",
     "title": "Processing SULI Promotions",
-    "summary": "SULI promotions ended 1 October 2026 under MARADMIN 222/26. Covers how SULI promotions ran as automatic selections against the cutting score and how they differed from regular and meritorious promotions.",
+    "summary": "SULI ended 1 October 2026 under MARADMIN 222/26. Covers how SULI ran as an automatic selection on the cutting score, unlike regular and meritorious promotion.",
     "roles": [
       "leader",
       "admin"
@@ -8524,7 +8524,7 @@
   {
     "slug": "suli-effective-dates-and-timing",
     "title": "SULI Effective Dates and Timing",
-    "summary": "SULI ended 1 October 2026 under MARADMIN 222/26. Walks you through the SULI dates, from the reenlistment signature date to the month-after eligibility rule and the resulting promotion date.",
+    "summary": "SULI ended 1 October 2026 under MARADMIN 222/26. Walks the SULI dates, from the reenlistment signature to the month-after eligibility rule and promotion date.",
     "roles": [
       "leader",
       "admin"
@@ -8542,7 +8542,7 @@
   {
     "slug": "suli-eligibility-requirements",
     "title": "SULI Eligibility Requirements",
-    "summary": "SULI ended 1 October 2026 under MARADMIN 222/26. Covers the SULI gates, 36 months in service, 12 months in grade as a Cpl, and the FY23 or later reenlistment no command waives.",
+    "summary": "SULI ended 1 October 2026 under MARADMIN 222/26. Covers the SULI gates, 36 months in service, 12 months as a Cpl, and an FY23 or later reenlistment.",
     "roles": [
       "leader",
       "admin"
