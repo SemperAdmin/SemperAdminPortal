@@ -206,6 +206,8 @@ Standing authoring rule. Read this list before shipping any content change.
 
 Impact check. Run `npm run audit:impact` before shipping an update entry. The script reads every MARADMIN, ALNAV, ALMAR, DoDI change and PAA dated after the date in `audit/last-run.json`, matches each amended, cancelled or implemented document against the references every live page cites plus the audit source map, and lists the pages it touches. It exits 1 when an impacted page carries a `lastVerified` older than the message or none at all. Pass `--since YYYY-MM-DD` to widen the window. Pass `--record` after a full source check to move the date forward to the newest indexed message. The script refuses `--record` while any page still needs a source check, `--force` overrides. The first run after an archive refresh rebuilds the amendment index and takes several minutes.
 
+Policy archive location. The current archive lives at `D:\GunnyBot\Policies`, and the text cache lives in the repo under `.superpowers/text-cache`. Set `AUDIT_ARCHIVE` to read from anywhere else. `npm run audit:impact`, `scripts/citations-enrich.py`, and `scripts/prium-citations-import.py` all share this default and this override. The E: copy is no longer current. It went stale after the drive fault recorded in `audit/2026-11-14-claims/WAVE-1-REPORT.md`. Dated audit reports and plans still name E: because the archive sat there when those runs happened.
+
 Field discipline.
 
 - `date` is when the portal reflected the change. `effectiveDate` is when the policy itself took effect. Carry both when they differ, the gap is honest.
