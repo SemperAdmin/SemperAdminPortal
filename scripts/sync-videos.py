@@ -120,6 +120,48 @@ def is_live(row: dict) -> bool:
     return True
 
 
+def series_slug(series: str, title: str) -> str:
+    """Slug for a video sharing its title with a video in another series."""
+    return slugify(f"{series} {title}")
+
+
+def assign_slugs(rows: list[dict], existing: dict[str, dict]) -> dict[int, str]:
+    """Map each publishable row index to its slug.
+
+    A title used once takes the plain title slug. A title shared across series
+    takes a series-qualified slug, except on the row already holding the plain
+    slug in the catalog, so a shipped page never changes address or video. A
+    row already published under its qualified slug keeps it after the other
+    row retires. The result does not depend on database row order.
+    """
+    groups: dict[str, list[int]] = {}
+    for index, row in enumerate(rows):
+        slug = slugify(row["Title"])
+        if slug and media_id(row["MarineNet URL"]) and is_live(row):
+            groups.setdefault(slug, []).append(index)
+
+    slugs: dict[int, str] = {}
+    for slug, members in groups.items():
+        prior = existing.get(slug) or {}
+        prior_id = media_id(prior.get("videoUrl", ""))
+        prior_series = (prior.get("source") or {}).get("title")
+        owners = [i for i in members if media_id(rows[i]["MarineNet URL"]) == prior_id]
+        if not owners and prior:
+            # The video was replaced under a new media id. Match on series.
+            owners = [
+                i for i in members if (rows[i]["Series"] or "").strip() == prior_series
+            ]
+        for i in members:
+            qualified = series_slug(rows[i]["Series"] or "", rows[i]["Title"])
+            if i in owners[:1]:
+                slugs[i] = slug
+            elif len(members) > 1 or qualified in existing:
+                slugs[i] = qualified
+            else:
+                slugs[i] = slug
+    return slugs
+
+
 def load_catalog() -> list[dict]:
     if not CATALOG_PATH.exists():
         return []
@@ -160,7 +202,9 @@ def build(rows: list[dict], existing: dict[str, dict]) -> tuple[dict[str, dict],
         "collisions": [],
     }
 
-    for row in rows:
+    slugs = assign_slugs(rows, existing)
+
+    for index, row in enumerate(rows):
         raw_title = row["Title"] or ""
         title = raw_title.strip()
         if not title:
@@ -177,12 +221,18 @@ def build(rows: list[dict], existing: dict[str, dict]) -> tuple[dict[str, dict],
                 report["unpublished"].append({"title": title, "note": url})
             continue
 
-        slug = slugify(title)
-        if not slug:
+        if not slugify(title):
             continue
         if not is_live(row):
-            report["retired"].append({"slug": slug, "title": title})
+            report["retired"].append(
+                {
+                    "slug": slugify(title),
+                    "qualified": series_slug(row["Series"] or "", title),
+                    "title": title,
+                }
+            )
             continue
+        slug = slugs[index]
         if slug in catalog:
             report["collisions"].append({"slug": slug, "title": title})
             continue
@@ -220,7 +270,9 @@ def build(rows: list[dict], existing: dict[str, dict]) -> tuple[dict[str, dict],
 
 def retired_slugs(report: dict, catalog: dict[str, dict]) -> set[str]:
     """Slugs of retired rows, minus any slug a live row still claims."""
-    return {item["slug"] for item in report["retired"]} - set(catalog)
+    return {
+        slug for item in report["retired"] for slug in (item["slug"], item["qualified"])
+    } - set(catalog)
 
 
 def resolve_db(arg_db: str | None) -> Path:
@@ -285,7 +337,15 @@ def run_check(rows: list[dict]) -> int:
         for item in report["unpublished"]:
             print(f"    {item['title']}  ->  {item['note']}")
 
-    if missing or mismatched or lingering:
+    if report["collisions"]:
+        print(
+            "[videos-audit] FAIL published twice under one series and title: "
+            f"{len(report['collisions'])}"
+        )
+        for item in report["collisions"]:
+            print(f"    collision  {item['slug']}  from {item['title']}")
+
+    if missing or mismatched or lingering or report["collisions"]:
         print("[videos-audit] FAILED. Run npm run videos:pull to reconcile.")
         return 1
     print("[videos-audit] PASS. Every published video has a catalog entry.")

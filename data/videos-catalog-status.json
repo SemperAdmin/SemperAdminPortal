@@ -1,8 +1,8 @@
 {
-  "pulledAt": "2026-11-09",
-  "dbRowsTotal": 1218,
-  "dbPublished": 605,
-  "catalogEntries": 605,
+  "pulledAt": "2026-12-21",
+  "dbRowsTotal": 1130,
+  "dbPublished": 662,
+  "catalogEntries": 662,
   "unpublishedCount": 8,
   "unpublished": [
     {
@@ -38,8 +38,10 @@
       "note": "Video Outdated"
     }
   ],
-  "retiredCount": 1,
+  "retiredCount": 3,
   "retired": [
+    "Administration",
+    "Readiness and Family Readiness",
     "Reviewing Awards for Context and Format"
   ]
 }

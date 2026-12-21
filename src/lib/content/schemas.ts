@@ -49,24 +49,6 @@ const ALLOWED_VIDEO_HOSTS = [
   "mcele.usmc.mil",
 ] as const;
 
-/**
- * Pages predating the 2026-08-08 URL sweep whose underlying video is gone or
- * was never recorded. Each one points at a placeholder or a dead host and is
- * pending a retire-or-record decision.
- *
- * This list only shrinks. Do not add to it. A new page failing the host check
- * has a real defect, and the fix is a working URL, not an exemption. Delete
- * the constant and the refinement branch reading it once the list is empty.
- */
-const VIDEO_URL_QUARANTINE = new Set([
-  "fitrep-self-input",
-  "how-to-set-alerts-for-new-videos",
-  "navmc-11000-walkthrough",
-  "pft-grading-overview",
-  "promotion-board-records",
-  "separation-packet-flow",
-]);
-
 function videoUrlProblem(url: string): string | null {
   let parsed: URL;
   try {
@@ -102,7 +84,6 @@ export const videoSchema = baseFrontmatter
     relatedPolicies: z.array(z.string()).default([]),
   })
   .superRefine((value, ctx) => {
-    if (VIDEO_URL_QUARANTINE.has(value.slug)) return;
     // youtubeUrl is off-platform on purpose and carries its own host, so it
     // sits outside this check.
     for (const field of ["videoUrl", "mceleUrl"] as const) {

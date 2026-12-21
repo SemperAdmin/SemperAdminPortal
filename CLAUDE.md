@@ -252,6 +252,10 @@ Slug rule. Every non-alphanumeric run collapses to a single hyphen.
 stripping punctuation instead of replacing it produces a second slug for the
 same video, which is how nine duplicate pages appeared before 2026-08-08.
 
+Shared titles. Two videos in different series sharing one title take a slug
+prefixed with the series, such as `semper-scribe-endorsements`. A page already
+shipped keeps its plain slug.
+
 Canonical video URL. One host, built from the MCeLE media id:
 `https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=`
 Do not author `marinenet.marines.mil/<series>/<slug>` addresses. Those resolve
