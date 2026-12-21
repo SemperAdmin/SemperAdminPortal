@@ -364,6 +364,24 @@
     "lastVerified": "2025-09-28"
   },
   {
+    "slug": "agreements-and-understandings",
+    "title": "Agreements and Understandings",
+    "summary": "Builds a Memorandum of Agreement or Understanding in Semper Scribe, from naming both activities through signatures and export.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101318E99E43",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101318E99E43",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "alpha-roster-with-ruc-and-mcc-prompts",
     "title": "Alpha Roster With RUC and MCC Prompts",
     "summary": "Shows you how to build an alpha roster in Cognos with RUC and MCC prompts, a hidden name sort, and a count check against the RUC total.",
@@ -397,6 +415,24 @@
       "url": ""
     },
     "lastVerified": "2025-09-28"
+  },
+  {
+    "slug": "amhs-messages",
+    "title": "AMHS Messages",
+    "summary": "Builds an AMHS message in Semper Scribe, from date time group and header through references and text, then copies or exports it.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101306C76C0A",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101306C76C0A",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "anatomy-of-a-citation",
@@ -504,6 +540,24 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
+  },
+  {
+    "slug": "assemble-a-package",
+    "title": "Assemble a Package",
+    "summary": "Joins a basic letter and its endorsements into one PDF in Semper Scribe, with parts in order and one page count.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1013214B6342",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1013214B6342",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "assigned-attached-detached-and-non-deployable-getting-the-numbers-right",
@@ -1004,6 +1058,24 @@
     "lastVerified": "2024-12-29"
   },
   {
+    "slug": "batch-generate",
+    "title": "Batch Generate",
+    "summary": "Turns one letter and a roster into a separate PDF for every row in Semper Scribe.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10133E8EA93D",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10133E8EA93D",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "board-member-navigating-the-awards-board-process",
     "title": "Board Member - Navigating the Awards Board Process",
     "summary": "Walks an awards board member through iAPS, from Tasks and nominee packages to the Summary of Action, Citation, Attachments, History and Comments, and the vote.",
@@ -1180,6 +1252,42 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
+  },
+  {
+    "slug": "building-section-i",
+    "title": "Building Section I",
+    "summary": "Covers four ways to build Section I in the FitRep Evaluator, how each uses your justifications, and finishing the comments in your own words.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1021608AB892",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1021608AB892",
+    "source": {
+      "title": "FitRep Evaluator",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "business-and-executive-correspondence",
+    "title": "Business and Executive Correspondence",
+    "summary": "Builds a business letter, executive correspondence, and two Defense Logistics Agency formats in Semper Scribe.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101341B8192D",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101341B8192D",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "business-date-time-functions-and-expressions",
@@ -1391,6 +1499,42 @@
     "lastVerified": "2026-10-15"
   },
   {
+    "slug": "change-transmittals-and-secnav-directives",
+    "title": "Change Transmittals and SECNAV Directives",
+    "summary": "Builds a change transmittal, a SECNAV instruction, and a SECNAV notice in Semper Scribe.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10136710BD87",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10136710BD87",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "check-before-you-export",
+    "title": "Check Before You Export",
+    "summary": "Uses Compliance Issues, Proofread, Find and Replace, and Compare Revisions in Semper Scribe before you export.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101376E0170E",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101376E0170E",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "childcare-provider-travel-pilot",
     "title": "Childcare Provider Travel Pilot",
     "summary": "Covers the Childcare Provider Travel Pilot, who qualifies, what it pays, and how you build and file the claim, per JTR par. 050108 and MARADMIN 537/24.",
@@ -1460,6 +1604,24 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
+  },
+  {
+    "slug": "classification-markings-and-cui",
+    "title": "Classification Markings and CUI",
+    "summary": "Adds banner lines, a CUI block, and portion marks to a Semper Scribe document, then checks the output.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10138D79E884",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10138D79E884",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "cleaning-text-and-converting-types",
@@ -1566,6 +1728,24 @@
       "url": ""
     },
     "lastVerified": "2025-02-06"
+  },
+  {
+    "slug": "cola-applications-navmc-11106",
+    "title": "COLA Applications (NAVMC 11106)",
+    "summary": "Builds a cost of living allowance application on the NAVMC 11106 in Semper Scribe, Parts A through D, then exports it.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101352D3BC3A",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101352D3BC3A",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "combat-and-administrative-replacements",
@@ -1743,6 +1923,25 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
+  },
+  {
+    "slug": "commander-s-non-medical-assessments",
+    "title": "Commander's Non-Medical Assessments",
+    "summary": "Compares the Physical Evaluation Board and limited duty non-medical assessments, who receives each one, and the five-day clock.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10182A03EB7C",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10182A03EB7C",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "commenting-your-expressions",
@@ -1954,6 +2153,24 @@
     "lastVerified": "2026-11-09"
   },
   {
+    "slug": "conditional-release-dd-368",
+    "title": "Conditional Release (DD 368)",
+    "summary": "Builds a DD Form 368 conditional release request in Semper Scribe, section by section, then exports it.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101392B2F344",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101392B2F344",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "confirming-the-not-rec-page-11",
     "title": "Confirming the Not Rec Page 11",
     "summary": "Shows you how to confirm a not rec posted and its Page 11 is written, acknowledged, and on file through O-RMA, per MARADMIN 559/23 and MCTFS PRIUM 70607.",
@@ -2143,6 +2360,24 @@
       "url": ""
     },
     "lastVerified": "2025-10-12"
+  },
+  {
+    "slug": "counseling-worksheets",
+    "title": "Counseling Worksheets",
+    "summary": "Plans and records a counseling session with the Semper Scribe worksheet, from occasion through functional areas and targets.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014007F158E",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014007F158E",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "count-function",
@@ -2652,6 +2887,24 @@
     "lastVerified": "2026-11-09"
   },
   {
+    "slug": "dependency-applications-navmc-10922",
+    "title": "Dependency Applications (NAVMC 10922)",
+    "summary": "Builds a NAVMC 10922 dependency application in Semper Scribe and exports it for the attesting officer.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10141069CAD5",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10141069CAD5",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "deployed-per-diem-basics",
     "title": "Deployed Per Diem - Basics",
     "summary": "Explains what deployed per diem pays Marines under the Unit Deployment Program, when it starts and stops, and your role verifying the claim, per the JTR.",
@@ -2857,6 +3110,24 @@
     "lastVerified": "2026-06-02"
   },
   {
+    "slug": "directed-comments",
+    "title": "Directed Comments",
+    "summary": "Covers prescribed directed comments in the FitRep Evaluator, how to fill in the blanks, and how to spot an adverse comment.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10217A2124D9",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10217A2124D9",
+    "source": {
+      "title": "FitRep Evaluator",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "directives-management-0106",
     "title": "Directives Management - 0106",
     "summary": "Training on Directives Management - 0106",
@@ -2872,6 +3143,25 @@
       "url": ""
     },
     "lastVerified": "2024-12-29"
+  },
+  {
+    "slug": "disability-retirement-processing-dd-2656-and-sbp",
+    "title": "Disability Retirement Processing, DD 2656 and SBP",
+    "summary": "Covers disposition instructions after a board finding, the Survivor Benefit Plan, and the DD Form 2656 for a disability retirement.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101941C5CD9E",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101941C5CD9E",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "discount-meal-rate-dmr-advance-party-and-main-body",
@@ -2957,24 +3247,6 @@
       "url": ""
     },
     "lastVerified": "2025-05-18"
-  },
-  {
-    "slug": "dislocation-allowance-dla",
-    "title": "Dislocation Allowance (DLA)",
-    "summary": "Covers what DLA reimburses on a PCS, the one-per-fiscal-year limit and its exceptions, and who qualifies with or without dependents, per JTR Chapter 5.",
-    "roles": [
-      "admin",
-      "leader"
-    ],
-    "durationSeconds": 0,
-    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6384BFE98A85",
-    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6384BFE98A85",
-    "source": {
-      "title": "Pay and Entitlements",
-      "publisher": "MCeLE",
-      "url": ""
-    },
-    "lastVerified": "2026-11-09"
   },
   {
     "slug": "dislocation-allowance-dla-basics-and-eligibility",
@@ -3189,6 +3461,25 @@
     "lastVerified": "2026-11-09"
   },
   {
+    "slug": "duty-limitation-codes-in-mctfs",
+    "title": "Duty Limitation Codes in MCTFS",
+    "summary": "Covers the MCTFS duty limitation entry, the codes your unit reports, and the codes only Headquarters reports.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10183F29EDEE",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10183F29EDEE",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "duty-limitation-tracking-roster",
     "title": "Duty Limitation Tracking Roster",
     "summary": "Shows you how to build a duty limitation roster in Cognos, current row only, admin codes by Marine, and medical codes as counts only.",
@@ -3344,6 +3635,24 @@
       "url": ""
     },
     "lastVerified": "2025-12-19"
+  },
+  {
+    "slug": "export-pdf-and-word",
+    "title": "Export PDF and Word",
+    "summary": "Exports a Semper Scribe letter as a PDF or Word document and handles the sensitive data check.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014397474FD",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014397474FD",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "family-relocation-administrative-prep-24-18-months",
@@ -3558,6 +3867,24 @@
       "url": ""
     },
     "lastVerified": "2026-11-09"
+  },
+  {
+    "slug": "fitrep-evaluator-what-it-is-and-what-it-is-not",
+    "title": "What It Is and What It Is Not",
+    "summary": "Introduces the FitRep Evaluator, a practice aid for Reporting Seniors. Covers the rules you accept, where drafts live, and what it never does.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102235F2434D",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102235F2434D",
+    "source": {
+      "title": "FitRep Evaluator",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "flight-deck-duty-pay-evolutions-proration-and-restrictions",
@@ -3945,6 +4272,24 @@
     "lastVerified": "2026-06-02"
   },
   {
+    "slug": "gunnybot",
+    "title": "GunnyBot",
+    "summary": "Covers what GunnyBot does in Semper Scribe, what it sends, how to set it up, and where it appears in the app.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014488F2B05",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014488F2B05",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "hardship-duty-pay-location-hdp-l",
     "title": "Hardship Duty Pay Location (HDP-L)",
     "summary": "Covers what HDP-L pays, the 31-day rule, the location and rate tables, and your role verifying the claim, per 37 U.S.C. 352 and DoD FMR Vol 7A, Ch 17.",
@@ -4028,6 +4373,25 @@
       "url": ""
     },
     "lastVerified": "2024-12-29"
+  },
+  {
+    "slug": "home-awaiting-orders-eas-and-retirement-while-the-peb-is-pending",
+    "title": "Home Awaiting Orders, EAS, and Retirement While the PEB Is Pending",
+    "summary": "Covers home awaiting orders, end of contract, and retirement requests while a Physical Evaluation Board is pending, and who approves each.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1019572062FA",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1019572062FA",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "hostile-fire-pay",
@@ -4118,6 +4482,25 @@
       "url": ""
     },
     "lastVerified": "2026-08-29"
+  },
+  {
+    "slug": "how-the-program-works",
+    "title": "How the Program Works",
+    "summary": "Walks the limited duty path, from the physician's options through the medical board and its outcomes, and who decides at each step.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10184D01773B",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10184D01773B",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "how-to-access-tfsms",
@@ -4525,6 +4908,24 @@
     "lastVerified": "2025-10-01"
   },
   {
+    "slug": "import-any-old-letter",
+    "title": "Import Any Old Letter",
+    "summary": "Brings an existing letter into Semper Scribe from Word, PDF, pasted text, a template, or a data package.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10145FFD78F2",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10145FFD78F2",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "index-function",
     "title": "INDEX Function",
     "summary": "Training on INDEX Function",
@@ -4574,6 +4975,43 @@
       "url": ""
     },
     "lastVerified": "2026-06-02"
+  },
+  {
+    "slug": "inspection-ready-the-fa-checklist",
+    "title": "Inspection Ready, The FA Checklist",
+    "summary": "Covers the Survivor Benefit Plan and limited duty questions on the separations checklist, plus order rules the checklist misses.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101965BC79CC",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101965BC79CC",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "install-it-and-work-offline",
+    "title": "Install It and Work Offline",
+    "summary": "Installs Semper Scribe as an app, uses it with no network connection, and covers the command palette.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101461486EE1",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101461486EE1",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "install-websites-as-apps",
@@ -4974,6 +5412,25 @@
     "lastVerified": "2024-12-29"
   },
   {
+    "slug": "light-duty-and-the-90-day-clock",
+    "title": "Light Duty and the 90-Day Clock",
+    "summary": "Covers what light duty is, how it is documented, the 60 and 90 day marks, and the fitness test rules.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101850F8FEE9",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101850F8FEE9",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "llm-capabilities-and-limitations",
     "title": "LLM Capabilities and Limitations",
     "summary": "Covers what a large language model does well, where it fails, and a live six-prompt test on ChatGPT, per NAVMC 5239.1.",
@@ -5237,6 +5694,24 @@
     "lastVerified": "2024-12-29"
   },
   {
+    "slug": "marking-the-attributes-sections-d-to-h",
+    "title": "Marking the Attributes, Sections D to H",
+    "summary": "Marks one attribute start to finish in the FitRep Evaluator, works Sections D to H in order, and fixes a mark from the review screen.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102186285985",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102186285985",
+    "source": {
+      "title": "FitRep Evaluator",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "master-detail-relationship",
     "title": "Master Detail Relationship",
     "summary": "Master Detail Relationship.",
@@ -5340,6 +5815,25 @@
     "lastVerified": "2025-10-26"
   },
   {
+    "slug": "medical-extensions-on-the-navmc-321m",
+    "title": "Medical Extensions on the NAVMC 321M",
+    "summary": "Covers voluntary medical extensions on the NAVMC 321M, including who approves, what goes with the form, and how long one runs.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101862E31F27",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101862E31F27",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "medical-family-administrative-preparation-18-12-months",
     "title": "Medical, Family & Administrative Preparation (18-12 Months)",
     "summary": "Covers medical reviews, service treatment records, deployment exposures, VSOs, and BDD, plus family meetings, spouse jobs, and schools at 18-12 months.",
@@ -5355,6 +5849,25 @@
       "url": ""
     },
     "lastVerified": "2025-10-26"
+  },
+  {
+    "slug": "medical-hold-at-the-convenience-of-the-government",
+    "title": "Medical Hold at the Convenience of the Government",
+    "summary": "Separates a voluntary medical extension from an involuntary medical hold, then covers the four reasons and the 60-day limit.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101878A70759",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101878A70759",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "meeting-of-the-minds-afternoon-20250702",
@@ -5533,6 +6046,24 @@
     "lastVerified": "2026-08-29"
   },
   {
+    "slug": "memorandums",
+    "title": "Memorandums",
+    "summary": "Covers picking and building a Memorandum for the Record, a From-To Memorandum, or a Letterhead Memorandum in Semper Scribe.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10147683EE7D",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10147683EE7D",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "min-function",
     "title": "MIN Function",
     "summary": "Training on MIN Function",
@@ -5704,6 +6235,24 @@
     "lastVerified": "2026-08-29"
   },
   {
+    "slug": "multiple-address-letters",
+    "title": "Multiple-Address Letters",
+    "summary": "Addresses one letter to several commands in Semper Scribe, builds the To block, then finishes and exports.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014817F20C3",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014817F20C3",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "multiple-pages-and-an-export-to-excel-page",
     "title": "Multiple Pages and an Export to Excel Page",
     "summary": "Shows you how to add pages to a Cognos report, build a flat Excel export page, and hide it on screen with a render variable.",
@@ -5840,6 +6389,24 @@
       "url": ""
     },
     "lastVerified": "2025-01-03"
+  },
+  {
+    "slug": "never-lose-a-draft",
+    "title": "Never Lose a Draft",
+    "summary": "Covers saving, finding, comparing, and recovering drafts in Semper Scribe, plus backing up outside the browser.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014966BE76E",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1014966BE76E",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "new-dd-form-137-secondary-dependency-application",
@@ -6127,6 +6694,25 @@
     "lastVerified": "2025-06-02"
   },
   {
+    "slug": "non-deployable-for-more-than-12-months",
+    "title": "Non-Deployable for More Than 12 Months",
+    "summary": "Covers the retention evaluation after 12 months non-deployable, including the three outcomes, who decides, and who is exempt.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10188E0319DE",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10188E0319DE",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "non-mandatory-use-of-the-travel-card",
     "title": "Non-Mandatory use of the Travel Card",
     "summary": "Covers who stays exempt from mandatory travel card use, the rules for voluntary use, and when a commander requires a card anyway, per DoD GTCC Regulations 0407.",
@@ -6247,6 +6833,24 @@
       "url": ""
     },
     "lastVerified": "2026-06-02"
+  },
+  {
+    "slug": "orders-and-bulletins",
+    "title": "Orders and Bulletins",
+    "summary": "Builds a Marine Corps Order and a Marine Corps Bulletin in Semper Scribe, from order header through body.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101500847199",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101500847199",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "originating-an-award-in-iaps",
@@ -6521,6 +7125,24 @@
     "lastVerified": "2026-10-15"
   },
   {
+    "slug": "page-eleven-entries-navmc-118-11",
+    "title": "Page Eleven Entries (NAVMC 118(11))",
+    "summary": "Builds a Page 11 entry on the NAVMC 118(11) in Semper Scribe from a template, fills the blanks, and exports it.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10151E11C817",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10151E11C817",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "page-layout-with-tables-blocks-and-singletons",
     "title": "Page Layout with Tables, Blocks and Singletons",
     "summary": "Shows you how to lay out a Cognos page with tables, blocks, and singletons, headline numbers on top and a list inside a cell.",
@@ -6554,6 +7176,44 @@
       "url": ""
     },
     "lastVerified": "2024-12-29"
+  },
+  {
+    "slug": "pcs-deployment-reenlistment-and-fitness-reports",
+    "title": "PCS, Deployment, Reenlistment, and Fitness Reports",
+    "summary": "Covers how limited duty affects deployment, PCS, reenlistment, and fitness reports, and who makes each decision.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10189DD06355",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10189DD06355",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "permanent-and-expanded-permanent-limited-duty",
+    "title": "Permanent and Expanded Permanent Limited Duty",
+    "summary": "Covers who qualifies for permanent limited duty, how to request it, and what the command owes after approval.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10197D330161",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10197D330161",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "personnel-admin-advisory-paa",
@@ -7403,6 +8063,62 @@
     "lastVerified": "2026-08-29"
   },
   {
+    "slug": "reevaluation-and-the-60-day-advisory",
+    "title": "Reevaluation and the 60-Day Advisory",
+    "summary": "Covers scheduling the limited duty reevaluation 60 days out, reading the system advisory, and the reevaluation outcomes.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101902239C00",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101902239C00",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "references-enclosures-and-via",
+    "title": "References, Enclosures, and Via",
+    "summary": "Adds Via addressees, references, and enclosures to a Semper Scribe letter.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1015208950CB",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1015208950CB",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "referral-into-the-ides",
+    "title": "Referral into the IDES",
+    "summary": "Covers the path after referral into the Integrated Disability Evaluation System, who reports which code, and the command's duties.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101981D643F4",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101981D643F4",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "register-for-training",
     "title": "Register for training",
     "summary": "Training on Register for training",
@@ -7750,6 +8466,25 @@
     "lastVerified": "2026-10-15"
   },
   {
+    "slug": "reserve-marines-on-limited-duty",
+    "title": "Reserve Marines on Limited Duty",
+    "summary": "Covers the 30-day line for Reserve Marines, line of duty benefits, and extensions through the Wounded Warrior Regiment.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10199BAB56BD",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10199BAB56BD",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "responsibilities-by-role",
     "title": "Responsibilities by Role",
     "summary": "Covers GTCC program duties by role, from GSA and OUSD down through DTMO, DFAS, component heads, CBA managers, and individual cardholders.",
@@ -7942,6 +8677,24 @@
     "lastVerified": "2024-12-27"
   },
   {
+    "slug": "saving-resuming-and-settings",
+    "title": "Saving, Resuming, and Settings",
+    "summary": "Covers autosave and resume in the FitRep Evaluator, downloading your own copy of a draft, and your settings.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10219F5D8976",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10219F5D8976",
+    "source": {
+      "title": "FitRep Evaluator",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "scoring-and-performance-anchored-rating-scales-pars",
     "title": "Scoring and Performance Anchored Rating Scales (PARS)",
     "summary": "Training on Scoring and Performance Anchored Rating Scales (PARS)",
@@ -8031,6 +8784,42 @@
     "lastVerified": "2024-12-29"
   },
   {
+    "slug": "semper-scribe-endorsements",
+    "title": "Endorsements",
+    "summary": "Builds new-page and same-page endorsements in Semper Scribe, identifies the basic letter, and continues the numbering.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101429EA6E04",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101429EA6E04",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "semper-scribe-what-it-is-and-what-it-is-not",
+    "title": "What It Is and What It Is Not",
+    "summary": "Introduces Semper Scribe, including what the app does, where your work is stored, and why it is not an official system.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1015957C256C",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1015957C256C",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "sender-s-symbol",
     "title": "Sender’s Symbol",
     "summary": "Sender’s Symbol.",
@@ -8065,6 +8854,42 @@
     "lastVerified": "2026-08-08"
   },
   {
+    "slug": "set-up-your-profile",
+    "title": "Set Up Your Profile",
+    "summary": "Sets up your Semper Scribe profile and formatting defaults, so new documents start with your unit and signature filled in.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101533B3FC88",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101533B3FC88",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "setting-up-an-evaluation",
+    "title": "Setting Up an Evaluation",
+    "summary": "Sets up a FitRep Evaluator draft with the Marine, period, occasion, Section H question, and Reporting Senior defaults.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10220409CDD0",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10220409CDD0",
+    "source": {
+      "title": "FitRep Evaluator",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "setting-up-microsoft-skills-initiative-account",
     "title": "Setting Up Microsoft Skills Initiative Account",
     "summary": "Walks you through registering for the Microsoft Skills Initiative Learner Experience portal and using the Microsoft Learning Assistant.",
@@ -8080,6 +8905,24 @@
       "url": ""
     },
     "lastVerified": "2025-05-02"
+  },
+  {
+    "slug": "share-review-and-sign",
+    "title": "Share, Review, and Sign",
+    "summary": "Shares a Semper Scribe draft by protected link, collects review comments, and sets it up for a CAC signature.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1015437B165B",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1015437B165B",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "sharepoint-and-json-scripting-support",
@@ -8396,6 +9239,24 @@
       "url": ""
     },
     "lastVerified": "2026-11-09"
+  },
+  {
+    "slug": "staffing-papers",
+    "title": "Staffing Papers",
+    "summary": "Builds an information paper, position paper, decision paper, and coordination page in Semper Scribe.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101556945F48",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101556945F48",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "staying-current-with-rapid-technology-changes",
@@ -8859,6 +9720,25 @@
     "lastVerified": "2024-12-30"
   },
   {
+    "slug": "temporary-limited-duty-periods-and-who-approves-them",
+    "title": "Temporary Limited Duty Periods and Who Approves Them",
+    "summary": "Covers which temporary limited duty periods the treatment facility approves, which go to Headquarters, and how the system counts.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101911568ADD",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101911568ADD",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "temporary-lodging-allowance-tla",
     "title": "Temporary Lodging Allowance (TLA)",
     "summary": "Covers the OCONUS Temporary Lodging Allowance, when it applies, the 60-day window, and your role with the command, per DoD FMR Vol 7A, Ch 68.",
@@ -8959,6 +9839,24 @@
       "url": ""
     },
     "lastVerified": "2026-04-08"
+  },
+  {
+    "slug": "the-aa-form-navmc-10274",
+    "title": "The AA Form (NAVMC 10274)",
+    "summary": "Builds a NAVMC 10274 Administrative Action form in Semper Scribe and exports it ready for signature.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101571A20F29",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101571A20F29",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "the-asr-how-the-mc-decides-what-it-buys",
@@ -9065,6 +9963,24 @@
     "lastVerified": "2026-08-29"
   },
   {
+    "slug": "the-left-to-right-marking-method",
+    "title": "The Left-to-Right Marking Method",
+    "summary": "Explains why evaluators mark left to right, how the three buttons work, and why evidence comes before the grade.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1022130108D2",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1022130108D2",
+    "source": {
+      "title": "FitRep Evaluator",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "the-lifecycle-of-a-marine-corps-award",
     "title": "The Lifecycle of a Marine Corps Award",
     "summary": "The Lifecycle of a Marine Corps Award.",
@@ -9082,6 +9998,25 @@
       "url": ""
     },
     "lastVerified": "2026-06-02"
+  },
+  {
+    "slug": "the-limited-duty-coordinator",
+    "title": "The Limited Duty Coordinator",
+    "summary": "Covers the limited duty coordinator's written appointment, tracking duties, and case file.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101926FC39D3",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101926FC39D3",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "the-paper-trail-marine-corps-counseling-and-documentation",
@@ -9138,6 +10073,24 @@
     "lastVerified": "2026-08-29"
   },
   {
+    "slug": "the-summary-export-and-keying-checklist",
+    "title": "The Summary, Export, and Keying Checklist",
+    "summary": "Reads and exports the FitRep Evaluator summary, then uses it as a keying sheet for the real report in the official system.",
+    "roles": [
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102220BCE112",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102220BCE112",
+    "source": {
+      "title": "FitRep Evaluator",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "the-t-o-review-battle-rhythm",
     "title": "The T/O Review Battle Rhythm",
     "summary": "Builds a repeatable T/O review battle rhythm, when to pull, what to check each cycle, how to tie it to the CSR and TOECRs, and the commander brief.",
@@ -9170,6 +10123,43 @@
       "url": ""
     },
     "lastVerified": "2026-08-29"
+  },
+  {
+    "slug": "the-unit-punishment-book-navmc-10132",
+    "title": "The Unit Punishment Book (NAVMC 10132)",
+    "summary": "Takes a NAVMC 10132 unit punishment book in Semper Scribe from new case through each signature to unit diary handoff.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101614637C29",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101614637C29",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "tla-packets",
+    "title": "TLA Packets",
+    "summary": "Builds a temporary lodging allowance packet in Semper Scribe, from orders and request through lodging log and supporting entries.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101564695F7F",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101564695F7F",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "toecrs-how-force-structure-changes-get-made",
@@ -9240,6 +10230,25 @@
       "url": ""
     },
     "lastVerified": "2026-08-08"
+  },
+  {
+    "slug": "tracking-light-and-limited-duty-in-umsr",
+    "title": "Tracking Light and Limited Duty in UMSR",
+    "summary": "Covers reporting light duty in UMSR, limited duty in both UMSR and MCTFS, and pregnancy on official notification.",
+    "roles": [
+      "admin",
+      "leader",
+      "commander"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1019314B09B1",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1019314B09B1",
+    "source": {
+      "title": "Limited Duty",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "tracking-personnel-movement",
@@ -9980,6 +10989,24 @@
     "lastVerified": "2024-12-29"
   },
   {
+    "slug": "volumes-and-technical-publications",
+    "title": "Volumes and Technical Publications",
+    "summary": "Sets up a policy volume and an I-type technical publication in Semper Scribe, including chapters, header, and distribution.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101582D4EE0A",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=101582D4EE0A",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
+  },
+  {
     "slug": "what-are-remedial-promotions",
     "title": "What Are Remedial Promotions",
     "summary": "Explains how late data becomes a remedial promotion, when it posts, and what your commander still controls, per MARADMIN 559/23 and MCO P1400.32D.",
@@ -10482,6 +11509,24 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
+  },
+  {
+    "slug": "your-first-basic-letter",
+    "title": "Your First Basic Letter",
+    "summary": "Builds a complete basic letter in Semper Scribe, checks it, and exports it ready for signature.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10160A971FB7",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10160A971FB7",
+    "source": {
+      "title": "Semper Scribe",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-20"
   },
   {
     "slug": "your-orders-and-your-monitor",

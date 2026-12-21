@@ -37,12 +37,6 @@ const FOLDER_OVERRIDES = {
   "Excel Beginner": "Excel",
   "Excel Challenge": "Excel",
   "Excel Intermediate": "Excel",
-  // Custom videos with " source" suffix — route to Semper Admin folder
-  "Fitrep self input source": "FITREP",
-  "NAVMC 11000 walkthrough source": "Semper Admin",
-  "PFT grading overview source": "Semper Admin",
-  "Promotion board records review source": "Semper Admin",
-  "Separation packet flow source": "Semper Admin",
 };
 
 const IMAGE_EXTS = new Set([
