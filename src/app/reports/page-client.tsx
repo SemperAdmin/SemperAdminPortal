@@ -15,15 +15,20 @@ import {
   LayoutDashboard,
   PlayCircle,
   AlertTriangle,
+  ShieldCheck,
+  Coins,
+  ListChecks,
 } from "lucide-react";
 import { PageHeader } from "@/components/domain/page-header";
 import { MetaRow } from "@/components/domain/meta-row";
+import { FilterBar, type FilterChip } from "@/components/domain/filter-bar";
 import { StatusPill } from "@/components/ui/status-pill";
 import { RoleChip } from "@/components/domain/role-chip";
 import type { Role } from "@/lib/roles";
 import reportsData from "@/generated/reports.json";
 import {
   REPORT_CATEGORIES,
+  REPORT_GROUPS,
   type ReportCategory,
   type ReportCadence,
   type ReportAudience,
@@ -98,6 +103,21 @@ const CATEGORY_META: Record<
     label: "Tools",
     description: "Builders and utilities supporting the report catalog.",
     icon: Wrench,
+  },
+  "mcaat-admin": {
+    label: "MCAAT Admin Checks",
+    description: "By-name findings from the MCAAT Admin checklist, with a scorecard. Rows cleared by an R168 ZZ drop off.",
+    icon: ShieldCheck,
+  },
+  "mcaat-special-pay": {
+    label: "MCAAT Special Pays",
+    description: "Open, credit, checkage, gap, and overlap checks for the 11 special pays, with a scorecard.",
+    icon: Coins,
+  },
+  "fa-checklists": {
+    label: "IGMC Functional Area",
+    description: "Unit S-1 reports covering 76 of 89 reportable IGMC FA checklist items. Each shows your own unit.",
+    icon: ListChecks,
   },
 };
 
@@ -309,8 +329,42 @@ function PortalCard({ r }: { r: ReportData }) {
 // audience chips on the card and does not gate visibility.
 const ALL_REPORTS = reportsData as ReportData[];
 
+// Each category renders inside exactly one group. A category missing from
+// REPORT_GROUPS would vanish from the page without a word, so the build fails
+// here instead.
+const GROUPED_CATEGORIES = new Set<ReportCategory>(
+  REPORT_GROUPS.flatMap((g) => g.categories)
+);
+const UNGROUPED = REPORT_CATEGORIES.filter((c) => !GROUPED_CATEGORIES.has(c));
+if (UNGROUPED.length > 0) {
+  throw new Error(
+    "Report categories missing from REPORT_GROUPS: " + UNGROUPED.join(", ")
+  );
+}
+
+type AudienceFilter = "all" | "unit" | "enterprise";
+type CadenceFilter = "all" | ReportCadence;
+
+function matchesAudience(r: ReportData, a: AudienceFilter): boolean {
+  if (a === "all") return true;
+  return r.audience === a || r.audience === "both";
+}
+
+function matchesCadence(r: ReportData, c: CadenceFilter): boolean {
+  return c === "all" || (r.cadence ?? "non-routine") === c;
+}
+
 export default function ReportsIndex() {
-  const visible = ALL_REPORTS;
+  const [audience, setAudience] = React.useState<AudienceFilter>("all");
+  const [cadence, setCadence] = React.useState<CadenceFilter>("all");
+
+  const visible = React.useMemo(
+    () =>
+      ALL_REPORTS.filter(
+        (r) => matchesAudience(r, audience) && matchesCadence(r, cadence)
+      ),
+    [audience, cadence]
+  );
 
   const videos = visible.filter((r) => r.entryType === "video");
   const portals = visible.filter((r) => r.entryType === "portal");
@@ -319,22 +373,57 @@ export default function ReportsIndex() {
   );
 
   const reportsByCategory = React.useMemo(() => {
-    const grouped: Record<ReportCategory, ReportData[]> = {
-      manpower: [],
-      promotions: [],
-      training: [],
-      "ompf-verification": [],
-      entitlements: [],
-      "records-audits": [],
-      ttc: [],
-      tools: [],
-    };
+    const grouped = Object.fromEntries(
+      REPORT_CATEGORIES.map((c) => [c, [] as ReportData[]])
+    ) as Record<ReportCategory, ReportData[]>;
     for (const r of reports) {
       const cat = (r.category ?? "tools") as ReportCategory;
       if (grouped[cat]) grouped[cat].push(r);
     }
+    // A scorecard drills through to every report in its category, so it
+    // leads the category. Everything else sorts by title.
+    const isScorecard = (r: ReportData) => r.title.endsWith("Scorecard");
+    for (const c of REPORT_CATEGORIES) {
+      grouped[c].sort(
+        (a, b) =>
+          Number(isScorecard(b)) - Number(isScorecard(a)) ||
+          a.title.localeCompare(b.title)
+      );
+    }
     return grouped;
   }, [reports]);
+
+  // Chip counts reflect the other filter, so each number reads as "what you
+  // get if you pick this".
+  const byCadence = ALL_REPORTS.filter((r) => matchesCadence(r, cadence));
+  const byAudience = ALL_REPORTS.filter((r) => matchesAudience(r, audience));
+  const audienceChips: FilterChip[] = [
+    { id: "all", label: "All", count: byCadence.length },
+    { id: "unit", label: "Unit User", count: byCadence.filter((r) => matchesAudience(r, "unit")).length },
+    { id: "enterprise", label: "Enterprise", count: byCadence.filter((r) => matchesAudience(r, "enterprise")).length },
+  ];
+  const cadenceChips: FilterChip[] = [
+    { id: "all", label: "Any schedule", count: byAudience.length },
+    ...(Object.keys(CADENCE_LABEL) as ReportCadence[])
+      .map((c) => ({
+        id: c,
+        label: CADENCE_LABEL[c],
+        count: byAudience.filter((r) => matchesCadence(r, c)).length,
+      }))
+      .filter((c) => c.count > 0),
+  ];
+
+  const groups = REPORT_GROUPS.map((g) => {
+    const cats = g.categories.filter((c) => reportsByCategory[c].length > 0);
+    const count = cats.reduce((n, c) => n + reportsByCategory[c].length, 0);
+    return { ...g, cats, count };
+  }).filter((g) => g.count > 0);
+
+  const jumps = [
+    ...(portals.length > 0 ? [{ id: "portals", label: "Portals", count: portals.length }] : []),
+    ...groups.map((g) => ({ id: `group-${g.id}`, label: g.label, count: g.count })),
+    ...(videos.length > 0 ? [{ id: "tutorials", label: "Access tutorials", count: videos.length }] : []),
+  ];
 
   return (
     <div className="mx-auto max-w-6xl">
@@ -343,11 +432,11 @@ export default function ReportsIndex() {
         tags={
           <StatusPill
             status="fresh"
-            label={`${visible.length} entries`}
+            label={`${ALL_REPORTS.length} entries`}
           />
         }
         title="REPORTS"
-        summary="Authoritative report catalog for S-1 shops and command teams. Function-based grouping with cadence and audience as filters."
+        summary="Authoritative report catalog for S-1 shops and command teams. Filter by audience and run schedule, or jump to a section."
       >
         <MetaRow
           items={[
@@ -359,7 +448,7 @@ export default function ReportsIndex() {
       </PageHeader>
 
       <div
-        className="mb-8 flex items-start gap-3 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface-2)] p-4"
+        className="mb-6 flex items-start gap-3 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface-2)] p-4"
         role="note"
       >
         <AlertTriangle
@@ -367,24 +456,47 @@ export default function ReportsIndex() {
           aria-hidden="true"
         />
         <p className="text-sm text-[var(--color-foreground)]">
-          Log into Reports before opening any link. Confirm your SAAR is current.
+          Log into Reports before opening any link and confirm your SAAR is
+          current. Unit User reports show your own unit. Enterprise reports ask
+          for a RUC or ARUC. Check the unit code before you treat an empty
+          result as no findings.
         </p>
       </div>
 
-      {videos.length > 0 && (
-        <section className="mb-12">
-          <h2 className="mb-4 text-xl font-bold tracking-tight">Access tutorials</h2>
-          <div className="grid gap-4 sm:grid-cols-2">
-            {videos.map((v) => (
-              <VideoCard key={v.slug} r={v} />
-            ))}
-          </div>
-        </section>
+      <FilterBar
+        label="Audience"
+        chips={audienceChips}
+        activeId={audience}
+        onChange={(id) => setAudience(id as AudienceFilter)}
+        className="mb-3"
+      />
+      <FilterBar
+        label="Run schedule"
+        chips={cadenceChips}
+        activeId={cadence}
+        onChange={(id) => setCadence(id as CadenceFilter)}
+      />
+
+      {jumps.length > 1 && (
+        <nav aria-label="Report sections" className="mb-10 flex flex-wrap gap-2">
+          {jumps.map((j) => (
+            <a
+              key={j.id}
+              href={`#${j.id}`}
+              className="inline-flex h-7 items-center gap-1.5 rounded-[var(--radius-chip)] border border-[var(--color-border-strong)] bg-[var(--color-surface)] px-2.5 text-[12px] font-semibold text-[var(--color-muted-foreground)] transition-colors hover:border-[var(--color-foreground)] hover:text-[var(--color-foreground)]"
+            >
+              {j.label}
+              <span className="font-mono text-[10px] text-[var(--color-subtle-foreground)]">
+                {j.count}
+              </span>
+            </a>
+          ))}
+        </nav>
       )}
 
       {portals.length > 0 && (
-        <section className="mb-14">
-          <h2 className="mb-4 text-xl font-bold tracking-tight">Portals</h2>
+        <section id="portals" className="mb-16 scroll-mt-24">
+          <h2 className="mb-4 text-[22px] font-bold tracking-tight">Portals</h2>
           <div className="grid gap-4 sm:grid-cols-2">
             {portals.map((p) => (
               <PortalCard key={p.slug} r={p} />
@@ -393,44 +505,88 @@ export default function ReportsIndex() {
         </section>
       )}
 
-      {REPORT_CATEGORIES.map((cat) => {
-        const items = reportsByCategory[cat];
-        if (!items || items.length === 0) return null;
-        const meta = CATEGORY_META[cat];
-        const Icon = meta.icon;
-        return (
-          <section key={cat} className="mb-14">
-            <div className="mb-4 flex items-start gap-3">
-              <div
-                className="mt-0.5 grid size-9 place-items-center rounded-[var(--radius-sm)]"
-                style={{
-                  backgroundColor:
-                    "color-mix(in srgb, var(--color-usmc-scarlet) 10%, transparent)",
-                  color: "var(--color-usmc-scarlet)",
-                }}
-              >
-                <Icon className="size-4" />
-              </div>
-              <div>
-                <h2 className="text-xl font-bold tracking-tight">{meta.label}</h2>
-                <p className="text-sm text-[var(--color-muted-foreground)]">
-                  {meta.description}
-                </p>
-              </div>
+      {groups.map((g) => (
+        <section key={g.id} id={`group-${g.id}`} className="mb-16 scroll-mt-24">
+          <div className="mb-6 flex items-baseline justify-between gap-3 border-b border-[var(--color-border)] pb-2">
+            <h2 className="text-[22px] font-bold tracking-tight">{g.label}</h2>
+            <span className="font-mono text-xs text-[var(--color-subtle-foreground)]">
+              {g.count} reports
+            </span>
+          </div>
+
+          {g.id === "inspection" && (
+            <div
+              className="mb-8 flex items-start gap-3 rounded-[var(--radius-md)] border border-[var(--color-border)] bg-[var(--color-surface-2)] p-4"
+              role="note"
+            >
+              <ShieldCheck
+                className="mt-0.5 size-4 shrink-0 text-[var(--color-usmc-scarlet)]"
+                aria-hidden="true"
+              />
+              <p className="text-sm text-[var(--color-foreground)]">
+                These reports return by-name leads from MCTFS, not inspection
+                results. Verify each finding against the source document before
+                you act on it.
+              </p>
             </div>
-            <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
-              {items.map((r) => (
-                <ReportCard key={r.slug} r={r} />
-              ))}
-            </div>
-          </section>
-        );
-      })}
+          )}
+
+          {g.cats.map((cat) => {
+            const items = reportsByCategory[cat];
+            const meta = CATEGORY_META[cat];
+            const Icon = meta.icon;
+            return (
+              <div key={cat} className="mb-12 last:mb-0">
+                <div className="mb-4 flex items-start gap-3">
+                  <div
+                    className="mt-0.5 grid size-9 place-items-center rounded-[var(--radius-sm)]"
+                    style={{
+                      backgroundColor:
+                        "color-mix(in srgb, var(--color-usmc-scarlet) 10%, transparent)",
+                      color: "var(--color-usmc-scarlet)",
+                    }}
+                  >
+                    <Icon className="size-4" />
+                  </div>
+                  <div>
+                    <h3 className="text-[17px] font-semibold tracking-tight">
+                      {meta.label}
+                      <span className="ml-2 font-mono text-xs font-normal text-[var(--color-subtle-foreground)]">
+                        {items.length}
+                      </span>
+                    </h3>
+                    <p className="text-sm text-[var(--color-muted-foreground)]">
+                      {meta.description}
+                    </p>
+                  </div>
+                </div>
+                <div className="grid gap-4 sm:grid-cols-2 xl:grid-cols-3">
+                  {items.map((r) => (
+                    <ReportCard key={r.slug} r={r} />
+                  ))}
+                </div>
+              </div>
+            );
+          })}
+        </section>
+      ))}
+
+      {videos.length > 0 && (
+        <section id="tutorials" className="mb-16 scroll-mt-24">
+          <h2 className="mb-4 text-[22px] font-bold tracking-tight">Access tutorials</h2>
+          <div className="grid gap-4 sm:grid-cols-2">
+            {videos.map((v) => (
+              <VideoCard key={v.slug} r={v} />
+            ))}
+          </div>
+        </section>
+      )}
 
       {visible.length === 0 && (
         <div className="rounded-[var(--radius-md)] border border-dashed border-[var(--color-border-strong)] bg-[var(--color-surface-2)] p-8 text-center">
           <p className="text-sm text-[var(--color-muted-foreground)]">
-            No reports published yet.
+            No reports match these filters. Set Audience or Run schedule back
+            to the first chip.
           </p>
         </div>
       )}

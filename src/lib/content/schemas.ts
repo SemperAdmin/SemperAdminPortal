@@ -201,8 +201,43 @@ export const REPORT_CATEGORIES = [
   "records-audits",
   "ttc",
   "tools",
+  "mcaat-admin",
+  "mcaat-special-pay",
+  "fa-checklists",
 ] as const;
 export type ReportCategory = (typeof REPORT_CATEGORIES)[number];
+
+/**
+ * Section groups on /reports. Routine reports carry the monthly and weekly
+ * S-1 work. Inspection readiness carries the MCAAT and IGMC Functional Area
+ * reports, which return leads to verify rather than inspection results.
+ * Every category belongs to exactly one group, enforced in the page.
+ */
+export const REPORT_GROUPS = [
+  {
+    id: "routine",
+    label: "Routine reports",
+    categories: [
+      "manpower",
+      "promotions",
+      "training",
+      "ompf-verification",
+      "entitlements",
+      "records-audits",
+      "ttc",
+      "tools",
+    ],
+  },
+  {
+    id: "inspection",
+    label: "Inspection readiness",
+    categories: ["mcaat-admin", "mcaat-special-pay", "fa-checklists"],
+  },
+] as const satisfies ReadonlyArray<{
+  id: string;
+  label: string;
+  categories: ReadonlyArray<ReportCategory>;
+}>;
 
 export const REPORT_CADENCES = [
   "non-routine",
