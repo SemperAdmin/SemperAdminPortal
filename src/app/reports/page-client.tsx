@@ -395,8 +395,14 @@ export default function ReportsIndex() {
 
   // Chip counts reflect the other filter, so each number reads as "what you
   // get if you pick this".
-  const byCadence = ALL_REPORTS.filter((r) => matchesCadence(r, cadence));
-  const byAudience = ALL_REPORTS.filter((r) => matchesAudience(r, audience));
+  const byCadence = React.useMemo(
+    () => ALL_REPORTS.filter((r) => matchesCadence(r, cadence)),
+    [cadence]
+  );
+  const byAudience = React.useMemo(
+    () => ALL_REPORTS.filter((r) => matchesAudience(r, audience)),
+    [audience]
+  );
   const audienceChips: FilterChip[] = [
     { id: "all", label: "All", count: byCadence.length },
     { id: "unit", label: "Unit User", count: byCadence.filter((r) => matchesAudience(r, "unit")).length },

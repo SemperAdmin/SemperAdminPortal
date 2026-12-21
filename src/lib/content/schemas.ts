@@ -187,9 +187,11 @@ export const linkSchema = baseFrontmatter.extend({
  * entryType discriminator splits standard reports from portals and videos,
  * both of which share the same collection.
  *
- * category drives the eight section headers on /reports.
+ * category drives the section headers on /reports, one per category,
+ * nested under the groups in REPORT_GROUPS below.
  * cadence drives the run-schedule filter.
- * audience tags who has access at the source system level.
+ * audience tags who has access at the source system level and drives the
+ * audience filter.
  * entryType drives the render shape on the index page.
  */
 export const REPORT_CATEGORIES = [
