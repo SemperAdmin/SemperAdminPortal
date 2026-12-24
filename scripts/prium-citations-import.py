@@ -4,8 +4,12 @@
 Reads the converted PRIUM paragraph files, matches them against every
 MCTFSPRIUM reference the app carries (role catalogs plus inspection
 checklists), and emits one citation entry per referenced paragraph at
-content/citations/mctfsprium-<paragraph>.mdx with the source text as the
-page body.
+content/citations/mctfsprium-<paragraph>.mdx with a short summary and a
+pointer to the manual.
+
+The manual text is never written to the repo. Its release for public posting
+has not been confirmed. Summaries are written by hand in
+scripts/prium-summaries.json; a paragraph without one is skipped and listed.
 
 Referenced-only by design. The 724-file PRIUM conversion stays outside the
 repo. Only paragraphs the app cites get a page. Re-run after adding newly
@@ -36,6 +40,7 @@ ROOT = Path(__file__).resolve().parent.parent
 GENERATED = ROOT / "src" / "generated"
 OUT_DIR = ROOT / "content" / "citations"
 
+SUMMARIES = json.loads((ROOT / "scripts" / "prium-summaries.json").read_text(encoding="utf8"))
 SNAPSHOT_DATE = "2026-06-01"  # scrape date stamped in every PRIUM file
 PUBLISHER = "Headquarters Marine Corps M&RA"
 
@@ -149,33 +154,23 @@ def extract_title(body: str, pid: str) -> str:
     return f"Paragraph {pid}"
 
 
-def clean_body(body: str, pid: str) -> str:
-    """Strips conversion scaffolding, keeps source text, escapes MDX hazards."""
-    lines = body.split("\n")
-    kept = []
-    for ln in lines:
-        s = ln.strip()
-        if re.match(r"^#\s+\d{5,6}\.", s):
-            continue  # duplicate title, PageHeader owns the h1
-        if s.startswith("**Category:**"):
-            continue
-        if re.match(r"^\*Scraped:.*\*$", s):
-            continue
-        if s == "---":
-            continue
-        kept.append(ln)
-    text = "\n".join(kept)
-    # Drop the bold duplicate paragraph header the conversion repeats.
-    text = re.sub(r"\*\*" + pid + r"\.\s*[^*]*\*\*(\*\* \*\*)?", "", text, count=1)
-    # Escape MDX expression and JSX openers in plain source text.
-    text = text.replace("{", "&#123;").replace("}", "&#125;")
-    text = re.sub(r"<(?=\S)", "&lt;", text)
-    # Collapse runs of blank lines.
-    text = re.sub(r"\n{3,}", "\n\n", text).strip()
-    return text
+def entry_body(where: str, summary: str) -> str:
+    """Page body: our own summary plus a pointer. Never the manual text."""
+    return f"""{where} of the [MCTFSPRIUM](/citations/mctfsprium).
+
+## Summary
+
+{summary}
+
+## Read the source
+
+The manual text is not reproduced here. Its release for public posting has not been confirmed. Read the current paragraph before reporting a transaction:
+[Open the PRIUM on MOL](https://mol.tfs.usmc.mil/prium/app/publicPrium?execution=e1s1)
+(MOL access required). Without MOL access, ask the servicing PAC or IPAC.
+"""
 
 
-def mdx_entry(pid, chapter, title, aliases, body_text, source_file):
+def mdx_entry(pid, chapter, title, aliases):
     number = f"MCTFSPRIUM {chapter}-{pid}"
     alias_lines = "\n".join(f'  - "{a}"' for a in aliases)
     safe_title = title.replace('"', "'")
@@ -192,16 +187,7 @@ gatedSource: true
 roles: ["admin"]
 ---
 
-Paragraph {pid}, Chapter {chapter} of the [MCTFSPRIUM](/citations/mctfsprium).
-Reproduced from the {SNAPSHOT_DATE} manual snapshot (source file {source_file}).
-Verify against the live manual before reporting a transaction:
-[Open the PRIUM on MOL](https://mol.tfs.usmc.mil/prium/app/publicPrium?execution=e1s1)
-(MOL access required).
-
-## Source text
-
-{body_text}
-"""
+{entry_body(f"Paragraph {pid}, Chapter {chapter}", SUMMARIES[pid])}"""
     return fm
 
 
@@ -256,8 +242,10 @@ def main():
             fname = files[0]
         body = (src / fname).read_text(encoding="utf8", errors="replace")
         title = extract_title(body, pid)
-        text = clean_body(body, pid)
-        entry = mdx_entry(pid, ch, title, sorted(aliases), text, fname)
+        if pid not in SUMMARIES:
+            skipped.append((f"{pid} (no summary in prium-summaries.json)", sorted(aliases)))
+            continue
+        entry = mdx_entry(pid, ch, title, sorted(aliases))
         out = OUT_DIR / f"mctfsprium-{pid}.mdx"
         if not args.dry_run:
             out.write_text(entry, encoding="utf8")
@@ -272,8 +260,6 @@ def main():
         if not path.exists():
             skipped.append((slug, [norm_alias]))
             continue
-        body = path.read_text(encoding="utf8", errors="replace")
-        text = clean_body(body, "130102")
         all_aliases = sorted(
             a for a in CHAPTER_LEVEL if CHAPTER_LEVEL[a] is None or a == norm_alias
         )
@@ -292,16 +278,7 @@ gatedSource: true
 roles: ["admin"]
 ---
 
-Chapter {ch} appendix of the [MCTFSPRIUM](/citations/mctfsprium).
-Reproduced from the {SNAPSHOT_DATE} manual snapshot (source file {fname}).
-Verify against the live manual before reporting a transaction:
-[Open the PRIUM on MOL](https://mol.tfs.usmc.mil/prium/app/publicPrium?execution=e1s1)
-(MOL access required).
-
-## Source text
-
-{text}
-"""
+{entry_body(f"Appendix C, Chapter {ch}", SUMMARIES[slug])}"""
         out = OUT_DIR / f"mctfsprium-{slug}.mdx"
         if not args.dry_run:
             out.write_text(entry, encoding="utf8")
@@ -309,7 +286,7 @@ Verify against the live manual before reporting a transaction:
 
     print(f"[prium-import] wrote {len(written)} entries")
     if skipped:
-        print(f"[prium-import] {len(skipped)} referenced paragraphs have no source file:")
+        print(f"[prium-import] {len(skipped)} referenced paragraphs have no source file or summary:")
         for pid, al in skipped:
             print(f"  {pid}")
     if ambiguous:
