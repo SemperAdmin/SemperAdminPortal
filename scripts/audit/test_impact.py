@@ -107,3 +107,17 @@ def test_undated_entries_listed():
     im = load("new_message_impact")
     idx = {"MCO 1050.3J": [{"id": "ALNAV 090/26", "date": "", "file": "ALNAVS/x.pdf", "kind": "amends"}]}
     assert im.undated_entries(idx) == [{"message": "ALNAV 090/26", "file": "ALNAVS/x.pdf"}]
+
+
+def test_empty_index_fails_instead_of_reading_clean(tmp_path, monkeypatch, capsys):
+    # An archive with no cached message text yields an empty index. The run checked nothing,
+    # so it exits 2 and refuses --record rather than printing a clean line.
+    im = load("new_message_impact")
+    last_run = tmp_path / "last-run.json"
+    last_run.write_text('{"date": "2026-11-14"}\n')
+    monkeypatch.setattr(im, "LAST_RUN", last_run)
+    monkeypatch.setattr(im.am, "load_index", lambda: {})
+    monkeypatch.setattr(im, "live_source_map", lambda snapshot: SOURCE_MAP)
+    assert im.main(["--record"]) == 2
+    assert "indexed no messages" in capsys.readouterr().err
+    assert last_run.read_text() == '{"date": "2026-11-14"}\n'
