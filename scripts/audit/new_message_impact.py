@@ -23,6 +23,7 @@ Run: python -I scripts/audit/new_message_impact.py [--since YYYY-MM-DD] [--recor
   --record  after a clean run, write the newest indexed message date to audit/last-run.json.
             Refused when the run exits 1, so unresolved messages stay in the window.
   --force   with --record, record even when pages still need a source check
+Exits 2 when the index holds no messages, which means the text cache is empty or missing.
 Reads the archive and text cache. Writes audit/last-run.json on --record, and the amendment
 index cache under the text cache (see amendments.load_index) when the archive changed.
 """
@@ -215,6 +216,14 @@ def main(argv: list[str]) -> int:
     snapshot = json.loads(SOURCE_MAP.read_text(encoding="utf-8"))
     source_map = live_source_map(snapshot)
     index = am.load_index()
+    if not index:
+        # Messages without cached text are skipped one by one, so an empty text cache yields an
+        # empty index. Printing the normal summary then reads as a clean run with nothing checked.
+        tc = am._load_sibling("build_text_cache")
+        print(f"[audit:impact] indexed no messages, nothing was checked. Archive {tc.ARCHIVE}, "
+              f"text cache {tc.CACHE}. Run npm run audit:cache to extract message text, then run "
+              "this again.", file=sys.stderr)
+        return 2
     report = impact_from_index(index, source_map, since, page_last_verified)
     stale_total = 0
     for m in report:
