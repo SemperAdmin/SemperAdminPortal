@@ -60,3 +60,11 @@ A page edited against its message carries lastVerified 2026-12-24. A page checke
 ## Scanner false positives
 
 The amendment scanner labels a message "amends" or "implements" when the message cites a document in its reference block, even when the body changes nothing. 574/26 and 600/26 account for 150 of the 175 hits. A fix belongs in `scripts/audit/amendments.py`, gated on body language such as "is amended", "cancels", or "implements" bound to the reference letter.
+
+## Follow-up run and record
+
+A second run after the merge listed a seventh message, MARADMIN 582/26, 2026-12-01, Change 1 to MARADMIN 574/26. It replaces the submission deadline in 574/26 paragraph 2, 15 January 2027, with 9 February 2027, and leaves every other provision in force. No page states the CY27 enlisted to officer deadline. The preparation page cites 574/26 paragraph 8 only, untouched by the change. No change.
+
+The same run read Cancellation 018/26 as cancelling MARADMIN 617/26, because the cancellation names 617/26 as the superseding message. Another scanner false positive. No change.
+
+With every message through 2026-12-21 checked, `audit/last-run.json` moves to 2026-12-21, the newest indexed message. This edit stands in for `--record --force`. PowerShell 5.1 strips the `--` separator from `npm run audit:impact -- --record --force`, so the flags never reached the script on the PC. Run `python -I scripts/audit/new_message_impact.py --record` directly on Windows.
