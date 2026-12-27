@@ -321,6 +321,7 @@
     "title": "Adverse Material That Requires Not Rec",
     "summary": "Covers the six kinds of adverse material for a not rec and which ones a unit diary entry restricts, per MCO 1616.1, MCO P1400.32D, and MARADMIN 559/23.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -652,8 +653,9 @@
     "title": "Automatic vs Manual Remedial Promotions",
     "summary": "Shows you how to sort a remedial promotion into automatic or letter, the six exceptions needing MMPB-11, and who signs, per MARADMIN 559/23 and MCO P1400.32D.",
     "roles": [
-      "admin",
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100684C59CBB",
@@ -2464,6 +2466,7 @@
     "title": "Confirming the Not Rec Page 11",
     "summary": "Shows you how to confirm a not rec posted and its Page 11 is written, acknowledged, and on file through O-RMA, per MARADMIN 559/23 and MCTFS PRIUM 70607.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -2642,6 +2645,7 @@
     "title": "Correct Promotion Authority References",
     "summary": "Shows you how to put the right authority on regular and meritorious warrants from PFC through SGT, per MCO P1400.32D W/CH 2 and MARADMIN 502/26.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -2991,8 +2995,9 @@
     "title": "Creating the Not Rec Page 11 Entry",
     "summary": "Walks you through a not rec Page 11, including the start month, the required indefinite duration statement, and the signatures it needs.",
     "roles": [
-      "admin",
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=95380D7807DC",
@@ -3009,8 +3014,9 @@
     "title": "Creating the Promotion Rec Page 11 Entry",
     "summary": "Walks you through the Page 11 restoring a Marine to recommended status, including the effective month and the language the entry needs.",
     "roles": [
-      "admin",
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=953775D53C9A",
@@ -3189,6 +3195,7 @@
     "title": "Delete as Erroneous Process for Promotion",
     "summary": "Covers why a late not rec lets MCTFS auto-promote a Marine and how you request a delete as erroneous to reverse it, per MARADMIN 559/23.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -5094,6 +5101,7 @@
     "title": "How to Change from Not Rec to Rec",
     "summary": "Shows who lifts a not rec, the three ways to do it, the rec Page 11, and what lifting it does not change, per MCO 1616.1 and MARADMIN 153/21.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -5112,6 +5120,7 @@
     "title": "How to complete the NAVMC 763 - First Commission",
     "summary": "Covers completing the NAVMC 763 for a first commission, with a focus on accurate data entry and proper document flow.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -5148,6 +5157,7 @@
     "title": "How to Not Recommend Marines in MOL",
     "summary": "Shows how you enter a not rec in MOL before the 1st, back it with counseling and a Page 11, and use the unit diary backstop, per MCO 1616.1.",
     "roles": [
+      "marine",
       "leader",
       "commander",
       "admin"
@@ -5371,6 +5381,7 @@
     "title": "IMOS DOR Examples",
     "summary": "Shows how you work out the date of rank for a non-competitive IMOS promotion to Sergeant, with five worked examples, per MARADMIN 515/25 and MARADMIN 222/26.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -5389,6 +5400,7 @@
     "title": "IMOS Failures and Reductions",
     "summary": "Covers who reduces a Marine failing to qualify in an IMOS, to what grade and date, the no-fault exception, and the road back, per MARADMIN 515/25.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -5407,6 +5419,7 @@
     "title": "IMOS for Corporal Promotion",
     "summary": "Shows how you counsel a Lance Corporal lateral mover on Corporal selection in the IMOS, the cutting score, and the requirements still owed, per MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -5425,6 +5438,7 @@
     "title": "IMOS for Sergeant Promotion",
     "summary": "Shows how you place a Corporal with an IMOS on the competitive or non-competitive route to Sergeant and check time, PME, and list rules, per MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -5740,6 +5754,7 @@
     "title": "JEPES Semiannual Occasion Dangers",
     "summary": "Explains how approving a JEPES semiannual occasion lifts a not rec in MCTFS, and the checks to hold a Marine before and after approval, per MARADMIN 153/21.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -7452,6 +7467,7 @@
     "title": "Not Rec for Pending Administrative Action",
     "summary": "Shows which pending administrative actions bar promotion to Corporal or Sergeant and how you enter, review, and lift the not rec, per MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -7470,6 +7486,7 @@
     "title": "Not Rec for Pending Legal Action",
     "summary": "Covers the pending legal matters which bar a promotion, how you run and review the not rec, and the restrictions after punishment, per MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -7488,6 +7505,7 @@
     "title": "Not Rec for PFT and CFT Failure",
     "summary": "Explains what a PFT or CFT failure bars, what clears it, and how you run, review, and lift the not rec, per MCO P1400.32D and MCO 6100.13A.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8143,6 +8161,7 @@
     "title": "Planned Promotions for SNCOS",
     "summary": "Explains planned promotions for staff noncommissioned officers after selection.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8308,6 +8327,7 @@
     "title": "Preparing Promotion Warrants in MOL",
     "summary": "Shows you how to generate a Cpl or Sgt warrant in Prom Rec, check every line, and get it signed and delivered on time, per MCO P1400.32D and MCO 1616.1.",
     "roles": [
+      "marine",
       "admin"
     ],
     "durationSeconds": 0,
@@ -8343,6 +8363,7 @@
     "title": "Processing Approved Remedials",
     "summary": "Walks you through a remedial promotion from the commander's review in Prom Rec to the warrant dates, PR occasion, and delivery, per MARADMIN 559/23.",
     "roles": [
+      "marine",
       "admin"
     ],
     "durationSeconds": 0,
@@ -8360,6 +8381,7 @@
     "title": "Processing Denied Remedials",
     "summary": "Shows how you stop a remedial promotion the commander declines for a Corporal or Sergeant, posted or not, per MARADMIN 559/23 and MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8378,6 +8400,7 @@
     "title": "Processing IMOS Promotions",
     "summary": "Walks you through checking the record, sending the request letter, and carrying an IMOS promotion to Sergeant to the warrant, per MARADMIN 515/25.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8416,6 +8439,7 @@
     "title": "Processing SULI Promotions",
     "summary": "SULI ended 1 October 2026 under MARADMIN 222/26. Covers how SULI ran as an automatic selection on the cutting score, unlike regular and meritorious promotion.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8452,6 +8476,7 @@
     "title": "Promotion Folder Part 1 - Missing Training and JEPES Occasions",
     "summary": "Covers how you work missing training data before the cutoff, track JEPES occasions to approval, and file proof in Part 1, per MCO 1616.1.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8470,6 +8495,7 @@
     "title": "Promotion Folder Part 2 - Recommendation Rosters",
     "summary": "Shows you how to pull the certified rec and not rec roster, prove each not rec went in before the 1st, and file the Page 11s, per MCO 1616.1.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8488,6 +8514,7 @@
     "title": "Promotion Folder Part 3 - Promotion Authority",
     "summary": "Shows you how to name and file the authority for every promotion your command effects in a month, per MCO P1400.32D W/CH 2 and MARADMIN 502/26.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8506,6 +8533,7 @@
     "title": "Promotion Folder Part 4 - Select Grade Documentation",
     "summary": "Walks you through building Part 4 of the promotion folder, the select grade roster, checks, and warrant delivery, per MCO P1400.32D W/CH 2.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8524,6 +8552,7 @@
     "title": "Promotion Folder Part 5 - Not Recommended After Select Grade",
     "summary": "Shows you how to build Part 5 of the promotion folder and file proof a selected Marine was stopped correctly, per MARADMIN 559/23.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -8542,6 +8571,7 @@
     "title": "Promotion Folder Part 6 - Miscellaneous",
     "summary": "Covers how you file remedials, erroneous promotions, and unusual cases in Part 6 of the promotion folder, per MARADMIN 559/23 and MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -9037,8 +9067,9 @@
     "title": "Remedials for TAD Marines and New Joins",
     "summary": "Shows you who holds promotion authority and how you work a remedial for a new join or a TAD or attached Marine, per MCO P1400.32D and MARADMIN 559/23.",
     "roles": [
-      "admin",
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10071E5C7A5C",
@@ -9237,6 +9268,7 @@
     "title": "Requirements for Corporal",
     "summary": "Covers every requirement a Lance Corporal must meet to compete for Corporal, from time and PME to the cutting score and the part the commander plays.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -9255,6 +9287,7 @@
     "title": "Requirements for PFC and LCpl",
     "summary": "Shows you how to work out promotion dates to PFC and LCpl and what the commander does when a Marine should not promote, per MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -9273,6 +9306,7 @@
     "title": "Requirements for Sergeant",
     "summary": "Covers the 30-month time in service rule, PME, the score, the not rec, and the warrant for a Corporal competing for Sergeant, per MARADMIN 222/26.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -9384,6 +9418,7 @@
     "title": "Reviewing and Tracking Remedial Promotions",
     "summary": "Shows you how to take a remedial select grade to the commander in Promotion Recommendations and track it in the JEPES Remedial tab, per MARADMIN 559/23.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -9899,6 +9934,7 @@
     "title": "Signature Requirements for Non Rec Page 11s",
     "summary": "Covers which not rec Page 11s need the CO or SPCMCA signature, such as 6105 counseling, and which need only the Marine's acknowledgment.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -9991,6 +10027,7 @@
     "title": "SNCO and Special Meritorious Authority References",
     "summary": "Shows you the authority for staff NCO, combat, and special program meritorious warrants, per MCO P1400.32D and the FY26 selection MARADMINs.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -10214,8 +10251,9 @@
     "title": "Stopping a Promotion After the Select Grade Posts",
     "summary": "Shows you how to stop a Cpl or Sgt promotion after the select grade posts and fix one already effected, per MARADMIN 559/23 and MCTFS PRIUM 70607.",
     "roles": [
-      "admin",
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1007280454E6",
@@ -10323,6 +10361,7 @@
     "title": "SULI Effective Dates and Timing",
     "summary": "SULI ended 1 October 2026 under MARADMIN 222/26. Walks the SULI dates, from the reenlistment signature to the month-after eligibility rule and promotion date.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -10341,6 +10380,7 @@
     "title": "SULI Eligibility Requirements",
     "summary": "SULI ended 1 October 2026 under MARADMIN 222/26. Covers the SULI gates, 36 months in service, 12 months as a Cpl, and an FY23 or later reenlistment.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11043,6 +11083,7 @@
     "title": "The Snowball Effect of Missing Not Recs",
     "summary": "Shows how one missed not rec grows, how you fix a promotion posted in error, and how you stop the repeat, per MARADMIN 559/23 and MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11370,6 +11411,7 @@
     "title": "Understanding and Working the Eligibility Roster",
     "summary": "Shows how you find promotion-eligible Marines in MOL, screen the roster each month, and submit not recs before the 1st, per MCO 1616.1 and MARADMIN 559/23.",
     "roles": [
+      "marine",
       "leader",
       "commander"
     ],
@@ -11388,6 +11430,7 @@
     "title": "Understanding Intended MOS Promotions",
     "summary": "Explains what an Intended MOS is, who is considered in one, and the two routes it opens to promotion, per MCO P1400.32D and MARADMIN 515/25.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11406,6 +11449,7 @@
     "title": "Understanding JEPES - What It Is",
     "summary": "Covers what JEPES is, what it replaced, who it covers, and the four pillars behind its score, per MCO 1616.1 and MCO P1400.32D W/CH 2.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11462,6 +11506,7 @@
     "title": "Understanding Not Rec vs Promotion Restriction",
     "summary": "Explains how a promotion restriction differs from a not rec, what triggers each, and when you use one, the other, or both, per MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11480,6 +11525,7 @@
     "title": "Understanding Permanent Not Recs",
     "summary": "Explains how MARADMIN 153/21 made not recs indefinite, ended the quarterly Page 11, and leaves the change to the commanding officer.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11498,6 +11544,7 @@
     "title": "Understanding PME-Triggered Remedials",
     "summary": "Covers required PME for Lance Corporals and Corporals, why incomplete PME needs no not rec, and how you handle a PME-triggered remedial, per MARADMIN 630/24.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11516,8 +11563,9 @@
     "title": "Understanding Promotion Page 11 Entry Requirements",
     "summary": "Covers the Page 11 entries used in promotions, restriction, not rec, and rec, and how you pick the right one after an NJP or other adverse event.",
     "roles": [
-      "admin",
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=95365DE99984",
@@ -11534,6 +11582,7 @@
     "title": "Understanding Promotion Recommendations",
     "summary": "Shows when a promotion recommendation needs action, how the rules changed since 2016, and how you document a not rec and its lift, per MCO P1400.32D W/CH 2.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11552,6 +11601,7 @@
     "title": "Understanding Promotion Restrictions",
     "summary": "Shows how you tell a restriction coded in MCTFS from a bar with no code, how to handle each, and what happens when one ends, per MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11570,6 +11620,7 @@
     "title": "Understanding Promotion Zones",
     "summary": "Explains the above, in, and below promotion zones and how a Marine falls into each.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11607,6 +11658,7 @@
     "title": "Understanding Selection Numbers",
     "summary": "Explains selection numbers, how they set the order of promotion, and how to read yours.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11644,6 +11696,7 @@
     "title": "Understanding the PES Score Components",
     "summary": "Breaks down each part of the PES promotion score, how each earns points, the bonus points, and the command cutoff, per MCO 1616.1 and MARADMIN 404/23.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11662,6 +11715,7 @@
     "title": "Understanding the Promotion Folder",
     "summary": "Shows how you set up a promotion folder by month, what goes in its six parts, and how you keep it current and protected, per MCO P1400.32D W/CH 2.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11680,6 +11734,7 @@
     "title": "Understanding the SULI Program",
     "summary": "Explains the Small Unit Leader Initiative, why it exists to fill Sergeant shortfalls, and how it keeps quality Corporals, per MARADMIN 225/23 and PAA 02/23.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11698,6 +11753,7 @@
     "title": "Understanding TIG and TIS Requirements and Eligibility Dates",
     "summary": "Shows how you read the current TIG and TIS table, count each clock the way the manual does, and check the date in Prom Rec, per MARADMIN 185/25.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -11716,6 +11772,7 @@
     "title": "Understanding Training Cutoff Dates",
     "summary": "Covers the two-month rule, the monthly promotion cycle, the FY27 cutoff dates, and what late data does to a promotion, per MCO 1616.1 and MARADMIN 502/26.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -12125,6 +12182,7 @@
     "title": "What Are Remedial Promotions",
     "summary": "Explains how late data becomes a remedial promotion, when it posts, and what your commander still controls, per MARADMIN 559/23 and MCO P1400.32D.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -12418,6 +12476,7 @@
     "title": "Why do we non rec",
     "summary": "Explains why a command not recommends a Marine for promotion and how the not rec ripples into cutting scores and every later promotion.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -12436,6 +12495,7 @@
     "title": "Why Marines Get Erroneously Promoted",
     "summary": "Names five gaps behind erroneous promotions, the check to close each, and how you fix one posted anyway, per MCO P1400.32D and MARADMIN 559/23.",
     "roles": [
+      "marine",
       "leader",
       "admin"
     ],
@@ -12473,6 +12533,7 @@
     "title": "Working the Eligibility Roster - What to Look For",
     "summary": "Walks you through researching each Marine on the eligibility roster against the legal tracker and other systems to catch adverse actions in time.",
     "roles": [
+      "marine",
       "leader",
       "commander"
     ],
@@ -12491,6 +12552,7 @@
     "title": "Working the Select Grade Roster",
     "summary": "Shows you where the select grade roster lives, the cutting score and adverse material checks to run, and the warrant hand-off, per MARADMIN 559/23.",
     "roles": [
+      "marine",
       "leader",
       "commander"
     ],
