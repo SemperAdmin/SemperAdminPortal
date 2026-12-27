@@ -4,7 +4,8 @@
     "title": "A Business Model for the Ages",
     "summary": "Traces the history of MCTFS, from the Marine Corps Finance Center and the 1970s through REMMPS, REAL FAMMIS, and the Defense Finance and Accounting Service.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6304DC378AF4",
@@ -21,7 +22,8 @@
     "title": "A Comprehensive Guide to Maximizing MARADMIN Searchability",
     "summary": "Shows how to search MARADMINs and narrow results to the message you need.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6219E922A730",
@@ -38,7 +40,8 @@
     "title": "Accessing training guides",
     "summary": "Shows where to find and open the training guides on the MISSA and MISSO site.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63184D5AE8EC",
@@ -90,7 +93,9 @@
     "title": "Admin Dashboard (Archive tab)",
     "summary": "Shows you how to use the JEPES Admin Dashboard Archive tab to view approved occasions and modify them to process corrections.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=628559B2BC56",
@@ -107,7 +112,9 @@
     "title": "Admin Dashboard (Members tab)",
     "summary": "Walks you through the JEPES Admin Dashboard Members tab, from the Organization Tree to the No Active Occasion filter and creating occasions.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62861B55C5E1",
@@ -124,7 +131,9 @@
     "title": "Admin Dashboard (Occasions tab)",
     "summary": "Covers the JEPES Admin Dashboard Occasions tab, the Missing Assignments and Dropped/Transferred filters, and assigning reporting chain contributors.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6287990E44B6",
@@ -141,7 +150,9 @@
     "title": "Admin Dashboard (Promotion tab)",
     "summary": "Shows how you read the JEPES Admin Dashboard Promotion tab to see Marines selected to the next grade and whether a PR occasion exists.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6288403E1249",
@@ -158,7 +169,9 @@
     "title": "Admin Dashboard (Reporting Chain tab)",
     "summary": "Covers the JEPES Admin Dashboard Reporting Chain tab, viewing Marines assigned to reporting chain roles and general responsibilities in MCO 1616.1.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=628992D34022",
@@ -175,7 +188,9 @@
     "title": "Advance BAH",
     "summary": "Covers what Advance BAH pays for, who requests it, the cap and repayment rules, and your role verifying the package, per DoD FMR Vol 7A, Ch 26.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9897DEEB8618",
@@ -192,7 +207,9 @@
     "title": "Advance OHA",
     "summary": "Covers what Advance OHA pays, the two approval tiers, repayment, landlord refunds, and currency rules for Marines overseas, per DoD FMR Vol 7A, Ch 26.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100382AB96C5",
@@ -209,7 +226,9 @@
     "title": "Advance Pay Incident to a PCS - Exception Requests and Approvals",
     "summary": "Covers advance pay exception requests incident to a PCS, the ceilings, written justification, and CO authorization, per MCO 7220.21F.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9877C2EFEA9D",
@@ -246,7 +265,9 @@
     "title": "Advance Pay Incident to a PCS - Understanding the Basics",
     "summary": "Explains what advance pay incident to a PCS is, who rates it, its limits, and why it is a loan, per MCO 7220.21F and DoD FMR Vol 7A, Ch 32.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8540A2A7EFD7",
@@ -318,7 +339,9 @@
     "title": "After Approval - Managing and Modifying Benefits",
     "summary": "Covers TEB management after approval, including the approval letter, dependent use through VA Form 22-1990E, changing month allocations, and revoking benefits.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=874739DDF056",
@@ -371,7 +394,9 @@
     "title": "Am I Eligible? Understanding TEB Requirements",
     "summary": "Explains TEB eligibility, including six years of service, PGIB eligibility, the 48-month additional obligation, EAS effects, and the Purple Heart exception.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8743A4001471",
@@ -425,7 +450,8 @@
     "title": "AND and OR Functions",
     "summary": "Shows how AND requires every condition to be true and OR requires any one, alone and inside an IF formula.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62454649D91C",
@@ -442,7 +468,9 @@
     "title": "Application Introduction",
     "summary": "Introduces the MISSA Command Legal Action module, its links and help, and the ADSEP roles for preparer, endorser reviewer, and separation authority.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6203BEE4D82F",
@@ -531,7 +559,8 @@
     "title": "Approver Management",
     "summary": "Covers adding and managing approvers in the Inbound Interview.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6282498228DE",
@@ -586,7 +615,8 @@
     "title": "Assigned, Attached, Detached, and Non-Deployable - Getting the Numbers Right",
     "summary": "Covers the four personnel fields, detachments versus shortfalls, task organization, and non-deployable categories for readiness reporting, per MCO 3000.13B.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9539ACEBC508",
@@ -603,7 +633,9 @@
     "title": "Authorized Expenses",
     "summary": "Covers the expenses you charge to the government travel card on official travel, from transportation and lodging to meals, per the Joint Travel Regulations.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62676B7B47AC",
@@ -638,7 +670,8 @@
     "title": "AutoSAAR Submission",
     "summary": "Legacy AutoSAAR submission walkthrough. AutoSAAR retired for new MCTFS access requests after 17 September 2026 per PAA 02-26. Use DoD E-ICAM instead.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7917A38A056E",
@@ -655,7 +688,8 @@
     "title": "AutoSum and AutoFill",
     "summary": "Shows how AutoSum totals a range in one click and how AutoFill extends a formula or series down a column in Excel.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=622526321841",
@@ -672,7 +706,8 @@
     "title": "AVERAGE Function",
     "summary": "Shows how the AVERAGE function returns the mean of a range of numbers in Excel.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6226ACCCA67C",
@@ -689,7 +724,8 @@
     "title": "AVERAGEIF Function",
     "summary": "Shows how AVERAGEIF averages only the cells in a range meeting one condition.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=624651E93EB9",
@@ -706,7 +742,8 @@
     "title": "AVERAGEIFS Function",
     "summary": "Shows how AVERAGEIFS averages the cells meeting several conditions at once.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6247311BA11A",
@@ -723,7 +760,9 @@
     "title": "Avoiding Common Pitfalls in Awards Processing",
     "summary": "Lists steps to avoid awards processing errors, from reviewing recommendations for accuracy to routing endorsements and meeting timelines.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62762C69929F",
@@ -778,7 +817,9 @@
     "title": "BAH Location Rate Flexibility (37 U.S.C. 403a)",
     "summary": "Covers BAH location rate flexibility under 37 U.S.C. 403a, who qualifies when the family moves on a different day, and the three areas used to set the rate.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100392EFB38C",
@@ -795,7 +836,9 @@
     "title": "BAH Rate Protection",
     "summary": "Explains how BAH rate protection holds the rate through cost and rank changes, what breaks it, and the reset, per DoD FMR Vol 7A, Ch 26, para 5.2.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9898D1227B2F",
@@ -812,7 +855,9 @@
     "title": "BAH Waivers (Location Rate)",
     "summary": "Explains the Location Rate behind a BAH waiver, its seven routine triggers, special cases and limits, and routing the request, per DoD FMR Vol 7A, Ch 26.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9899FB148B7C",
@@ -829,7 +874,10 @@
     "title": "BAMCIS Framework for Prompts",
     "summary": "Applies the BAMCIS troop leading steps as a framework for writing clear prompts to a large language model.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7707F8793B7C",
@@ -846,7 +894,9 @@
     "title": "Basic Allowance for Subsistence (BAS) - BAS II Approval and MCTFS Reporting",
     "summary": "Covers who approves BAS II, what a strong command request shows, and the diary entries to start, pause, and end it, per MCO 10110.47A and MCTFS PRIUM 80401.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9984F8F19275",
@@ -863,7 +913,9 @@
     "title": "Basic Allowance for Subsistence (BAS) - BAS II Eligibility and the Adequacy Standard",
     "summary": "Teaches you to test a barracks case against BAS II conditions and the adequacy standard and spot what does not qualify, per DoDD 1418.05 and MCO 10110.47A.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99857B6DD45B",
@@ -880,7 +932,9 @@
     "title": "Basic Allowance for Subsistence (BAS) - Commander's Discretionary Authority",
     "summary": "Covers commander approval of messing separately, the three categories, what ends permission, and what goes to CMC (MPO), per MCO 10110.47A.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99862A8A8879",
@@ -897,7 +951,9 @@
     "title": "Basic Allowance for Subsistence (BAS) - Enlisted BAS vs BAS II Authorization",
     "summary": "Separates the officer rate, standard enlisted BAS, and BAS II, including who approves the highest rate, per DoD FMR Vol 7A, Ch 25 and MCO 10110.47A.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99871D3C8B35",
@@ -914,7 +970,9 @@
     "title": "Basic Allowance for Subsistence (BAS) - Messing Separately and the NAVMC 10522",
     "summary": "Walks you through routing a NAVMC 10522 from request to approval, reporting it on the unit diary, and closing it out, per MCO 10110.47A and MARADMIN 109/19.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99883EDFB854",
@@ -931,7 +989,9 @@
     "title": "Basic Allowance for Subsistence (BAS) - Who Messes Separately Without a NAVMC 10522",
     "summary": "Covers which enlisted Marines mess separately without a NAVMC 10522 and the checks your shop runs before stopping a meal charge, per MCO 10110.47A.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9989C9D51F9F",
@@ -948,7 +1008,8 @@
     "title": "Basic Charts (Column, Bar, Pie)",
     "summary": "Shows you how to prepare data and build column, bar, and pie charts in Excel to present information to leadership.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62271877186F",
@@ -965,7 +1026,9 @@
     "title": "Basic Needs Allowance (BNA) - Application Submission Process",
     "summary": "Walks you through submitting a BNA application through MOL, the required documents, CO adjudication, and closeout, per MARADMIN 369/25 and 37 U.S.C. 402b.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8208F5F75E6D",
@@ -982,7 +1045,9 @@
     "title": "Basic Needs Allowance (BNA) - Certification and Ongoing Requirements",
     "summary": "Covers keeping BNA current, from the yearly resubmission to recertification events, reporting changes, and appeals, per MARADMIN 369/25 and 37 U.S.C. 402b.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99902607D48E",
@@ -999,7 +1064,9 @@
     "title": "Basic Needs Allowance (BNA) - Eligibility Determination",
     "summary": "Teaches you to test BNA eligibility with the income test, household count, and window to apply, per MARADMIN 369/25 and 37 U.S.C. 402b.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=82057D2AFF76",
@@ -1016,7 +1083,8 @@
     "title": "Basic Pivot Tables",
     "summary": "Builds a basic pivot table in Excel to group, count, and total rows from a roster or list.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62283C66F39F",
@@ -1033,7 +1101,9 @@
     "title": "Basic Travel Rules",
     "summary": "Covers the basic travel rules in the Joint Travel Regulations for official travel.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6293F0BA4AEE",
@@ -1068,7 +1138,9 @@
     "title": "Board Member - Navigating the Awards Board Process",
     "summary": "Walks an awards board member through iAPS, from Tasks and nominee packages to the Summary of Action, Citation, Attachments, History and Comments, and the vote.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=813234E8C599",
@@ -1085,7 +1157,9 @@
     "title": "Board Member - Reviewing Awards for Context and Format",
     "summary": "Covers how a board member weighs achievement merit over formatting, applies criteria consistently, checks evidence, and documents the decision rationale.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=820736E738E2",
@@ -1102,7 +1176,9 @@
     "title": "Board Member - Understanding Your Role and Responsibilities",
     "summary": "Explains what an awards board appointment means, the types of awards boards, and your duty to review award packages objectively.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=798470C83928",
@@ -1119,7 +1195,9 @@
     "title": "Board Member - Upgrading and Downgrading Award Recommendations",
     "summary": "Uses NAM examples to show when performance clearly exceeds what is expected for grade, training, and experience as you weigh an upgrade or downgrade.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=81357B5E697D",
@@ -1317,7 +1395,10 @@
     "title": "CamoGPT - Awards and Citations Generation",
     "summary": "Covers using AI for awards and citations, from uploading doctrinal and regulatory references and standardized prompts to adding personal accomplishments.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=792119EC44FA",
@@ -1334,7 +1415,10 @@
     "title": "CamoGPT - Document Organization",
     "summary": "Shows how to organize your documents in CamoGPT.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=782076B24024",
@@ -1351,7 +1435,10 @@
     "title": "CamoGPT - Interface Tour",
     "summary": "Tours the CamoGPT interface, from the chat window to the menus and settings.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7492DB743A6C",
@@ -1368,7 +1455,10 @@
     "title": "CamoGPT - Tools and Organization",
     "summary": "Covers the tools in CamoGPT and how to keep your chats and files organized.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=74936E6E162C",
@@ -1403,7 +1493,9 @@
     "title": "Career, Education & Financial Planning (18-12 Months)",
     "summary": "Covers the 18 to 12 month separation window, including TAP, resume and LinkedIn work, GI Bill and SkillBridge review, and financial steps like pension and SBP.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8819A59F2777",
@@ -1420,7 +1512,9 @@
     "title": "Career Preparation & Financial Foundation (24-18 Months)",
     "summary": "Covers the 24 to 18 month window, career exploration, certifications, GI Bill transfer, transition savings, TSP, pension calculation, and life insurance.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8816D350D76D",
@@ -1437,7 +1531,9 @@
     "title": "Career Sea Pay (CSP)",
     "summary": "Explains Career Sea Pay and the CSP-P premium, who rates it on sea duty, and the rate, per 37 U.S.C. 352 and DoD FMR Vol 7A, Ch 18.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=98795C4BBA47",
@@ -1472,7 +1568,8 @@
     "title": "CBA Covered Expenses",
     "summary": "Covers the purpose of the Central Billed Account in the GTCCP, the expenses it covers, and the correct procedures for using it on official travel.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62684B373579",
@@ -1563,7 +1660,9 @@
     "title": "Childcare Provider Travel Pilot",
     "summary": "Covers the Childcare Provider Travel Pilot, who qualifies, what it pays, and how you build and file the claim, per JTR par. 050108 and MARADMIN 537/24.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1004087465B9",
@@ -1580,7 +1679,8 @@
     "title": "CHOOSE Function",
     "summary": "Shows how the CHOOSE function returns a value from a list based on an index number.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=624804DB3C14",
@@ -1597,7 +1697,8 @@
     "title": "CHOOSECOLS Function",
     "summary": "Shows how the CHOOSECOLS function returns selected columns from a range in the order you name them.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=624927A23786",
@@ -1670,7 +1771,8 @@
     "title": "Clearing Delinquencies - APCs",
     "summary": "Walks APCs through clearing GTCC delinquencies, from cardholder training and management reports to notifying supervisors and closing accounts.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6269BDE90472",
@@ -1687,7 +1789,9 @@
     "title": "Clearing Delinquencies - Approving Official",
     "summary": "Shows how you as an approving official confirm split disbursement on TDY and PCS vouchers within 48 hours and monitor voucher status with travel reports.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6270CAD809A6",
@@ -1704,7 +1808,8 @@
     "title": "Clearing Delinquencies - Supervisor",
     "summary": "Covers your supervisor steps for GTCC delinquencies, from training Marines and tracking unsubmitted vouchers to counseling and notifying the command.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62719B4F2AC2",
@@ -1741,7 +1846,8 @@
     "title": "Cognos Walkthrough",
     "summary": "Walks through Cognos Analytics from signing in to opening and running a report.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=64027DB7154D",
@@ -1812,7 +1918,9 @@
     "title": "Combat Zone Tax Exclusion (CZTE) - Basics and Eligibility",
     "summary": "Explains what CZTE excludes, who qualifies, the enlisted and officer rules, and how it reaches your pay, per 26 U.S.C. 112 and DoD FMR Vol 7A, Ch 44.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=988032A17F79",
@@ -1829,7 +1937,9 @@
     "title": "Combat Zone Tax Exclusion (CZTE) - Bonuses, Timing, and the Officer Cap",
     "summary": "Covers how one day in a combat zone exempts a whole month, which bonuses and special pay qualify, and the officer cap, per 26 U.S.C. 112.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9881E13EB820",
@@ -1846,7 +1956,9 @@
     "title": "Combat Zone Tax Exclusion (CZTE) - Case Management Tracking and Documentation",
     "summary": "Walks you through CZTE case management, finding qualifying Marines, building the file, counseling, processing, and retention, per DoD FMR Vol 7A, Ch 44.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9882C1995251",
@@ -1863,7 +1975,9 @@
     "title": "Combat Zone Tax Exclusion (CZTE) - Hospitalization Benefits",
     "summary": "Covers CZTE for hospitalization, separate from PAC PAY, who qualifies, the gating rules, and the two-year limit, per 26 U.S.C. 112.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=988339FD334F",
@@ -1936,7 +2050,10 @@
     "title": "Commander Authority - Chain of Command vs Chains of Authority",
     "summary": "Separates the chain of command from the six chains of authority and shows how they split on joint staff, temporary duty, and ship, per JAGINST 5800.7G.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=978325877678",
@@ -2145,7 +2262,9 @@
     "title": "Common Mistakes That Cost Marines Their TEB Benefits",
     "summary": "Lists common TEB mistakes, from assuming it is automatic and misreading the 48-month obligation to wrong DEERS data and not resubmitting rejected requests.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=87482E764A98",
@@ -2198,7 +2317,9 @@
     "title": "Completing MarineNet Courses",
     "summary": "Walks you through completing MarineNet courses, from logging in and finding enrolled courses to modules, quizzes, the final exam, and your certificate.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=631242C725D9",
@@ -2215,7 +2336,8 @@
     "title": "Completing the Enterprise SAAR",
     "summary": "Shows you how to complete the SAAR for Enterprise Cognos access using MCTFS FoS Access Policy 8.0 Addendum 6 from the MISSA/MISSO Portal.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=617240A5ADC7",
@@ -2232,7 +2354,9 @@
     "title": "Completing the SAAR request",
     "summary": "Walks through completing the System Authorization Access Request for Command Legal Action access.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=620201342CDF",
@@ -2249,7 +2373,9 @@
     "title": "Completing the TVI",
     "summary": "Walks through completing the Travel Voucher Interview.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63383D956415",
@@ -2266,7 +2392,8 @@
     "title": "CONCATENATE Function",
     "summary": "Shows how the CONCATENATE function joins text from several cells into one, such as a rank and full name.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=622911C60192",
@@ -2355,7 +2482,8 @@
     "title": "Connecting MCTFS FoS Events to outlook",
     "summary": "Shows you how to add MCTFS FoS events to Outlook one at a time or connect the whole events calendar from site contents.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=631912E74D9A",
@@ -2457,7 +2585,9 @@
     "title": "Continuing Education Units & Reserve Points Courses",
     "summary": "Walks you through finding, filtering, and enrolling in MarineNet courses for Continuing Education Units and Reserve Points and tracking your progress.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6313FE7EEFF8",
@@ -2494,7 +2624,8 @@
     "title": "Core and Assigned Missions - C-Level and A-Level",
     "summary": "Explains core versus assigned missions, C-1 through C-5, Y/Q/N assessments, reporting occasions, and readiness boards, per MCO 3000.13B.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9541B6E4B58F",
@@ -2511,7 +2642,8 @@
     "title": "Correct Promotion Authority References",
     "summary": "Shows you how to put the right authority on regular and meritorious warrants from PFC through SGT, per MCO P1400.32D W/CH 2 and MARADMIN 502/26.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=878553E6DCE9",
@@ -2546,7 +2678,8 @@
     "title": "COUNT Function",
     "summary": "Shows how the COUNT function counts the cells holding numbers in an Excel range.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6230CBC11241",
@@ -2563,7 +2696,8 @@
     "title": "COUNTA Function",
     "summary": "Shows how the COUNTA function counts every non-empty cell in an Excel range, text and numbers alike.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=623183DEB451",
@@ -2580,7 +2714,8 @@
     "title": "COUNTIF Function",
     "summary": "Shows how the COUNTIF function counts the cells in a range meeting one condition, such as Marines of one grade.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62327549814B",
@@ -2597,7 +2732,8 @@
     "title": "COUNTIFS Function",
     "summary": "Shows how COUNTIFS counts the rows meeting several conditions at once, such as grade and section.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62504BDD7101",
@@ -2650,7 +2786,8 @@
     "title": "Creating a MIAP Account",
     "summary": "Walks through creating a MIAP account for Marine Corps Total Force System access.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6305E39CB9B1",
@@ -2684,7 +2821,8 @@
     "title": "Creating a TFSMS Account",
     "summary": "Covers accessing the updated Total Force Structure Management System, account setup, reference materials, training resources, the help center, and dashboards.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8018D10CE753",
@@ -2701,7 +2839,8 @@
     "title": "Creating AA Forms",
     "summary": "Walks through preparing an Administrative Action Form, the NAVMC 10274, block by block.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6205CA07587F",
@@ -2718,7 +2857,8 @@
     "title": "Creating and Managing Lists",
     "summary": "Shows Marines and civilians how to create a basic SharePoint List in SharePoint Online to track and manage data and records.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=640817BEDE96",
@@ -2735,7 +2875,8 @@
     "title": "Creating and Managing Views",
     "summary": "Covers creating and managing views in a SharePoint list to filter, sort, and group items.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=711190189026",
@@ -2752,7 +2893,10 @@
     "title": "Creating and Managing Workspaces",
     "summary": "Covers creating and managing workspaces to group related chats and documents in a large language model tool.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7812E4A39F63",
@@ -2769,7 +2913,8 @@
     "title": "Creating calculated field, people groups, and lookup columns",
     "summary": "Adds calculated, person or group, and lookup columns to a SharePoint list.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=642409688E24",
@@ -2786,7 +2931,10 @@
     "title": "Creating Charts with Pandas Tool",
     "summary": "Shows you how to activate the CamoGPT Pandas tool, select a data file, give specific formatting instructions, and refine generated charts through iteration.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7821876FAF54",
@@ -2823,7 +2971,10 @@
     "title": "Creating POA&Ms and Training Schedules",
     "summary": "Shows you how to give genai.mil your requirements and constraints, refine its draft training schedule, and transfer it to your official format.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=89847C0874A7",
@@ -2876,7 +3027,8 @@
     "title": "Critical MOS Fill and Non-Deployable Categories",
     "summary": "Covers the six critical MOS fill rules, BIC fill, deployable personnel in Table A-1, non-deployable categories in Table A-2, and MCTFS codes, per MCO 3000.13B.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9555EEFDA40B",
@@ -2893,7 +3045,8 @@
     "title": "Crosstabs",
     "summary": "Builds a crosstab in Cognos Analytics to summarize data by rows and columns, such as grade by section.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6368B056723D",
@@ -2910,7 +3063,8 @@
     "title": "Data Validation",
     "summary": "Sets up data validation in Excel to limit a cell to a list, a range, or a date and to block bad entries.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=625129756A6B",
@@ -3280,7 +3434,8 @@
     "title": "Difference between 3270 and MCTFS",
     "summary": "Compares the 3270 terminal and MCTFS in purpose, technology, and interface, and explains how the two work together in Marine Corps operations.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6306BF104C94",
@@ -3297,7 +3452,9 @@
     "title": "Different Types of Leave - Know Your Options",
     "summary": "Covers annual, convalescent, emergency, special, and environmental and morale leave so you manage time off within Marine Corps regulations.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6297EF1C39CC",
@@ -3349,7 +3506,9 @@
     "title": "Directives Management - 0106",
     "summary": "Walks through the Directives Management functional area checklist, 0106, and the evidence each item asks for.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62667978427D",
@@ -3385,7 +3544,9 @@
     "title": "Discount Meal Rate (DMR) - Advance Party and Main Body",
     "summary": "Explains the Discount Meal Rate rules for advance party and main body movements and the arrival date tying them together, per DoD FMR Vol 7A, Ch 25.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=993882AB0BFD",
@@ -3402,7 +3563,9 @@
     "title": "Discount Meal Rate (DMR) - Contingency Deployments",
     "summary": "Covers the Discount Meal Rate for contingency deployments by flight, the arrival-day switch, travel days, and the overlap rule, per DoD FMR Vol 7A, Ch 25.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9939BDE78758",
@@ -3419,7 +3582,9 @@
     "title": "Discount Meal Rate (DMR) - Retrograde and Rear Party",
     "summary": "Covers the Discount Meal Rate for retrograde movement, the per diem transition, rear party rules, and the air crew exception, per DoD FMR Vol 7A, Ch 25.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=994012F16510",
@@ -3436,7 +3601,9 @@
     "title": "Discount Meal Rate (DMR) - Shipboard Messing Basics",
     "summary": "Explains the Discount Meal Rate for shipboard messing, the checking rule and its one exception, and messing status, per DoD FMR Vol 7A, Ch 25, par 2.4.3.1.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99419E30E003",
@@ -3453,7 +3620,10 @@
     "title": "Discussion on Data Integration and Privacy",
     "summary": "Covers AI data permissions and privacy, DoD AI ethics principles, advertising algorithms, and safeguards for protecting sensitive information.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=749003745C61",
@@ -3470,7 +3640,9 @@
     "title": "Dislocation Allowance (DLA) - Basics and Eligibility",
     "summary": "Explains what DLA is and who rates it on a PCS, with and without dependents and regardless of dependents, per JTR Ch 5, para 0505.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9888208B411F",
@@ -3487,7 +3659,9 @@
     "title": "Dislocation Allowance (DLA) - Dependent Status Determinations",
     "summary": "Covers how dependency status sets your DLA rate, being considered without dependents, the 60-day quarters rule, and military couples, per JTR Ch 5.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=98899DBA3D08",
@@ -3522,7 +3696,9 @@
     "title": "Dislocation Allowance (DLA) - Fiscal-Year Limits and When DLA Is Not Authorized",
     "summary": "Covers the one DLA per fiscal year rule, when a second is allowed and the approval path, and moves where DLA is not authorized, per JTR Ch 5.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9895E02EFF48",
@@ -3539,7 +3715,9 @@
     "title": "Dislocation Allowance (DLA) - Partial and Secondary DLA",
     "summary": "Explains Partial DLA, Secondary DLA when orders change, and the hard limits on both, per JTR Ch 5, para 050507 and 050508.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9890654B7510",
@@ -3592,7 +3770,9 @@
     "title": "Documentation, Legal & Ceremony Planning (4-2 Months)",
     "summary": "Covers 4 to 2 month retirement tasks, including DD Form 2656, SBP briefings, draft DD-214 review, Capstone, POA updates, and beneficiary checks.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8825E66D0E65",
@@ -3609,7 +3789,10 @@
     "title": "Drafting Professional Emails in Seconds",
     "summary": "Shows you how to turn bullet points into professional emails with genai.mil, letting the AI handle formal language while you review before sending.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8980EAD09E91",
@@ -3737,7 +3920,9 @@
     "title": "Earliest Phase (36-24 Months)",
     "summary": "Covers the 36-24 month retirement phase, from your retirement vision and GI Bill transfer requirements to SBP, life insurance, debt, and financial readiness.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8815EE9B0673",
@@ -3754,7 +3939,9 @@
     "title": "Early Return of Dependents (ERD) vs Advance Return of Dependents (ARD)",
     "summary": "Explains how ERD differs from ARD for Marines overseas, based on whether PCS orders exist yet, with ERD governed by the Joint Travel Regulations.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=70243B28FB88",
@@ -3771,7 +3958,8 @@
     "title": "Endorsements",
     "summary": "Covers how to add an endorsement to a naval letter, from the endorsement number and heading to the text and signature.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6206E6703BE9",
@@ -3788,7 +3976,9 @@
     "title": "Enrolling in MarineNet Courses",
     "summary": "Walks you through enrolling in MarineNet courses, from logging in and searching the course catalog to enrolling and opening your enrolled courses.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63143E65EBFE",
@@ -3805,7 +3995,9 @@
     "title": "Excess Baggage",
     "summary": "Excess Baggage.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6128637E6663",
@@ -3822,7 +4014,9 @@
     "title": "Exemptions",
     "summary": "Covers who is exempt from mandatory use of the Government Travel Charge Card.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=627281871433",
@@ -3859,7 +4053,10 @@
     "title": "Explaining Complex Regulations in Plain Language",
     "summary": "Shows how you paste confusing regulation text into an AI tool, ask for a plain-language explanation, and verify it against the source before sharing.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=89835482CDB0",
@@ -3894,7 +4091,9 @@
     "title": "Family, Relocation & Administrative Prep (24-18 Months)",
     "summary": "Covers family readiness, spouse career planning, move entitlements, housing research, OMPF review and correction, beneficiary checks, and a transition binder.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=88182A47570A",
@@ -3986,7 +4185,9 @@
     "title": "Final Phase (Month of Retirement)",
     "summary": "Covers final outprocessing, from the last IPAC appointment and DD-214 review to retiree ID, CAC deactivation, retirement pay, TRICARE, FEDVIP, and VGLI.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=88270931BCB9",
@@ -4003,7 +4204,9 @@
     "title": "Final Preparations & Outprocessing (2-0 Months)",
     "summary": "Covers the last two months before retirement, including TRICARE, FEDVIP/VGLI enrollment, terminal leave, outprocessing, HHG, and quarters inspection.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8826D469CA3C",
@@ -4020,7 +4223,9 @@
     "title": "Financial, Family & Terminal Leave Planning (Months 8-6)",
     "summary": "Covers pension estimates, TSP strategy, emergency funds, family and healthcare planning, and terminal leave timing for months 8 to 6 before retirement.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8823FDE9279B",
@@ -4037,7 +4242,9 @@
     "title": "Financial Rules",
     "summary": "Covers the financial rules in the Joint Travel Regulations, from advances to reimbursement.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=629454D65C54",
@@ -4144,7 +4351,9 @@
     "title": "Flight-Deck Duty Pay - Evolutions, Proration, and Restrictions",
     "summary": "Covers what counts as a flight deck evolution, the minimums by deck, the proration math, and the three restrictions barring pay, per OPNAVINST 7220.4L.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9903B9F31280",
@@ -4161,7 +4370,9 @@
     "title": "Flight-Deck Duty Pay - What It Is and Who Qualifies",
     "summary": "Explains what FDHDIP pays, who it covers, the three-part full-month test, and your role verifying billet, orders, and dates, per 37 U.S.C. 351.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=990473506107",
@@ -4214,7 +4425,8 @@
     "title": "Formatting Cells and Worksheets",
     "summary": "Walks you through formatting cells in Excel, applying number formats, adjusting row height and column width, and applying styles and themes.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=623349BDF3CB",
@@ -4231,7 +4443,9 @@
     "title": "Forthcoming Changes To Leave, Liberty, And Administrative Absence",
     "summary": "Breaks down MARADMIN 625/24 updates to leave, liberty, and administrative absence, including MPLP, House Hunting PTAD, Skillbridge, and terminal leave.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=64036223FA0C",
@@ -4248,7 +4462,9 @@
     "title": "Foundation Building - Retirement Request & Career Foundation (12-10 Months)",
     "summary": "Covers submitting your retirement request at 12 months, the DD Form 2648 pre-separation checklist, leave planning, your resume, and LinkedIn.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8821F7138BC0",
@@ -4265,7 +4481,8 @@
     "title": "Freeze Panes and Split Screens",
     "summary": "Shows how you freeze rows or columns and split the screen from the Excel View tab to compare parts of a large spreadsheet.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6234BF289567",
@@ -4282,7 +4499,8 @@
     "title": "From, To, and Via lines",
     "summary": "Covers the From, To, and Via lines of a naval letter and how to address each one.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=620758BFEC50",
@@ -4299,7 +4517,10 @@
     "title": "Game Changer - Advanced Features",
     "summary": "Covers the advanced features of Game Changer, the policy search tool.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7771D407DBBF",
@@ -4316,7 +4537,10 @@
     "title": "Game Changer - The Government Policy Repository",
     "summary": "Introduces Game Changer, the DoD policy repository, covering access, its document library, search and analytics, MRA use, and offline features.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7487A10A7C67",
@@ -4333,7 +4557,10 @@
     "title": "Game Changer - Using for Policy Research",
     "summary": "Shows how you run targeted Game Changer searches, filter results, use document relationship graphs, and work the advanced document view for policy research.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7770A5C7E01B",
@@ -4370,7 +4597,9 @@
     "title": "Generating Awards with LLM",
     "summary": "Shows how you use LLMs to draft and refine award summary of action wording, built on the opening, body, and closing structure in SECNAV M-1650.1.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7334C2A6EE2F",
@@ -4444,7 +4673,8 @@
     "title": "GFM and Force Synchronization - How Requirements Reach Your Desk",
     "summary": "Traces how Global Force Management and Force Synchronization turn strategic decisions into IA requirements, per MCO 3120.12A and I MEFO 1300.1.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9552908CEDB2",
@@ -4461,7 +4691,8 @@
     "title": "Global Force Management and JOPES - How Your Requirements Feed the Machine",
     "summary": "Covers the three levels of force sourcing, the GFM Allocation Process, JOPES as the system of record, and the JMD and FMTS manning tools, per JP 3-35.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=954680476774",
@@ -4496,7 +4727,8 @@
     "title": "Grouping Areas of Responsibility",
     "summary": "Shows how you organize your admin section into task lists, role classifications, and grouped functions to run operations and train your Marines.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6445B1C9615D",
@@ -4566,7 +4798,9 @@
     "title": "Hardship Duty Pay Location (HDP-L)",
     "summary": "Covers what HDP-L pays, the 31-day rule, the location and rate tables, and your role verifying the claim, per 37 U.S.C. 352 and DoD FMR Vol 7A, Ch 17.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9892A2585E2D",
@@ -4583,7 +4817,9 @@
     "title": "Hardship Duty Pay Tempo (HDP-T)",
     "summary": "Covers what HDP-T pays, the 220-day threshold, the leave rule resetting it, and the current authority, per MARADMIN 619/14 and MARADMIN 531/23.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=98937895163F",
@@ -4617,7 +4853,8 @@
     "title": "History of 3270",
     "summary": "Traces the IBM 3270 terminal from its origins and features to its mainframe role, decline, modern emulation, and place in the Marine Corps.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6307CC3336DB",
@@ -4634,7 +4871,8 @@
     "title": "HLOOKUP Function",
     "summary": "Shows how HLOOKUP finds a value in the top row of a table and returns a matching value from a row below.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6252D5892EF4",
@@ -4726,7 +4964,10 @@
     "title": "How Humans Differ from LLMs",
     "summary": "Compares how humans and LLMs differ in reasoning, ethics, initiative, error handling, and context, and where each adds strength in admin work.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=74890D05762B",
@@ -4835,7 +5076,8 @@
     "title": "How to build a Battle Rhythm",
     "summary": "build a Battle Rhythm.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=61634F85D271",
@@ -4870,7 +5112,8 @@
     "title": "How to complete the NAVMC 763 - First Commission",
     "summary": "Covers completing the NAVMC 763 for a first commission, with a focus on accurate data entry and proper document flow.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6350B3B28CE6",
@@ -4887,7 +5130,8 @@
     "title": "How to message within 3270",
     "summary": "Shows how to send and read messages within the 3270 Marine Corps Total Force System terminal.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6308B1A2621F",
@@ -4923,7 +5167,8 @@
     "title": "How to onboard a Marine",
     "summary": "Walks through onboarding a joining Marine with the Inbound Interview.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6283511983C6",
@@ -4959,7 +5204,9 @@
     "title": "How to Submit Personal Awards for Your Marines",
     "summary": "Walks you through a personal award in iAPS, from gathering facts and picking the award level to drafting, routing, and submitting to the awarding authority.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6277F4811CA2",
@@ -4976,7 +5223,9 @@
     "title": "How to Submit Your TEB Request (Step-by-Step)",
     "summary": "Walks you through a TEB request in milConnect, allocating 1-36 months to dependents, setting begin and end dates, reviewing acknowledgements, and submitting.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=87444624F42F",
@@ -4993,7 +5242,9 @@
     "title": "How to Update SGLI on milConnect",
     "summary": "Update SGLI on milConnect.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6127FA07183A",
@@ -5045,7 +5296,9 @@
     "title": "Human Breast Milk Transport and Shipment During a PCS",
     "summary": "Covers who rates breast milk transport in a PCS, the endorsement first, what the money pays for, and the voucher, per JTR, Ch 2, Table 2-24 and MARADMIN 574/24.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1004197FC510",
@@ -5062,7 +5315,8 @@
     "title": "IF Function",
     "summary": "Shows how the IF function returns one value when a condition is true and another when it is false.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=623537A8C018",
@@ -5079,7 +5333,8 @@
     "title": "IFERROR Function",
     "summary": "Shows how IFERROR replaces an error result, such as a failed lookup, with a value you choose.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=625342B06469",
@@ -5116,7 +5371,8 @@
     "title": "IMOS DOR Examples",
     "summary": "Shows how you work out the date of rank for a non-competitive IMOS promotion to Sergeant, with five worked examples, per MARADMIN 515/25 and MARADMIN 222/26.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=876762B61C89",
@@ -5133,7 +5389,8 @@
     "title": "IMOS Failures and Reductions",
     "summary": "Covers who reduces a Marine failing to qualify in an IMOS, to what grade and date, the no-fault exception, and the road back, per MARADMIN 515/25.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8768B3134491",
@@ -5150,7 +5407,8 @@
     "title": "IMOS for Corporal Promotion",
     "summary": "Shows how you counsel a Lance Corporal lateral mover on Corporal selection in the IMOS, the cutting score, and the requirements still owed, per MCO P1400.32D.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=876496F6001D",
@@ -5167,7 +5425,8 @@
     "title": "IMOS for Sergeant Promotion",
     "summary": "Shows how you place a Corporal with an IMOS on the competitive or non-competitive route to Sergeant and check time, PME, and list rules, per MCO P1400.32D.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8765D2B82056",
@@ -5202,7 +5461,8 @@
     "title": "INDEX Function",
     "summary": "Shows how the INDEX function returns the value at a given row and column of a range.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=625595D40DE8",
@@ -5219,7 +5479,8 @@
     "title": "INDEX & MATCH Function",
     "summary": "Combines INDEX and MATCH into a lookup searching any column and returning a value from any other.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62547529F550",
@@ -5309,7 +5570,9 @@
     "title": "Install Websites as Apps",
     "summary": "Shows how you install a frequently used webpage as an app with the Microsoft Edge browser for faster access than favorites or open tabs.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7097569D2864",
@@ -5326,7 +5589,9 @@
     "title": "Installation Admin Walkthrough",
     "summary": "Walks an installation admin through V.I.C.I.O.U.S. setup, from installation info and units to sections, tasks, matching rules, admins, and sponsor coordinators.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100065177066",
@@ -5343,7 +5608,9 @@
     "title": "Installation Section Walkthrough",
     "summary": "Walks section staff through V.I.C.I.O.U.S., clearing tasks from the inbound and outbound queues, building section tasks, and managing section info and members.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10007A4D82B5",
@@ -5360,7 +5627,8 @@
     "title": "Intro to Excel and Basic Navigation",
     "summary": "Covers opening a new Excel workbook, reading the interface, and moving within a worksheet and between worksheets.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=623650E49426",
@@ -5377,7 +5645,9 @@
     "title": "Intro to Standard Travel and Transportation Allowances",
     "summary": "Explains the three standard travel allowances, transportation, per diem, and miscellaneous expenses, and how incidental and miscellaneous expenses differ.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6295D552B267",
@@ -5394,7 +5664,9 @@
     "title": "Introduction to Fitness Reports",
     "summary": "Explains how FITREPs close out the counseling process, who receives them from sergeant to major general, and how the 14 PARS attributes rate from A to G.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=626133DA3454",
@@ -5411,7 +5683,9 @@
     "title": "Introduction to MarineNet",
     "summary": "Introduces MarineNet, the Marine Corps online training portal, its key features, and how you get started with courses for professional development.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63151EF06854",
@@ -5428,7 +5702,9 @@
     "title": "IPCOT Travel - Executing Approved IPCOT Travel",
     "summary": "Shows how you execute travel after an approved IPCOT, from verifying approval and the funding request to family and HHG moves, per JTR and MCO 1300.8.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1004242E3559",
@@ -5445,7 +5721,9 @@
     "title": "JEPES Score VS Cutting Score",
     "summary": "Explains how a PES score compares with the monthly HQMC cutting score to decide Corporal and Sergeant promotions, per MCO 1616.1 Appendix F.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=629015C33215",
@@ -5462,7 +5740,8 @@
     "title": "JEPES Semiannual Occasion Dangers",
     "summary": "Explains how approving a JEPES semiannual occasion lifts a not rec in MCTFS, and the checks to hold a Marine before and after approval, per MARADMIN 153/21.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100203798969",
@@ -5479,7 +5758,8 @@
     "title": "JIA Process - Joint Manning Documents and FMTS",
     "summary": "Covers the JIA process, from JMDs through FMTS and JCRM to MCFAPS tasking, the 13 reporting instruction items, and shortfall IA tiering, per MCO 3120.12A.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9587B25C5746",
@@ -5496,7 +5776,9 @@
     "title": "Job Search & Medical Readiness (6-4 Months)",
     "summary": "Covers job search tracking, veteran hiring programs, the retirement physical, a VA BDD claim in the 90-180 day window, and HHG relocation planning.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8824395F0C58",
@@ -5531,7 +5813,8 @@
     "title": "Joint Deployment and Redeployment - Personnel Accountability from Origin to Destination",
     "summary": "Covers the 4 phases of joint deployment and redeployment, the 4 JRSOI components, the strategic mobility triad, and your accountability role, per JP 3-35.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9545E0841AC5",
@@ -5548,7 +5831,10 @@
     "title": "JustAsking, Ask a Question and Get the Answer Back",
     "summary": "Shows how you build a JustAsking question card, send the link, and read the answer back, with free text, choice, date, and date and time questions.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=98193AA0FE0D",
@@ -5565,7 +5851,9 @@
     "title": "Key Players in the FITREP Process",
     "summary": "Explains the roles of the Marine Reported On, Reporting Senior, Reviewing Officer, and Third Officer Sighter in the FITREP process.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=626220C84D7D",
@@ -5654,7 +5942,9 @@
     "title": "Leave and Liberty Module Overview",
     "summary": "Covers the Leave and Liberty Module, from accessing it and applying for leave to checking leave balances and the approval process.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6298163DA4BB",
@@ -5709,7 +5999,8 @@
     "title": "LEFT, RIGHT, and MID Functions",
     "summary": "Shows how you use LEFT, RIGHT, and MID in Excel to split a unit code into its RUC, company code, and section or platoon code.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=625686BEFCB0",
@@ -5765,7 +6056,10 @@
     "title": "LLM Training Data - Sources and Implications",
     "summary": "Covers where LLM training data comes from, including internet content and book databases, what the data leaves out, and how gaps drive bias and hallucinations.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7488D87FEC0D",
@@ -5782,7 +6076,8 @@
     "title": "Mail Merge",
     "summary": "Uses an Excel roster as the data source for a Word mail merge, producing one document per Marine.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62570E637C58",
@@ -5799,7 +6094,9 @@
     "title": "Manage Users",
     "summary": "Covers managing users and their permissions in the Improved Awards Processing System.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6278939233A7",
@@ -5834,7 +6131,8 @@
     "title": "Mandatory Remarks, Reason Codes, and the Commander's Report",
     "summary": "Covers personnel remarks in BLUF format, reason and employed/deployed codes, the 8 commander summary requirements, and report verification, per MCO 3000.13B.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=955034DC8AA2",
@@ -5941,7 +6239,8 @@
     "title": "MARADMINS - What are they",
     "summary": "Explains what MARADMINs are, who releases them, their proper use and limits, authorization requirements, and formatting.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6220DD223F2B",
@@ -5958,7 +6257,8 @@
     "title": "Margins and Header",
     "summary": "Covers the margins and header of a naval letter, from the letterhead to the sender's symbol and date.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6208B82C1AFD",
@@ -5993,7 +6293,10 @@
     "title": "MarineNet Video Service",
     "summary": "Explains the MarineNet video service and how to find Semper Admin training videos on it.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6370C62A3372",
@@ -6010,7 +6313,9 @@
     "title": "Marking Philosophy",
     "summary": "Explains the marking philosophy behind fitness reports and how a reporting senior assigns marks.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62633B22C893",
@@ -6080,7 +6385,8 @@
     "title": "MATCH Function",
     "summary": "Shows how the MATCH function returns the position of a value within a row or column.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6258131A0950",
@@ -6097,7 +6403,8 @@
     "title": "MAX Function",
     "summary": "Shows how the MAX function returns the largest number in an Excel range.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62371EBB7371",
@@ -6131,7 +6438,9 @@
     "title": "Medical Awareness & Documentation (24-18 Months)",
     "summary": "Covers tracking appointments, saving Service Treatment Records, documenting issues, and researching VA-eligible conditions tied to service at 24-18 months.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8817CADD17EF",
@@ -6167,7 +6476,9 @@
     "title": "Medical, Family & Administrative Preparation (18-12 Months)",
     "summary": "Covers medical reviews, service treatment records, deployment exposures, VSOs, and BDD, plus family meetings, spouse jobs, and schools at 18-12 months.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8820C9120895",
@@ -6203,7 +6514,10 @@
     "title": "Meeting of the Minds (Afternoon)-20250702",
     "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 2 July 2025, an open forum on current administrative topics.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8081ED0FBFA6",
@@ -6220,7 +6534,10 @@
     "title": "Meeting of the Minds (Afternoon)-20250807",
     "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 7 August 2025, an open forum on current administrative topics.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8312B6225E99",
@@ -6237,7 +6554,10 @@
     "title": "Meeting of the Minds (Afternoon)-20251002",
     "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 2 October 2025, an open forum on current administrative topics.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8782EBADBE09",
@@ -6254,7 +6574,10 @@
     "title": "Meeting of the Minds (Afternoon)-20260716",
     "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 16 July 2026, an open forum on current administrative topics.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9628538B4E35",
@@ -6291,7 +6614,10 @@
     "title": "Meeting of the Minds (Morning)-20250903",
     "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 3 September 2025, an open forum on current administrative topics.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8781468ADA11",
@@ -6308,7 +6634,10 @@
     "title": "Meeting of the Minds (Morning)-20251105",
     "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 5 November 2025, an open forum on current administrative topics.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8849BE8E8F0A",
@@ -6325,7 +6654,10 @@
     "title": "Meeting of the Minds (Morning)-20251217",
     "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 17 December 2025, an open forum on current administrative topics.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8988A87673F8",
@@ -6342,7 +6674,10 @@
     "title": "Meeting of the Minds (Morning)-20260715",
     "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 15 July 2026, an open forum on current administrative topics.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=96271F6B64B7",
@@ -6397,7 +6732,8 @@
     "title": "MIN Function",
     "summary": "Shows how the MIN function returns the smallest number in an Excel range.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=623844AC4ADD",
@@ -6414,7 +6750,9 @@
     "title": "Miscellaneous Reimbursable Expenses",
     "summary": "Covers reimbursable GTCC late fees from mission demands, international transaction fees up to 1%, merchant surcharges up to 4%, and baggage storage.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6296DEDEB588",
@@ -6431,7 +6769,9 @@
     "title": "Missed Meals - Getting the Credit",
     "summary": "Covers the four conditions for a missed meal credit, when it is barred, and the reporting path, per MCTFS PRIUM 80404 and DoD FMR Vol 7A, Ch 25.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9907BCB00AD5",
@@ -6485,7 +6825,10 @@
     "title": "MISSO vs AAU vs MCAAT vs IGMC - What's the Difference?",
     "summary": "Compares the roles of MISSO, AAU, MCAAT, and IGMC in Marine Corps administration and inspections.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7983F1897F0B",
@@ -6521,7 +6864,9 @@
     "title": "MMSR Resources Guide",
     "summary": "Tours the separation and retirement resources from the MMSR branch.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=881449BC547A",
@@ -6538,7 +6883,8 @@
     "title": "Modal Verbs",
     "summary": "Explains how modal verbs such as SHALL, MUST, and SHOULD set mandatory or discretionary action in military directives.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=65005B4B05AC",
@@ -6625,7 +6971,9 @@
     "title": "My Account - Managing MOL Notification Settings",
     "summary": "Walks through the My Account page in Marine Online and setting which notifications you receive.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=630944A9E9B3",
@@ -6642,7 +6990,9 @@
     "title": "My Dashboard Walkthrough",
     "summary": "Walks you through the V.I.C.I.O.U.S. My Dashboard, starting inbound and outbound forms, your checklist, and your sponsor, profile, and permissions.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100088F2BD50",
@@ -6659,7 +7009,8 @@
     "title": "Naval Letter Format Generator",
     "summary": "Tours the Naval Letter Format Generator, a tool for building a correctly formatted naval letter.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=802654FDD736",
@@ -6676,7 +7027,9 @@
     "title": "Navigating My Learning",
     "summary": "Tours My Learning in MarineNet, from finding courses to tracking completions.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63161039DB23",
@@ -6693,7 +7046,9 @@
     "title": "Navigating the Awards Approval Process",
     "summary": "Covers how you move award recommendations through approval, from prioritizing them to making timely decisions and delegating authority when needed.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62793184A538",
@@ -6728,7 +7083,8 @@
     "title": "Nested IF Functions",
     "summary": "Nests IF functions inside one another to test several conditions in order and return a different result for each.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6369F4898D67",
@@ -6763,7 +7119,9 @@
     "title": "New DD Form 137 - Secondary Dependency Application",
     "summary": "Covers the new DD Form 137 for secondary dependency applications and how to complete it.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6217F3779830",
@@ -6780,7 +7138,8 @@
     "title": "New site overview",
     "summary": "Tours the new MISSA and MISSO site and where its resources sit.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6320AFF6E96A",
@@ -6797,7 +7156,8 @@
     "title": "New Site Updates MP, MF, & MI",
     "summary": "Covers the updates to the MP, MF, and MI pages on the Manpower and Reserve Affairs website.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6302111B6584",
@@ -7014,7 +7374,10 @@
     "title": "NIPR GPT - Create an account",
     "summary": "Walks you through creating a NIPR GPT account, from CAC authentication and registration to mandatory training and email verification.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=802276FD0BF9",
@@ -7031,7 +7394,10 @@
     "title": "NIPR GPT - Overview and Model Selection",
     "summary": "Covers the models inside NIPR GPT, when to pick Gemini or Claude for a task, and where to find the built-in training resources.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=781338E27559",
@@ -7067,7 +7433,9 @@
     "title": "Non-Mandatory use of the Travel Card",
     "summary": "Covers who stays exempt from mandatory travel card use, the rules for voluntary use, and when a commander requires a card anyway, per DoD GTCC Regulations 0407.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62730886DB1D",
@@ -7157,7 +7525,8 @@
     "title": "OFFSET Function",
     "summary": "Shows how the OFFSET function returns a cell or range a set number of rows and columns from a starting point.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62590A752B37",
@@ -7174,7 +7543,10 @@
     "title": "Open vs Closed Source Models",
     "summary": "Compares closed models such as ChatGPT and Gemini with open models such as Llama and DeepSeek on performance and security.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7491B2414B8E",
@@ -7226,7 +7598,9 @@
     "title": "Originating an Award in iAPS",
     "summary": "Walks through originating an award recommendation in the Improved Awards Processing System.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6280C41DC095",
@@ -7243,7 +7617,8 @@
     "title": "Overview of new site",
     "summary": "Tours the new Manpower and Reserve Affairs website and where its resources sit.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63030A35D319",
@@ -7260,7 +7635,9 @@
     "title": "Overview of O-RMA",
     "summary": "Walks you through O-RMA and how your OMPF is organized, including the summary, promotion photo, Master Brief Sheet, and performance folder.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63246AE88CDF",
@@ -7277,7 +7654,9 @@
     "title": "Overview of the Module",
     "summary": "Tours the Junior Enlisted Performance Evaluation System module and its main functions.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62918BECF067",
@@ -7294,7 +7673,8 @@
     "title": "P-Level Deep Dive - The Formulas and Calculations",
     "summary": "Breaks down the P-Level rule, the personnel strength and Critical MOS formulas, and where structure strength comes from, per MCO 3000.13B.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9540C14B0528",
@@ -7311,7 +7691,8 @@
     "title": "PAC Battle Rhythm",
     "summary": "PAC Battle Rhythm.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6161247220B2",
@@ -7328,7 +7709,9 @@
     "title": "PAC Pay Counseling Requirements - Marine Education",
     "summary": "Shows you when to run the two required PAC Pay counselings and the four subjects each one covers, per MCO 1771.2 and NAVMC 1771/2.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=999146ABFEC7",
@@ -7345,7 +7728,9 @@
     "title": "PAC Pay Counseling Sheet - NAVMC 1771/2 Form Completion",
     "summary": "Shows you how to find the right PAC Pay form, NAVMC 1771/2, and what each of its four pages does, per MCO 1771.2.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=996083AAFA27",
@@ -7362,7 +7747,9 @@
     "title": "PAC Pay Documentation Requirements - Building the Case File",
     "summary": "Shows you how to assemble a PAC Pay case file which holds up under inspection, and where its retention rules come from, per MCO 1771.2.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99615F495848",
@@ -7379,7 +7766,9 @@
     "title": "PAC Pay Eligibility Requirements - Combat Zone Injuries",
     "summary": "Walks you through deciding whether PAC Pay applies to the case of a specific Marine, from the qualifying rule to the four restrictions, per MCO 1771.2.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=996297EFECF2",
@@ -7396,7 +7785,9 @@
     "title": "PAC Pay Entitlements - What's Included and What's Not",
     "summary": "Shows you how to build the list of continued pays for one Marine under PAC Pay, starting from the evacuation LES, per MCO 1771.2.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9963B85F894E",
@@ -7413,7 +7804,9 @@
     "title": "PAC Pay Extensions - Beyond 12 Months",
     "summary": "Covers how you build and route a PAC Pay extension request, the two disqualifying bars, and the sixty-day submission target, per MCO 1771.2.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9964D332BF0F",
@@ -7430,7 +7823,9 @@
     "title": "PAC Pay Line of Duty Investigations - Impact on Entitlement",
     "summary": "Explains what a line of duty finding does to PAC Pay and what you do the day a finding goes against the Marine, per MCO 1771.2.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9965A8284BE4",
@@ -7447,7 +7842,9 @@
     "title": "PAC Pay MCTFS Reporting - TTC Codes and Diary Entries",
     "summary": "Shows you how to pick the TTC 104 sequence, close sick status and CZTE, and verify each PAC Pay entry posted in MCTFS, per MCTFS PRIUM 70202.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99661683FCC4",
@@ -7464,7 +7861,9 @@
     "title": "PAC Pay Medical Status Tracking - Light Duty to Limited Duty",
     "summary": "Covers the duty limitation codes, the document moving a Marine between them, and how you prove restricted status before a board, per MCTFS PRIUM 40501.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99675F71BD3D",
@@ -7481,7 +7880,9 @@
     "title": "PAC Pay Overview - What Marines Need to Know",
     "summary": "Explains what PAC Pay continues, who qualifies, and when it starts and ends on one twelve-month clock, per MCO 1771.2 and 37 U.S.C. 372.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9968E99ACA70",
@@ -7534,7 +7935,9 @@
     "title": "Password Resets",
     "summary": "Walks through resetting a Marine Online password.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63103D5E5F8C",
@@ -7607,7 +8010,8 @@
     "title": "Personnel Admin Advisory (PAA)",
     "summary": "Explains the Personnel Administration Advisory, what it announces, and where to find current ones.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6221AE33EE8D",
@@ -7644,7 +8048,9 @@
     "title": "Personnel Tempo (PERSTEMPO) - The 400-Day Waiver",
     "summary": "Covers the 400-day PERSTEMPO threshold, how to calculate it with a worked example, and how to route the waiver package, per MARADMIN 436/26.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9942BCCA8C73",
@@ -7661,7 +8067,9 @@
     "title": "Personnel Tempo (PERSTEMPO) - The Policy",
     "summary": "Explains what PERSTEMPO measures, the Day Away rule, which event types count against a Marine, and who owns what, per MARADMIN 436/26.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9943D4A00235",
@@ -7678,7 +8086,9 @@
     "title": "Pet Relocation - Alternate Location and Designated Place",
     "summary": "Covers pet relocation to an alternate location or designated place, the eight qualifying cases, evacuations, and which cap applies, per the JTR.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100436BA2B5E",
@@ -7695,7 +8105,9 @@
     "title": "Pet Relocation - Claims, Compliance, and Common Denials",
     "summary": "Shows how a pet relocation claim survives review, from TMO statements and foreign air carriers to the dog entry rule and receipts, per the JTR.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100446056974",
@@ -7712,7 +8124,9 @@
     "title": "Pet Relocation - Eligibility and Allowances",
     "summary": "Explains who qualifies for pet relocation on a PCS, the CONUS and OCONUS caps, and the $4,000 exception, per the JTR and MARADMIN 378/23.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10045938CE7A",
@@ -7729,7 +8143,8 @@
     "title": "Planned Promotions for SNCOS",
     "summary": "Explains planned promotions for staff noncommissioned officers after selection.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6333641429BE",
@@ -7746,7 +8161,8 @@
     "title": "Point Paper",
     "summary": "Shows the point paper format, with background, short numbered points written for brevity and clarity, a summary, and the prepared-by block.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=620954BEAA7F",
@@ -7763,7 +8179,8 @@
     "title": "Policy and Software Updates (New Site)",
     "summary": "Walks you through the policy and software update features of the new MISSA/MISSO Portal, including Following, the cycle calendar, PAAs, and alerts.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63214E217843",
@@ -7780,7 +8197,10 @@
     "title": "Portal Overview",
     "summary": "Tours the Semper Admin portal and where to find each type of reference.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=633587A459EB",
@@ -7797,7 +8217,8 @@
     "title": "Position/Decision Paper",
     "summary": "Shows the position/decision paper format through a sample request for a Commanding General decision, with purpose, major points, and discussion.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=621058450C8F",
@@ -7814,7 +8235,9 @@
     "title": "Post-Retirement (0-12 Months)",
     "summary": "Covers what to handle in the first 12 months after retirement.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8828DA2C70C7",
@@ -7865,7 +8288,10 @@
     "title": "Preparing Briefing Outlines and Talking Points",
     "summary": "Shows you how to use genai.mil to structure briefing content, draft talking points and anticipated questions, then rehearse and deliver.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8985A3EB4066",
@@ -7899,7 +8325,8 @@
     "title": "Printing and Page Setup",
     "summary": "Walks you through Excel page setup for printing, including margins, orientation, and paper size on the Page Layout tab and setting a print area.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62395B8AC0C3",
@@ -7951,7 +8378,8 @@
     "title": "Processing IMOS Promotions",
     "summary": "Walks you through checking the record, sending the request letter, and carrying an IMOS promotion to Sergeant to the warrant, per MARADMIN 515/25.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=87663E00A224",
@@ -7968,7 +8396,10 @@
     "title": "Processing MARADMIN Action Items",
     "summary": "Shows you how to have genai.mil pull action items, suspense dates, and affected populations from a MARADMIN, then verify and build a tracker.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=89869155EF99",
@@ -8021,7 +8452,8 @@
     "title": "Promotion Folder Part 1 - Missing Training and JEPES Occasions",
     "summary": "Covers how you work missing training data before the cutoff, track JEPES occasions to approval, and file proof in Part 1, per MCO 1616.1.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=89405E936E0C",
@@ -8038,7 +8470,8 @@
     "title": "Promotion Folder Part 2 - Recommendation Rosters",
     "summary": "Shows you how to pull the certified rec and not rec roster, prove each not rec went in before the 1st, and file the Page 11s, per MCO 1616.1.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8941D3D4C652",
@@ -8055,7 +8488,8 @@
     "title": "Promotion Folder Part 3 - Promotion Authority",
     "summary": "Shows you how to name and file the authority for every promotion your command effects in a month, per MCO P1400.32D W/CH 2 and MARADMIN 502/26.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=89420A6E6E12",
@@ -8072,7 +8506,8 @@
     "title": "Promotion Folder Part 4 - Select Grade Documentation",
     "summary": "Walks you through building Part 4 of the promotion folder, the select grade roster, checks, and warrant delivery, per MCO P1400.32D W/CH 2.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=89436B9567F0",
@@ -8089,7 +8524,8 @@
     "title": "Promotion Folder Part 5 - Not Recommended After Select Grade",
     "summary": "Shows you how to build Part 5 of the promotion folder and file proof a selected Marine was stopped correctly, per MARADMIN 559/23.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=89442D3E6A94",
@@ -8106,7 +8542,8 @@
     "title": "Promotion Folder Part 6 - Miscellaneous",
     "summary": "Covers how you file remedials, erroneous promotions, and unusual cases in Part 6 of the promotion folder, per MARADMIN 559/23 and MCO P1400.32D.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8945E68C3611",
@@ -8123,7 +8560,10 @@
     "title": "Prompt Components and Structure",
     "summary": "Breaks a prompt into its parts, from role and task to context and output format, and shows how to order them.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=77088838F426",
@@ -8140,7 +8580,10 @@
     "title": "Prompt Creation and Reusable Templates",
     "summary": "Covers building prompts with the Prompt Maker tool, defining roles and tasks, building templates for common work, and refining them over time.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7814976ACB36",
@@ -8157,7 +8600,10 @@
     "title": "Prompt Engineering Fundamentals",
     "summary": "Covers the fundamentals of writing prompts to get accurate, usable answers from a large language model.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7494C39AADF8",
@@ -8212,7 +8658,10 @@
     "title": "Prompt Types - Zero-Shot vs Chain vs Mega",
     "summary": "Compares zero-shot, mega, and chain prompts, plus hybrid approaches and a decision framework for picking the right type for the task.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=77092A6E3F9E",
@@ -8264,7 +8713,8 @@
     "title": "Proofreading",
     "summary": "Covers proofreading a naval letter for format, spelling, and content before it goes for signature.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6211CB6D178D",
@@ -8281,7 +8731,8 @@
     "title": "Protecting Worksheets and Workbooks",
     "summary": "Walks you through protecting Excel worksheets and workbooks from the Review tab to prevent accidental or unauthorized changes to your data.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=624060C03F98",
@@ -8316,7 +8767,8 @@
     "title": "RANK Function",
     "summary": "Shows how the RANK function returns the position of a number within a list, highest or lowest first.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=84674D8A66D4",
@@ -8351,7 +8803,8 @@
     "title": "Readdressing",
     "summary": "Covers how to readdress a letter to forward it to a new addressee.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=621288905494",
@@ -8368,7 +8821,8 @@
     "title": "Reading Out-Year Columns - Tracking FY-to-FY Changes",
     "summary": "Shows how you read the 21-year T/O outlook, sort FY-to-FY changes into three types, and compare February and August ASR publications.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=95787F17804B",
@@ -8510,7 +8964,8 @@
     "title": "Register for training",
     "summary": "Walks through registering for MISSA and MISSO training.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63225A82846B",
@@ -8545,7 +9000,8 @@
     "title": "Relative and Absolute Cell Referencing",
     "summary": "Explains the difference between relative and absolute cell references in Excel and how you toggle between them with the F4 key.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6241D66F6B5C",
@@ -8562,7 +9018,9 @@
     "title": "Relative Value (RV)",
     "summary": "Explains how Relative Value compares one FITREP to other reports by the same Reporting Senior on Marines of the same grade, on an 80 to 100 scale.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=649321C1E700",
@@ -8649,7 +9107,9 @@
     "title": "Request Access to AMPS",
     "summary": "Walks through requesting an AMPS account for dependency processing.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6218A6BECBEC",
@@ -8666,7 +9126,9 @@
     "title": "Request access to O-RMA - OMPF Viewer",
     "summary": "Walks you through registering with the M&RA Portal, requesting OMPF Viewer permissions in O-RMA, and completing the SAAR.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63259D8DD8FE",
@@ -8683,7 +9145,8 @@
     "title": "Requesting Access Enterprise Package",
     "summary": "Walks through requesting access to the Cognos Analytics Enterprise package.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6496B4A45222",
@@ -8700,7 +9163,8 @@
     "title": "Requesting Access TFAS Package",
     "summary": "Walks through requesting access to the Cognos Analytics TFAS package.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=64958FDF4ED6",
@@ -8735,7 +9199,9 @@
     "title": "Requesting Permissions to iAPS",
     "summary": "Walks through requesting permissions in the Improved Awards Processing System.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62818D03199F",
@@ -8771,7 +9237,8 @@
     "title": "Requirements for Corporal",
     "summary": "Covers every requirement a Lance Corporal must meet to compete for Corporal, from time and PME to the cutting score and the part the commander plays.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=875460A8895D",
@@ -8788,7 +9255,8 @@
     "title": "Requirements for PFC and LCpl",
     "summary": "Shows you how to work out promotion dates to PFC and LCpl and what the commander does when a Marine should not promote, per MCO P1400.32D.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8753A78415C8",
@@ -8805,7 +9273,8 @@
     "title": "Requirements for Sergeant",
     "summary": "Covers the 30-month time in service rule, PME, the score, the not rec, and the warrant for a Corporal competing for Sergeant, per MARADMIN 222/26.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8755C3909180",
@@ -8859,7 +9328,9 @@
     "title": "Responsibilities by Role",
     "summary": "Covers GTCC program duties by role, from GSA and OUSD down through DTMO, DFAS, component heads, CBA managers, and individual cardholders.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=627477FCD7A2",
@@ -8876,7 +9347,9 @@
     "title": "Retirement Timeline and Checklist",
     "summary": "Walks you through the 12 to 24 month retirement checklist, including the mandatory Transition Readiness Seminar and the DD Form 2648.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63375351C274",
@@ -8893,7 +9366,8 @@
     "title": "Reviewer Management",
     "summary": "Covers adding and managing reviewers in the Inbound Interview.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62845D47459E",
@@ -8928,7 +9402,8 @@
     "title": "RFF Advisory Notifications (ICAN, PAAN, FAN, TAN)",
     "summary": "Explains the ICAN, PAAN, FAN, and TAN advisory notifications and what each one announces.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62229CACC4C6",
@@ -8984,7 +9459,8 @@
     "title": "ROUND, ROUNDUP, ROUNDDOWN Functions",
     "summary": "Explains the syntax of the Excel ROUND, ROUNDUP, and ROUNDDOWN functions and when to use each, with Marine Corps examples such as PFT run times.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8468B088D996",
@@ -9037,7 +9513,8 @@
     "title": "S-1 Battle Rhythm",
     "summary": "S-1 Battle Rhythm.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6162D0E6C435",
@@ -9054,7 +9531,8 @@
     "title": "S-Level, R-Level, and T-Level - The Other Three Resource Levels",
     "summary": "Covers how S-Level, R-Level, and T-Level are calculated and how all four levels feed the C-Level and A-Level, per MCO 3000.13B.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=95514760FBB5",
@@ -9071,7 +9549,8 @@
     "title": "Same Page Endorsements",
     "summary": "Shows the same page endorsement format through a sample appointment letter and its first endorsement, per SECNAV M-5216.5 CH-1.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6213692CCCDE",
@@ -9106,7 +9585,9 @@
     "title": "Scoring and Performance Anchored Rating Scales (PARS)",
     "summary": "Explains how fitness report attributes are scored against the Performance Anchored Rating Scales.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62643B38F14C",
@@ -9123,7 +9604,9 @@
     "title": "SEA Dashboard (Processing a Self Initiated Review)",
     "summary": "Walks you through processing a self-initiated review in the JEPES SEA Dashboard, from active occasions to selecting a MROW and adding a review.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6292AE75A98E",
@@ -9178,7 +9661,9 @@
     "title": "Self Register for an Account on Marine Online",
     "summary": "Walks you through self-registering for a Marine Online account, saving your user name, and configuring email password reset.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6311718C32B8",
@@ -9231,7 +9716,8 @@
     "title": "Sender’s Symbol",
     "summary": "Sender’s Symbol.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6126B3CF6DE4",
@@ -9248,7 +9734,8 @@
     "title": "Service Augments and MAGTF Augmentation",
     "summary": "Explains Service Augments and MAGTF Augmentation, the SA validation board, screening criteria, and your G-1 role, per MCO 3120.12A.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9588C4AEDE3C",
@@ -9301,7 +9788,9 @@
     "title": "Setting Up Microsoft Skills Initiative Account",
     "summary": "Walks you through registering for the Microsoft Skills Initiative Learner Experience portal and using the Microsoft Learning Assistant.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=72615F7EF676",
@@ -9356,7 +9845,8 @@
     "title": "Sharing and converting reports between packages",
     "summary": "Covers how you share Cognos Analytics reports with permissions and recreate the structure, calculations, and formatting in a new package.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=65417439BB61",
@@ -9391,7 +9881,8 @@
     "title": "Signature and Copy To Lines with Page Numbering",
     "summary": "Covers the signature block, the Copy to line, and page numbering on a multi-page naval letter.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62143891AA6A",
@@ -9443,7 +9934,9 @@
     "title": "Skill Development & Professional Growth (Months 10-8)",
     "summary": "Covers professional growth 10 to 8 months before separation, including certifications, informational interviews, mentors, and SkillBridge research.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=882210DFD85A",
@@ -9460,7 +9953,8 @@
     "title": "SkillBridge Updates",
     "summary": "Covers the SkillBridge updates reflected in the Outbound Interview.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=64189F33255E",
@@ -9515,7 +10009,8 @@
     "title": "Sorting and Filtering Data",
     "summary": "Walks you through preparing a data table with headers and sorting and filtering it in Excel with the Sort and Filter button.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6242F54BD845",
@@ -9532,7 +10027,8 @@
     "title": "Sourcing Phases and Categories - From Requirement to Execution",
     "summary": "Covers the four sourcing phases and five joint force sourcing categories per MCO 3120.12A, including ILO and ad hoc sourcing.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9586D16ABA42",
@@ -9549,7 +10045,9 @@
     "title": "Special Diets and Commuted Rations",
     "summary": "Explains what a special-diet authorization is, who qualifies, and how your shop approves, reports, and closes it, per MCO 10110.47A.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9909FA70E2B0",
@@ -9566,7 +10064,9 @@
     "title": "Special Situations - Purple Heart, Colmery Act, and More",
     "summary": "Covers special TEB situations, including Purple Heart exceptions, Colmery Act provisions, reallocation from deceased dependents, and CIP restrictions.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=87497F9567EC",
@@ -9602,7 +10102,9 @@
     "title": "Split Pay Option",
     "summary": "Explains the Split Pay Option for Marines on direct deposit, who qualifies, and how you start and stop it with the right TTC codes, per MCTFSPRIUM par 91101.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=989686A470DA",
@@ -9619,7 +10121,9 @@
     "title": "Sponsorship Walkthrough",
     "summary": "Walks you through V.I.C.I.O.U.S. sponsorship, from assigning or removing a sponsor to confirming arrival and checking installation oversight.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=100098E10888",
@@ -9636,7 +10140,9 @@
     "title": "Spouse Relicensing and Business Cost Reimbursement",
     "summary": "Covers reimbursement of spouse relicensing and business costs after a PCS, the two categories and caps, and filing the claim, per MARADMIN 413/26.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9894F8D336EC",
@@ -9689,7 +10195,9 @@
     "title": "Staying Current with Rapid Technology Changes",
     "summary": "Covers habits for staying current as the software and tools used in administrative work change.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=79226EE4A226",
@@ -9779,7 +10287,8 @@
     "title": "Subject, Reference, and Enclosure lines",
     "summary": "Covers the Subject, Reference, and Enclosure lines of a naval letter and how to list each one.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6215580D91DF",
@@ -9796,7 +10305,8 @@
     "title": "Submitting a MIO System Change Request",
     "summary": "Walks you through submitting a MIO System Change Request in the MISSA/MISSO Portal, from the problem and end state to priority and ROI.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6323319CED0B",
@@ -9849,7 +10359,8 @@
     "title": "SUM Function",
     "summary": "Shows how the SUM function adds a range of numbers in Excel.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6243815A35FF",
@@ -9866,7 +10377,8 @@
     "title": "SUMIF Function",
     "summary": "Shows how SUMIF totals only the cells in a range meeting one condition.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6260163FCD70",
@@ -9937,7 +10449,10 @@
     "title": "Summarizing Long Policy Documents",
     "summary": "Shows you how to summarize MARADMINs and policy documents with genai.mil, verify the output, and share it with your team.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8981295DC656",
@@ -9994,7 +10509,8 @@
     "title": "T/O Validation - The Billet-Level Review",
     "summary": "Walks you through the billet-level T/O review, checking every identity and coding field on a single billet line, per MCO 5311.1E.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9556149756DC",
@@ -10011,7 +10527,8 @@
     "title": "T/O Validation - The Unit-Level Review",
     "summary": "Shows how you verify your unit structure, read MF and MT mapped billets, count chargeable billets, and spot protected billets, per MCO 5311.1E.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=957526B3CA84",
@@ -10028,7 +10545,8 @@
     "title": "T/O vs On-Hand - Building the Gap Analysis",
     "summary": "Shows how you pull T/O data from TFSMS and on-hand data from MCTFS to build a grade-by-MOS comparison matrix for your unit.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=95761089B38B",
@@ -10045,7 +10563,8 @@
     "title": "T/O vs On-Hand - Diagnosing the Shortfall",
     "summary": "Shows how you sort each T/O versus on-hand delta into a structure, manning, or staffing problem and pick the right action, per MCO 5311.1E.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=95776C7C51E4",
@@ -10062,7 +10581,9 @@
     "title": "Taking Foreign Leave - What You Need to Know",
     "summary": "Walks you through foreign leave, from SERE 100.2, ISOPREP, and a threat briefing to APACS clearance, the FCG, and command approval.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62999EBE0747",
@@ -10079,7 +10600,9 @@
     "title": "Task Manager Walkthrough",
     "summary": "Walks you through the V.I.C.I.O.U.S. Task Manager, clearing text, date, and options tasks, creating new tasks, and deleting them.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10010CC4B447",
@@ -10096,7 +10619,9 @@
     "title": "TEB Overview - What You Need to Know NOW",
     "summary": "Covers why Transfer of Education Benefits (TEB) is a retention tool and not automatic, and why you must apply before the service obligation runs out.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=87422E38BDCE",
@@ -10133,7 +10658,10 @@
     "title": "Template ToolBox Overview",
     "summary": "Tours the Template ToolBox and the administrative templates it holds.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6336E801ED79",
@@ -10169,7 +10697,9 @@
     "title": "Temporary Lodging Allowance (TLA)",
     "summary": "Covers the OCONUS Temporary Lodging Allowance, when it applies, the 60-day window, and your role with the command, per DoD FMR Vol 7A, Ch 68.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=63831964B681",
@@ -10186,7 +10716,9 @@
     "title": "Temporary Lodging Allowance (TLA) - Special TLA",
     "summary": "Walks you through TLA Special requests for a higher lodging rate during special events, who decides, and what blocks one, per DoD FMR Vol 7A, Ch 68.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1004630A0F03",
@@ -10203,7 +10735,9 @@
     "title": "Temporary Lodging Expense (TLE)",
     "summary": "Shows how you file a clean Temporary Lodging Expense claim during a CONUS PCS, with day limits and payment rates, per JTR Ch 5, par 050601.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6376F8660CC9",
@@ -10220,7 +10754,8 @@
     "title": "Text and Paragraphs",
     "summary": "Covers the text of a naval letter, from paragraph numbering and indentation to subparagraph levels.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6216CE7A5F58",
@@ -10237,7 +10772,8 @@
     "title": "The 10 Categories of Force Requirements",
     "summary": "Covers the 10 force requirement categories per MCO 3120.12A, who originates, validates, and approves each, and which ones need SecDef approval.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9585E04F5523",
@@ -10254,7 +10790,8 @@
     "title": "The 8 Functional Areas and 10 Activities - Where You Plug In",
     "summary": "Maps the 8 functional areas and 10 activities, with Personnel as your lane, and traces the SA/IA sourcing chain from UDMIPS to MDSS II.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=93429331375A",
@@ -10506,7 +11043,8 @@
     "title": "The Snowball Effect of Missing Not Recs",
     "summary": "Shows how one missed not rec grows, how you fix a promotion posted in error, and how you stop the repeat, per MARADMIN 559/23 and MCO P1400.32D.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=878932CFBD10",
@@ -10683,7 +11221,8 @@
     "title": "TPFDD Basics - The Data Your Manning Document Feeds",
     "summary": "Explains how your manning data feeds the TPFDD, what ULN and UIC codes mean, and how the key dates set the delivery window, per MCO 3000.18B.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=954407DE2F64",
@@ -10700,7 +11239,8 @@
     "title": "TPFDD Report Types and Levels of Detail - What You Read and Produce",
     "summary": "Covers the 6 TPFDD levels of detail per MCO 3000.18B, how they nest, and how your by-name data at Level VI feeds every higher level.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9543A41991A0",
@@ -10736,7 +11276,8 @@
     "title": "Tracking Personnel Movement",
     "summary": "Works an Excel challenge building a tracker for personnel movement, using functions from the Excel series.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=754707B17B01",
@@ -10771,7 +11312,9 @@
     "title": "Transitional Assistance Management Program",
     "summary": "Explains the Transitional Assistance Management Program for health care coverage after leaving active duty.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6499CBC63183",
@@ -10808,7 +11351,9 @@
     "title": "Tuition Assistance NAVMC 1560.25 Updates",
     "summary": "Breaks down NAVMC 1560.25 Tuition Assistance rules, including eligibility, PME and promotion requirements, per-credit caps, and the annual limit.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=622386A5FAAD",
@@ -10843,7 +11388,8 @@
     "title": "Understanding Intended MOS Promotions",
     "summary": "Explains what an Intended MOS is, who is considered in one, and the two routes it opens to promotion, per MCO P1400.32D and MARADMIN 515/25.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=87636937E2BB",
@@ -10860,7 +11406,8 @@
     "title": "Understanding JEPES - What It Is",
     "summary": "Covers what JEPES is, what it replaced, who it covers, and the four pillars behind its score, per MCO 1616.1 and MCO P1400.32D W/CH 2.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=875061617BF2",
@@ -10896,7 +11443,9 @@
     "title": "Understanding Leave and Liberty",
     "summary": "Explains the difference between leave and liberty and the basic rules for each.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6300A5D61E66",
@@ -10985,7 +11534,8 @@
     "title": "Understanding Promotion Recommendations",
     "summary": "Shows when a promotion recommendation needs action, how the rules changed since 2016, and how you document a not rec and its lift, per MCO P1400.32D W/CH 2.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=641729A77BFD",
@@ -11020,7 +11570,8 @@
     "title": "Understanding Promotion Zones",
     "summary": "Explains the above, in, and below promotion zones and how a Marine falls into each.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7985E3BDE7B1",
@@ -11037,7 +11588,9 @@
     "title": "Understanding PTAD - Permissive Temporary Additional Duty Explained",
     "summary": "Explains permissive temporary additional duty, when it applies, and how it differs from leave.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6301B0099DE6",
@@ -11054,7 +11607,8 @@
     "title": "Understanding Selection Numbers",
     "summary": "Explains selection numbers, how they set the order of promotion, and how to read yours.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8025720F314E",
@@ -11071,7 +11625,9 @@
     "title": "Understanding the FITREP Audience",
     "summary": "Explains why the FITREP audience is a selection board and not the Marine Reported On, and how you write comments for board members who never met the MRO.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62656D204DCD",
@@ -11088,7 +11644,8 @@
     "title": "Understanding the PES Score Components",
     "summary": "Breaks down each part of the PES promotion score, how each earns points, the bonus points, and the command cutoff, per MCO 1616.1 and MARADMIN 404/23.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=875189887B1E",
@@ -11105,7 +11662,8 @@
     "title": "Understanding the Promotion Folder",
     "summary": "Shows how you set up a promotion folder by month, what goes in its six parts, and how you keep it current and protected, per MCO P1400.32D W/CH 2.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=893999CC7779",
@@ -11140,7 +11698,8 @@
     "title": "Understanding TIG and TIS Requirements and Eligibility Dates",
     "summary": "Shows how you read the current TIG and TIS table, count each clock the way the manual does, and check the date in Prom Rec, per MARADMIN 185/25.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8756EB5EC0E7",
@@ -11157,7 +11716,8 @@
     "title": "Understanding Training Cutoff Dates",
     "summary": "Covers the two-month rule, the monthly promotion cycle, the FY27 cutoff dates, and what late data does to a promotion, per MCO 1616.1 and MARADMIN 502/26.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8752D1F31CAB",
@@ -11192,7 +11752,9 @@
     "title": "Unit Admin Forms, Tasks, and Members",
     "summary": "Walks you through unit tasks, forms, members, and manager roles in V.I.C.I.O.U.S. Unit Admin, including how you start a form for a member.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10011E2DA4BD",
@@ -11209,7 +11771,9 @@
     "title": "Unit Admin Setup Walkthrough",
     "summary": "Walks you through setting up your unit in V.I.C.I.O.U.S. Unit Admin, from unit records to creating and managing companies and sections.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10012DB06941",
@@ -11226,7 +11790,9 @@
     "title": "Unit, Company, and Section Managers",
     "summary": "Covers the unit, company, and section manager dashboards in V.I.C.I.O.U.S., their scopes, inbound and outbound views, and how you edit member roles.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10013A84C114",
@@ -11243,7 +11809,9 @@
     "title": "Unit Responsibilities for PAC Pay Cases",
     "summary": "Lists what your unit owes the personnel admin center on a PAC pay case, in order from the casualty forward, per MCO 1771.2 and MARADMIN 186/25.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=99697114D6B4",
@@ -11278,7 +11846,9 @@
     "title": "Updating your own OMPF",
     "summary": "Walks you through updating your own OMPF in O-RMA, from choosing the document type and creating the batch to verifying the folder before you submit.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6326A9361A46",
@@ -11335,7 +11905,9 @@
     "title": "Use of the Travel Card",
     "summary": "Covers mandatory GTCC use for official travel, consequences of nonuse, required travel authorization statements, leave with travel, and IBA use on PCS.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=62753CACAEA5",
@@ -11369,7 +11941,9 @@
     "title": "USMAP Enrollment",
     "summary": "Walks through enrolling in the United Services Military Apprenticeship Program.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6224511DC99A",
@@ -11404,7 +11978,8 @@
     "title": "Various Location Tracking",
     "summary": "Works an Excel challenge tracking Marines across several locations, using functions from the Excel series.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7040D2CD6EAE",
@@ -11476,7 +12051,9 @@
     "title": "Visit Board Search and Seizure (VBSS) Pay",
     "summary": "Covers what VBSS pay is, who qualifies, who draws it today, and how a Marine shop handles a case it has no way to report yet, per DoD FMR Vol 7A, Ch 24.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9910BB80D260",
@@ -11493,7 +12070,8 @@
     "title": "VLOOKUP Function",
     "summary": "Shows how VLOOKUP finds a value in the first column of a table and returns a matching value from another column.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=624439E58A50",
@@ -11601,7 +12179,10 @@
     "title": "What is a Large Language Model?",
     "summary": "Explains what a large language model is, how it produces answers, and where it fits in administrative work.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=74865E53BB45",
@@ -11618,7 +12199,8 @@
     "title": "What is FDP&E and Why It Matters to You",
     "summary": "Defines FDP&E as the process for force deployment and redeployment plans, explains the Concept of Employment, and shows your three personnel roles.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9341675D1FFF",
@@ -11635,7 +12217,8 @@
     "title": "What is it and how to access via MOL",
     "summary": "Explains what Cognos Analytics is and how to reach it through Marine Online.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=6201EA3D26FB",
@@ -11652,7 +12235,10 @@
     "title": "What is LLM and GPT",
     "summary": "Introduces Large Language Models and GPT, how they are trained, their limits, and current and future uses in the Marine Corps under AI strategy and policy.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7032F0E2A351",
@@ -11669,7 +12255,8 @@
     "title": "What is Readiness and Why You Own It",
     "summary": "Defines readiness per MCO 3000.13B, covers the five pillars of institutional readiness, and shows how your personnel data feeds DRRS reporting.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=954286EB5DDB",
@@ -11776,7 +12363,9 @@
     "title": "Who Can Receive Your Benefits? Dependent Eligibility",
     "summary": "Explains which dependents are eligible to receive education benefits you transfer.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8746E38E6C5F",
@@ -11847,7 +12436,8 @@
     "title": "Why Marines Get Erroneously Promoted",
     "summary": "Names five gaps behind erroneous promotions, the check to close each, and how you fix one posted anyway, per MCO P1400.32D and MARADMIN 559/23.",
     "roles": [
-      "leader"
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=87880FB509B0",
@@ -11864,7 +12454,9 @@
     "title": "Windows + V",
     "summary": "Walks you through turning on Windows clipboard history and using Windows + V to paste saved items while you complete routine admin tasks.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=77325F851DB1",
@@ -11917,7 +12509,10 @@
     "title": "Writing Counseling Statements and Page 11 Entries",
     "summary": "Uses a large language model to draft counseling statements and Page 11 entries you then check against policy.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=89821E4F4EAB",
@@ -12149,7 +12744,9 @@
     "title": "Your Service Obligation - The 48-Month Commitment",
     "summary": "Explains the 48-month additional service commitment tied to transferring your education benefits.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=87457176E793",
