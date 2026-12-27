@@ -1,8 +1,8 @@
 {
-  "pulledAt": "2026-12-21",
-  "dbRowsTotal": 1130,
-  "dbPublished": 662,
-  "catalogEntries": 662,
+  "pulledAt": "2026-12-27",
+  "dbRowsTotal": 1155,
+  "dbPublished": 691,
+  "catalogEntries": 691,
   "unpublishedCount": 8,
   "unpublished": [
     {
@@ -38,10 +38,17 @@
       "note": "Video Outdated"
     }
   ],
-  "retiredCount": 3,
+  "retiredCount": 10,
   "retired": [
     "Administration",
+    "Advance BAH - Application Process and Documentation Requirements",
+    "Advance BAH - Eligibility and Authorized Uses",
+    "Advance BAH - Repayment and Liquidation Procedures",
+    "BAH Rate Protection - Maintaining Higher Rates",
+    "BAH Waivers - Criteria and Authorization Process",
+    "Missed Meals",
     "Readiness and Family Readiness",
+    "Requesting IPCOT Travel",
     "Reviewing Awards for Context and Format"
   ]
 }
