@@ -56,13 +56,13 @@ Two environment variables drive it. Set both once in your shell profile.
 | Variable | Points at | Used by |
 | --- | --- | --- |
 | `VANGUARD_DB` | `vanguard.db` in the Vanguard video database folder | `videos:pull`, `videos:audit` |
-| `THUMBNAILS_SRC` | the thumbnail image root, `E:\Videos\Photos\Thumbnails` | `sync:thumbnails` |
+| `THUMBNAILS_SRC` | the thumbnail image root, `D:\Videos\Photos\Thumbnails` | `sync:thumbnails` |
 
 PowerShell, persisted for your user:
 
 ```powershell
-[Environment]::SetEnvironmentVariable("VANGUARD_DB", "E:\Videos\Video Database\Video Database\data\vanguard.db", "User")
-[Environment]::SetEnvironmentVariable("THUMBNAILS_SRC", "E:\Videos\Photos\Thumbnails", "User")
+[Environment]::SetEnvironmentVariable("VANGUARD_DB", "D:\Videos\Video Database\Video Database\data\vanguard.db", "User")
+[Environment]::SetEnvironmentVariable("THUMBNAILS_SRC", "D:\Videos\Photos\Thumbnails", "User")
 ```
 
 Commands.

@@ -70,8 +70,9 @@
   {
     "slug": "account-maintenance",
     "title": "Account Maintenance",
-    "summary": "Training on Account Maintenance",
+    "summary": "Keeps the GTCC hierarchy current in CitiManager, from the roster and account pull to transfers and check-out, per MCO 4600.40.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -473,9 +474,11 @@
   {
     "slug": "appointing-an-apc",
     "title": "Appointing an APC",
-    "summary": "Training on Appointing an APC",
+    "summary": "Covers who picks the Agency Program Coordinator, the training required before appointment, and the appointment letter, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10305730A6D4",
@@ -490,8 +493,9 @@
   {
     "slug": "approved-status-report-for-the-dmm",
     "title": "Approved Status Report for the DMM",
-    "summary": "Training on Approved Status Report for the DMM",
+    "summary": "Uses the weekly Approved Status Report to find rejects for the Debt Management Monitor and get them corrected, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -507,8 +511,9 @@
   {
     "slug": "approved-status-report-for-the-fdta",
     "title": "Approved Status Report for the FDTA",
-    "summary": "Training on Approved Status Report for the FDTA",
+    "summary": "Finds rejects on the Approved Status Report for the Finance DTA, accounting first, with four DAI error codes, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -1146,8 +1151,9 @@
   {
     "slug": "budget-transaction-report",
     "title": "Budget Transaction Report",
-    "summary": "Training on Budget Transaction Report",
+    "summary": "Matches each entry on a two-month Budget Transaction Report, handles other organizations, and resolves and files the result, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -1537,8 +1543,9 @@
   {
     "slug": "check-in-and-check-out",
     "title": "Check-In and Check-Out",
-    "summary": "Training on Check-In and Check-Out",
+    "summary": "Covers the commander's rule for DTS profiles, receiving at check-in, transfers, new profiles, and keeping profiles current, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -1907,7 +1914,7 @@
   {
     "slug": "commander-authority-administrative-separations",
     "title": "Commander Authority - Administrative Separations",
-    "summary": "Training on Commander Authority - Administrative Separations",
+    "summary": "Shows who holds separation authority by default, when an SPCMCA does not, and when a case goes above the GCMCA, per MCO 1900.16.",
     "roles": [
       "marine",
       "leader",
@@ -1944,7 +1951,7 @@
   {
     "slug": "commander-authority-command-investigations",
     "title": "Commander Authority - Command Investigations",
-    "summary": "Training on Commander Authority - Command Investigations",
+    "summary": "Walks through the preliminary inquiry and the convening order, then a vehicle rollover case a company commander has to decide.",
     "roles": [
       "marine",
       "leader",
@@ -1984,7 +1991,7 @@
   {
     "slug": "commander-authority-court-martial-convening",
     "title": "Commander Authority - Court-Martial Convening",
-    "summary": "Training on Commander Authority - Court-Martial Convening",
+    "summary": "Covers the three courts-martial, the accuser rule, and the special trial counsel, with a battalion commander charging case.",
     "roles": [
       "marine",
       "leader",
@@ -2004,7 +2011,7 @@
   {
     "slug": "commander-authority-nonjudicial-punishment",
     "title": "Commander Authority - Nonjudicial Punishment",
-    "summary": "Training on Commander Authority - Nonjudicial Punishment",
+    "summary": "Covers who imposes nonjudicial punishment, the punishment limits, and a reduction decision for a company commander.",
     "roles": [
       "marine",
       "leader",
@@ -2024,7 +2031,7 @@
   {
     "slug": "commander-authority-sexual-assault-cases",
     "title": "Commander Authority - Sexual Assault Cases",
-    "summary": "Training on Commander Authority - Sexual Assault Cases",
+    "summary": "Shows what moved to the special trial counsel, the initial disposition authority, and what commanders keep for separations and boards, per MCO 1752.5.",
     "roles": [
       "marine",
       "leader",
@@ -2044,7 +2051,7 @@
   {
     "slug": "commander-authority-who-signs-what",
     "title": "Commander Authority - Who Signs What",
-    "summary": "Training on Commander Authority - Who Signs What",
+    "summary": "Sorts which actions a commander delegates and which stay with the commander, from leave and liberty to Page 11 entries and fitness reports.",
     "roles": [
       "marine",
       "leader",
@@ -2171,8 +2178,9 @@
   {
     "slug": "complete-traveler-information-list",
     "title": "Complete Traveler Information List",
-    "summary": "Training on Complete Traveler Information List",
+    "summary": "Pulls the Complete Traveler Information List for weekly permission checks, the monthly profile check, and card settings, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -2988,8 +2996,9 @@
   {
     "slug": "debt-management-report",
     "title": "Debt Management Report",
-    "summary": "Training on Debt Management Report",
+    "summary": "Tracks DTS debts from approval to notice with the weekly Debt Management Report, including day 27 and day 32, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -3042,9 +3051,11 @@
   {
     "slug": "delinquency-45-to-121-days",
     "title": "Delinquency, 45 to 121 Days",
-    "summary": "Training on Delinquency, 45 to 121 Days",
+    "summary": "Tracks a past-due GTCC balance from pre-suspension at day 45 through suspension at day 61 and the day 91 actions, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030656BF3EA",
@@ -3077,8 +3088,9 @@
   {
     "slug": "depart-status-report",
     "title": "Depart Status Report",
-    "summary": "Training on Depart Status Report",
+    "summary": "Covers the weekly Depart Status Report pull, reconciling with each authorizing official, and clearing weekend departures, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -3650,8 +3662,9 @@
   {
     "slug": "dts-roles-who-does-what",
     "title": "DTS Roles, Who Does What",
-    "summary": "Training on DTS Roles, Who Does What",
+    "summary": "Sorts the DTS administrator, approver, and support roles, with a stalled document case, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -4039,8 +4052,9 @@
   {
     "slug": "finding-and-downloading-reports",
     "title": "Finding and Downloading Reports",
-    "summary": "Training on Finding and Downloading Reports",
+    "summary": "Walks through the DTS Report Scheduler, the four reports, the request, and downloading and filing the result, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -4391,9 +4405,11 @@
   {
     "slug": "getting-a-card",
     "title": "Getting a Card",
-    "summary": "Training on Getting a Card",
+    "summary": "Lists the three items on file before a GTCC application, the credit check, a routine application, and the CitiManager passcode, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030753464BB",
@@ -5254,9 +5270,11 @@
   {
     "slug": "inspection-ready-the-gtcc-fa-checklist",
     "title": "Inspection Ready, the GTCC FA Checklist",
-    "summary": "Training on Inspection Ready, the GTCC FA Checklist",
+    "summary": "Prepares the APC for the GTCC functional area checklist, from people and access to worked reports, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030804C740C",
@@ -5615,9 +5633,11 @@
   {
     "slug": "ldta-oversight",
     "title": "LDTA Oversight",
-    "summary": "Training on LDTA Oversight",
+    "summary": "Covers how the Lead Defense Travel Administrator sends appointments, keeps proof, places reviewers, and sets read-only access, per MCO 4650.39A.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102960B9CCCB",
@@ -5829,9 +5849,11 @@
   {
     "slug": "mandatory-use-and-exemptions",
     "title": "Mandatory Use and Exemptions",
-    "summary": "Training on Mandatory Use and Exemptions",
+    "summary": "Covers who must use the GTCC, the eleven exemptions, what does not count as one, and local travel expenses, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10309EBA5E09",
@@ -6442,9 +6464,11 @@
   {
     "slug": "mission-critical-and-pcs-status",
     "title": "Mission Critical and PCS Status",
-    "summary": "Training on Mission Critical and PCS Status",
+    "summary": "Explains mission critical and PCS status on the GTCC, who sets each one and when, with a temporary duty case, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10310442ECB3",
@@ -6476,9 +6500,11 @@
   {
     "slug": "misuse-abuse-and-fraud",
     "title": "Misuse, Abuse and Fraud",
-    "summary": "Training on Misuse, Abuse and Fraud",
+    "summary": "Defines GTCC misuse, abuse, and fraud, lists prohibited charges, and shows where the reports flag them, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10311AFE7056",
@@ -7110,9 +7136,11 @@
   {
     "slug": "official-lodging-in-dts",
     "title": "Official Lodging in DTS",
-    "summary": "Training on Official Lodging in DTS",
+    "summary": "Covers the change to official lodging in DTS, mandatory use, how the authorizing official sets the duty point, and non-availability.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10297958C333",
@@ -7540,8 +7568,9 @@
   {
     "slug": "pending-airline-cancellation-report",
     "title": "Pending Airline Cancellation Report",
-    "summary": "Training on Pending Airline Cancellation Report",
+    "summary": "Covers the daily Pending Airline Cancellation Report pull and notifying the authorizing official before tickets cancel, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -8934,9 +8963,11 @@
   {
     "slug": "roles-from-cpm-to-cardholder",
     "title": "Roles, From CPM to Cardholder",
-    "summary": "Training on Roles, From CPM to Cardholder",
+    "summary": "Walks the GTCC hierarchy from the component program manager through the commander and the APC to the supervisor and cardholder, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "leader",
+      "commander",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031260E8542",
@@ -8968,8 +8999,9 @@
   {
     "slug": "routing-status-report",
     "title": "Routing Status Report",
-    "summary": "Training on Routing Status Report",
+    "summary": "Pulls the Routing Status Report on a schedule to find stuck documents and move them, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -9549,9 +9581,11 @@
   {
     "slug": "split-disbursement-and-the-voucher",
     "title": "Split Disbursement and the Voucher",
-    "summary": "Training on Split Disbursement and the Voucher",
+    "summary": "Covers the split disbursement rule, what DTS fills in on the voucher, and what you add yourself, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=103134265708",
@@ -10270,9 +10304,11 @@
   {
     "slug": "the-basics",
     "title": "The Basics",
-    "summary": "Training on The Basics",
+    "summary": "Explains what the Government Travel Charge Card covers, the four layers of policy behind it, and the two kinds of account, per MCO 4600.40.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031446E3E8A",
@@ -10357,8 +10393,9 @@
   {
     "slug": "the-five-mandatory-iba-reports",
     "title": "The Five Mandatory IBA Reports",
-    "summary": "Training on The Five Mandatory IBA Reports",
+    "summary": "Covers the rule for the five mandatory individually billed account reports, starting with the account listing and activity text, per MCO 4600.40.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -10572,8 +10609,9 @@
   {
     "slug": "tier-i-help-desk-and-the-escalation-path",
     "title": "Tier I Help Desk and the Escalation Path",
-    "summary": "Training on Tier I Help Desk and the Escalation Path",
+    "summary": "Shows where DTS problems go, from the Tier I and Tier II help desks to Tier III service levels, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -11220,8 +11258,9 @@
   {
     "slug": "unsubmitted-voucher-report",
     "title": "Unsubmitted Voucher Report",
-    "summary": "Training on Unsubmitted Voucher Report",
+    "summary": "Covers the Unsubmitted Voucher Report, the voucher standard, the weekly pull, and the day-one reminder, per MCO 4650.39A.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -11417,8 +11456,9 @@
   {
     "slug": "vicm-monthly-reviews",
     "title": "VICM Monthly Reviews",
-    "summary": "Training on VICM Monthly Reviews",
+    "summary": "Explains Visa IntelliLink Compliance Management, the access and training it requires, and the monthly case review cycle, per MCO 4600.40.",
     "roles": [
+      "admin",
       "leader"
     ],
     "durationSeconds": 0,
@@ -11486,9 +11526,11 @@
   {
     "slug": "voucher-timelines",
     "title": "Voucher Timelines",
-    "summary": "Training on Voucher Timelines",
+    "summary": "Covers the three DTS voucher clocks, from five days to sign and two days to review to the ten-day numbers, per MCO 4650.39A.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10302DE2027D",
@@ -12122,9 +12164,11 @@
   {
     "slug": "zero-dollar-vouchers",
     "title": "Zero-Dollar Vouchers",
-    "summary": "Training on Zero-Dollar Vouchers",
+    "summary": "Shows when to cancel or zero a DTS authorization, how to build the zero-dollar voucher, and how to label and route it, per MARADMIN 359/25.",
     "roles": [
-      "leader"
+      "marine",
+      "leader",
+      "admin"
     ],
     "durationSeconds": 0,
     "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10303B3B1FB9",

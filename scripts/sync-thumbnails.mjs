@@ -19,8 +19,8 @@ import path from "path";
 
 // Known local thumbnail drive. Tried when THUMBNAILS_SRC is unset so a routine
 // run on the authoring machine does not silently fall back to a stale index.
-// CI has no E: drive, so the absent-source branch below still applies there.
-const DEFAULT_SRC = "E:\\Videos\\Photos\\Thumbnails";
+// CI has no D: drive, so the absent-source branch below still applies there.
+const DEFAULT_SRC = "D:\\Videos\\Photos\\Thumbnails";
 const SRC_ROOT =
   process.env.THUMBNAILS_SRC || (fs.existsSync(DEFAULT_SRC) ? DEFAULT_SRC : "");
 const DEST_ROOT = path.resolve("public/thumbnails");
