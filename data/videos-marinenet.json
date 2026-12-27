@@ -19,7 +19,7 @@
   {
     "slug": "a-comprehensive-guide-to-maximizing-maradmin-searchability",
     "title": "A Comprehensive Guide to Maximizing MARADMIN Searchability",
-    "summary": "Training on A Comprehensive Guide to Maximizing MARADMIN Searchability",
+    "summary": "Shows how to search MARADMINs and narrow results to the message you need.",
     "roles": [
       "leader"
     ],
@@ -36,7 +36,7 @@
   {
     "slug": "accessing-training-guides",
     "title": "Accessing training guides",
-    "summary": "Training on Accessing training guides",
+    "summary": "Shows where to find and open the training guides on the MISSA and MISSO site.",
     "roles": [
       "leader"
     ],
@@ -423,7 +423,7 @@
   {
     "slug": "and-and-or-functions",
     "title": "AND and OR Functions",
-    "summary": "Training on AND and OR Functions",
+    "summary": "Shows how AND requires every condition to be true and OR requires any one, alone and inside an IF formula.",
     "roles": [
       "leader"
     ],
@@ -529,7 +529,7 @@
   {
     "slug": "approver-management",
     "title": "Approver Management",
-    "summary": "Training on Approver Management",
+    "summary": "Covers adding and managing approvers in the Inbound Interview.",
     "roles": [
       "leader"
     ],
@@ -653,7 +653,7 @@
   {
     "slug": "autosum-and-autofill",
     "title": "AutoSum and AutoFill",
-    "summary": "Training on AutoSum and AutoFill",
+    "summary": "Shows how AutoSum totals a range in one click and how AutoFill extends a formula or series down a column in Excel.",
     "roles": [
       "leader"
     ],
@@ -670,7 +670,7 @@
   {
     "slug": "average-function",
     "title": "AVERAGE Function",
-    "summary": "Training on AVERAGE Function",
+    "summary": "Shows how the AVERAGE function returns the mean of a range of numbers in Excel.",
     "roles": [
       "leader"
     ],
@@ -687,7 +687,7 @@
   {
     "slug": "averageif-function",
     "title": "AVERAGEIF Function",
-    "summary": "Training on AVERAGEIF Function",
+    "summary": "Shows how AVERAGEIF averages only the cells in a range meeting one condition.",
     "roles": [
       "leader"
     ],
@@ -704,7 +704,7 @@
   {
     "slug": "averageifs-function",
     "title": "AVERAGEIFS Function",
-    "summary": "Training on AVERAGEIFS Function",
+    "summary": "Shows how AVERAGEIFS averages the cells meeting several conditions at once.",
     "roles": [
       "leader"
     ],
@@ -827,7 +827,7 @@
   {
     "slug": "bamcis-framework-for-prompts",
     "title": "BAMCIS Framework for Prompts",
-    "summary": "Training on BAMCIS Framework for Prompts",
+    "summary": "Applies the BAMCIS troop leading steps as a framework for writing clear prompts to a large language model.",
     "roles": [
       "leader"
     ],
@@ -1014,7 +1014,7 @@
   {
     "slug": "basic-pivot-tables",
     "title": "Basic Pivot Tables",
-    "summary": "Training on Basic Pivot Tables",
+    "summary": "Builds a basic pivot table in Excel to group, count, and total rows from a roster or list.",
     "roles": [
       "leader"
     ],
@@ -1031,7 +1031,7 @@
   {
     "slug": "basic-travel-rules",
     "title": "Basic Travel Rules",
-    "summary": "Training on Basic Travel Rules",
+    "summary": "Covers the basic travel rules in the Joint Travel Regulations for official travel.",
     "roles": [
       "leader"
     ],
@@ -1332,7 +1332,7 @@
   {
     "slug": "camogpt-document-organization",
     "title": "CamoGPT - Document Organization",
-    "summary": "Training on CamoGPT - Document Organization",
+    "summary": "Shows how to organize your documents in CamoGPT.",
     "roles": [
       "leader"
     ],
@@ -1349,7 +1349,7 @@
   {
     "slug": "camogpt-interface-tour",
     "title": "CamoGPT - Interface Tour",
-    "summary": "Training on CamoGPT - Interface Tour",
+    "summary": "Tours the CamoGPT interface, from the chat window to the menus and settings.",
     "roles": [
       "leader"
     ],
@@ -1366,7 +1366,7 @@
   {
     "slug": "camogpt-tools-and-organization",
     "title": "CamoGPT - Tools and Organization",
-    "summary": "Training on CamoGPT - Tools and Organization",
+    "summary": "Covers the tools in CamoGPT and how to keep your chats and files organized.",
     "roles": [
       "leader"
     ],
@@ -1578,7 +1578,7 @@
   {
     "slug": "choose-function",
     "title": "CHOOSE Function",
-    "summary": "Training on CHOOSE Function",
+    "summary": "Shows how the CHOOSE function returns a value from a list based on an index number.",
     "roles": [
       "leader"
     ],
@@ -1595,7 +1595,7 @@
   {
     "slug": "choosecols-function",
     "title": "CHOOSECOLS Function",
-    "summary": "Training on CHOOSECOLS Function",
+    "summary": "Shows how the CHOOSECOLS function returns selected columns from a range in the order you name them.",
     "roles": [
       "leader"
     ],
@@ -1739,7 +1739,7 @@
   {
     "slug": "cognos-walkthrough",
     "title": "Cognos Walkthrough",
-    "summary": "Training on Cognos Walkthrough",
+    "summary": "Walks through Cognos Analytics from signing in to opening and running a report.",
     "roles": [
       "leader"
     ],
@@ -2230,7 +2230,7 @@
   {
     "slug": "completing-the-saar-request",
     "title": "Completing the SAAR request",
-    "summary": "Training on Completing the SAAR request",
+    "summary": "Walks through completing the System Authorization Access Request for Command Legal Action access.",
     "roles": [
       "leader"
     ],
@@ -2247,7 +2247,7 @@
   {
     "slug": "completing-the-tvi",
     "title": "Completing the TVI",
-    "summary": "Training on Completing the TVI",
+    "summary": "Walks through completing the Travel Voucher Interview.",
     "roles": [
       "leader"
     ],
@@ -2264,7 +2264,7 @@
   {
     "slug": "concatenate-function",
     "title": "CONCATENATE Function",
-    "summary": "Training on CONCATENATE Function",
+    "summary": "Shows how the CONCATENATE function joins text from several cells into one, such as a rank and full name.",
     "roles": [
       "leader"
     ],
@@ -2544,7 +2544,7 @@
   {
     "slug": "count-function",
     "title": "COUNT Function",
-    "summary": "Training on COUNT Function",
+    "summary": "Shows how the COUNT function counts the cells holding numbers in an Excel range.",
     "roles": [
       "leader"
     ],
@@ -2561,7 +2561,7 @@
   {
     "slug": "counta-function",
     "title": "COUNTA Function",
-    "summary": "Training on COUNTA Function",
+    "summary": "Shows how the COUNTA function counts every non-empty cell in an Excel range, text and numbers alike.",
     "roles": [
       "leader"
     ],
@@ -2578,7 +2578,7 @@
   {
     "slug": "countif-function",
     "title": "COUNTIF Function",
-    "summary": "Training on COUNTIF Function",
+    "summary": "Shows how the COUNTIF function counts the cells in a range meeting one condition, such as Marines of one grade.",
     "roles": [
       "leader"
     ],
@@ -2595,7 +2595,7 @@
   {
     "slug": "countifs-function",
     "title": "COUNTIFS Function",
-    "summary": "Training on COUNTIFS Function",
+    "summary": "Shows how COUNTIFS counts the rows meeting several conditions at once, such as grade and section.",
     "roles": [
       "leader"
     ],
@@ -2648,7 +2648,7 @@
   {
     "slug": "creating-a-miap-account",
     "title": "Creating a MIAP Account",
-    "summary": "Training on Creating a MIAP Account",
+    "summary": "Walks through creating a MIAP account for Marine Corps Total Force System access.",
     "roles": [
       "leader"
     ],
@@ -2699,7 +2699,7 @@
   {
     "slug": "creating-aa-forms",
     "title": "Creating AA Forms",
-    "summary": "Training on Creating AA Forms",
+    "summary": "Walks through preparing an Administrative Action Form, the NAVMC 10274, block by block.",
     "roles": [
       "leader"
     ],
@@ -2733,7 +2733,7 @@
   {
     "slug": "creating-and-managing-views",
     "title": "Creating and Managing Views",
-    "summary": "Training on Creating and Managing Views",
+    "summary": "Covers creating and managing views in a SharePoint list to filter, sort, and group items.",
     "roles": [
       "leader"
     ],
@@ -2750,7 +2750,7 @@
   {
     "slug": "creating-and-managing-workspaces",
     "title": "Creating and Managing Workspaces",
-    "summary": "Training on Creating and Managing Workspaces",
+    "summary": "Covers creating and managing workspaces to group related chats and documents in a large language model tool.",
     "roles": [
       "leader"
     ],
@@ -2767,7 +2767,7 @@
   {
     "slug": "creating-calculated-field-people-groups-and-lookup-columns",
     "title": "Creating calculated field, people groups, and lookup columns",
-    "summary": "Training on Creating calculated field, people groups, and lookup columns",
+    "summary": "Adds calculated, person or group, and lookup columns to a SharePoint list.",
     "roles": [
       "leader"
     ],
@@ -2891,7 +2891,7 @@
   {
     "slug": "crosstabs",
     "title": "Crosstabs",
-    "summary": "Training on Crosstabs",
+    "summary": "Builds a crosstab in Cognos Analytics to summarize data by rows and columns, such as grade by section.",
     "roles": [
       "leader"
     ],
@@ -2908,7 +2908,7 @@
   {
     "slug": "data-validation",
     "title": "Data Validation",
-    "summary": "Training on Data Validation",
+    "summary": "Sets up data validation in Excel to limit a cell to a list, a range, or a date and to block bad entries.",
     "roles": [
       "leader"
     ],
@@ -3347,7 +3347,7 @@
   {
     "slug": "directives-management-0106",
     "title": "Directives Management - 0106",
-    "summary": "Training on Directives Management - 0106",
+    "summary": "Walks through the Directives Management functional area checklist, 0106, and the evidence each item asks for.",
     "roles": [
       "leader"
     ],
@@ -3769,7 +3769,7 @@
   {
     "slug": "endorsements",
     "title": "Endorsements",
-    "summary": "Training on Endorsements",
+    "summary": "Covers how to add an endorsement to a naval letter, from the endorsement number and heading to the text and signature.",
     "roles": [
       "leader"
     ],
@@ -3820,7 +3820,7 @@
   {
     "slug": "exemptions",
     "title": "Exemptions",
-    "summary": "Training on Exemptions",
+    "summary": "Covers who is exempt from mandatory use of the Government Travel Charge Card.",
     "roles": [
       "leader"
     ],
@@ -4035,7 +4035,7 @@
   {
     "slug": "financial-rules",
     "title": "Financial Rules",
-    "summary": "Training on Financial Rules",
+    "summary": "Covers the financial rules in the Joint Travel Regulations, from advances to reimbursement.",
     "roles": [
       "leader"
     ],
@@ -4280,7 +4280,7 @@
   {
     "slug": "from-to-and-via-lines",
     "title": "From, To, and Via lines",
-    "summary": "Training on From, To, and Via lines",
+    "summary": "Covers the From, To, and Via lines of a naval letter and how to address each one.",
     "roles": [
       "leader"
     ],
@@ -4297,7 +4297,7 @@
   {
     "slug": "game-changer-advanced-features",
     "title": "Game Changer - Advanced Features",
-    "summary": "Training on Game Changer - Advanced Features",
+    "summary": "Covers the advanced features of Game Changer, the policy search tool.",
     "roles": [
       "leader"
     ],
@@ -4632,7 +4632,7 @@
   {
     "slug": "hlookup-function",
     "title": "HLOOKUP Function",
-    "summary": "Training on HLOOKUP Function",
+    "summary": "Shows how HLOOKUP finds a value in the top row of a table and returns a matching value from a row below.",
     "roles": [
       "leader"
     ],
@@ -4885,7 +4885,7 @@
   {
     "slug": "how-to-message-within-3270",
     "title": "How to message within 3270",
-    "summary": "Training on How to message within 3270",
+    "summary": "Shows how to send and read messages within the 3270 Marine Corps Total Force System terminal.",
     "roles": [
       "leader"
     ],
@@ -4921,7 +4921,7 @@
   {
     "slug": "how-to-onboard-a-marine",
     "title": "How to onboard a Marine",
-    "summary": "Training on How to onboard a Marine",
+    "summary": "Walks through onboarding a joining Marine with the Inbound Interview.",
     "roles": [
       "leader"
     ],
@@ -5060,7 +5060,7 @@
   {
     "slug": "if-function",
     "title": "IF Function",
-    "summary": "Training on IF Function",
+    "summary": "Shows how the IF function returns one value when a condition is true and another when it is false.",
     "roles": [
       "leader"
     ],
@@ -5077,7 +5077,7 @@
   {
     "slug": "iferror-function",
     "title": "IFERROR Function",
-    "summary": "Training on IFERROR Function",
+    "summary": "Shows how IFERROR replaces an error result, such as a failed lookup, with a value you choose.",
     "roles": [
       "leader"
     ],
@@ -5200,7 +5200,7 @@
   {
     "slug": "index-function",
     "title": "INDEX Function",
-    "summary": "Training on INDEX Function",
+    "summary": "Shows how the INDEX function returns the value at a given row and column of a range.",
     "roles": [
       "leader"
     ],
@@ -5217,7 +5217,7 @@
   {
     "slug": "index-match-function",
     "title": "INDEX & MATCH Function",
-    "summary": "Training on INDEX & MATCH Function",
+    "summary": "Combines INDEX and MATCH into a lookup searching any column and returning a value from any other.",
     "roles": [
       "leader"
     ],
@@ -5598,7 +5598,7 @@
   {
     "slug": "labels",
     "title": "Labels",
-    "summary": "Training on Labels",
+    "summary": "Shows how to add and format labels on a Cognos Analytics report.",
     "roles": [
       "admin"
     ],
@@ -5780,7 +5780,7 @@
   {
     "slug": "mail-merge",
     "title": "Mail Merge",
-    "summary": "Training on Mail Merge",
+    "summary": "Uses an Excel roster as the data source for a Word mail merge, producing one document per Marine.",
     "roles": [
       "leader"
     ],
@@ -5797,7 +5797,7 @@
   {
     "slug": "manage-users",
     "title": "Manage Users",
-    "summary": "Training on Manage Users",
+    "summary": "Covers managing users and their permissions in the Improved Awards Processing System.",
     "roles": [
       "leader"
     ],
@@ -5956,7 +5956,7 @@
   {
     "slug": "margins-and-header",
     "title": "Margins and Header",
-    "summary": "Training on Margins and Header",
+    "summary": "Covers the margins and header of a naval letter, from the letterhead to the sender's symbol and date.",
     "roles": [
       "leader"
     ],
@@ -5991,7 +5991,7 @@
   {
     "slug": "marinenet-video-service",
     "title": "MarineNet Video Service",
-    "summary": "Training on MarineNet Video Service",
+    "summary": "Explains the MarineNet video service and how to find Semper Admin training videos on it.",
     "roles": [
       "leader"
     ],
@@ -6008,7 +6008,7 @@
   {
     "slug": "marking-philosophy",
     "title": "Marking Philosophy",
-    "summary": "Training on Marking Philosophy",
+    "summary": "Explains the marking philosophy behind fitness reports and how a reporting senior assigns marks.",
     "roles": [
       "leader"
     ],
@@ -6078,7 +6078,7 @@
   {
     "slug": "match-function",
     "title": "MATCH Function",
-    "summary": "Training on MATCH Function",
+    "summary": "Shows how the MATCH function returns the position of a value within a row or column.",
     "roles": [
       "leader"
     ],
@@ -6095,7 +6095,7 @@
   {
     "slug": "max-function",
     "title": "MAX Function",
-    "summary": "Training on MAX Function",
+    "summary": "Shows how the MAX function returns the largest number in an Excel range.",
     "roles": [
       "leader"
     ],
@@ -6201,7 +6201,7 @@
   {
     "slug": "meeting-of-the-minds-afternoon-20250702",
     "title": "Meeting of the Minds (Afternoon)-20250702",
-    "summary": "Training on Meeting of the Minds (Afternoon)-20250702",
+    "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 2 July 2025, an open forum on current administrative topics.",
     "roles": [
       "leader"
     ],
@@ -6218,7 +6218,7 @@
   {
     "slug": "meeting-of-the-minds-afternoon-20250807",
     "title": "Meeting of the Minds (Afternoon)-20250807",
-    "summary": "Training on Meeting of the Minds (Afternoon)-20250807",
+    "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 7 August 2025, an open forum on current administrative topics.",
     "roles": [
       "leader"
     ],
@@ -6235,7 +6235,7 @@
   {
     "slug": "meeting-of-the-minds-afternoon-20251002",
     "title": "Meeting of the Minds (Afternoon)-20251002",
-    "summary": "Training on Meeting of the Minds (Afternoon)-20251002",
+    "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 2 October 2025, an open forum on current administrative topics.",
     "roles": [
       "leader"
     ],
@@ -6252,7 +6252,7 @@
   {
     "slug": "meeting-of-the-minds-afternoon-20260716",
     "title": "Meeting of the Minds (Afternoon)-20260716",
-    "summary": "Training on Meeting of the Minds (Afternoon)-20260716",
+    "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 16 July 2026, an open forum on current administrative topics.",
     "roles": [
       "leader"
     ],
@@ -6269,7 +6269,7 @@
   {
     "slug": "meeting-of-the-minds-afternoon-20260820",
     "title": "Meeting of the Minds (Afternoon)-20260820",
-    "summary": "Training on Meeting of the Minds (Afternoon)-20260820",
+    "summary": "Recording of the Semper Admin Meeting of the Minds afternoon session held 20 August 2026, an open forum on current administrative topics.",
     "roles": [
       "marine",
       "leader",
@@ -6289,7 +6289,7 @@
   {
     "slug": "meeting-of-the-minds-morning-20250903",
     "title": "Meeting of the Minds (Morning)-20250903",
-    "summary": "Training on Meeting of the Minds (Morning)-20250903",
+    "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 3 September 2025, an open forum on current administrative topics.",
     "roles": [
       "leader"
     ],
@@ -6306,7 +6306,7 @@
   {
     "slug": "meeting-of-the-minds-morning-20251105",
     "title": "Meeting of the Minds (Morning)-20251105",
-    "summary": "Training on Meeting of the Minds (Morning)-20251105",
+    "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 5 November 2025, an open forum on current administrative topics.",
     "roles": [
       "leader"
     ],
@@ -6323,7 +6323,7 @@
   {
     "slug": "meeting-of-the-minds-morning-20251217",
     "title": "Meeting of the Minds (Morning)-20251217",
-    "summary": "Training on Meeting of the Minds (Morning)-20251217",
+    "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 17 December 2025, an open forum on current administrative topics.",
     "roles": [
       "leader"
     ],
@@ -6340,7 +6340,7 @@
   {
     "slug": "meeting-of-the-minds-morning-20260715",
     "title": "Meeting of the Minds (Morning)-20260715",
-    "summary": "Training on Meeting of the Minds (Morning)-20260715",
+    "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 15 July 2026, an open forum on current administrative topics.",
     "roles": [
       "leader"
     ],
@@ -6357,7 +6357,7 @@
   {
     "slug": "meeting-of-the-minds-morning-20260819",
     "title": "Meeting of the Minds (Morning)-20260819",
-    "summary": "Training on Meeting of the Minds (Morning)-20260819",
+    "summary": "Recording of the Semper Admin Meeting of the Minds morning session held 19 August 2026, an open forum on current administrative topics.",
     "roles": [
       "marine",
       "leader",
@@ -6395,7 +6395,7 @@
   {
     "slug": "min-function",
     "title": "MIN Function",
-    "summary": "Training on MIN Function",
+    "summary": "Shows how the MIN function returns the smallest number in an Excel range.",
     "roles": [
       "leader"
     ],
@@ -6483,7 +6483,7 @@
   {
     "slug": "misso-vs-aau-vs-mcaat-vs-igmc-what-s-the-difference",
     "title": "MISSO vs AAU vs MCAAT vs IGMC - What's the Difference?",
-    "summary": "Training on MISSO vs AAU vs MCAAT vs IGMC - What's the Difference?",
+    "summary": "Compares the roles of MISSO, AAU, MCAAT, and IGMC in Marine Corps administration and inspections.",
     "roles": [
       "leader"
     ],
@@ -6519,7 +6519,7 @@
   {
     "slug": "mmsr-resources-guide",
     "title": "MMSR Resources Guide",
-    "summary": "Training on MMSR Resources Guide",
+    "summary": "Tours the separation and retirement resources from the MMSR branch.",
     "roles": [
       "leader"
     ],
@@ -6623,7 +6623,7 @@
   {
     "slug": "my-account-managing-mol-notification-settings",
     "title": "My Account - Managing MOL Notification Settings",
-    "summary": "Training on My Account - Managing MOL Notification Settings",
+    "summary": "Walks through the My Account page in Marine Online and setting which notifications you receive.",
     "roles": [
       "leader"
     ],
@@ -6657,7 +6657,7 @@
   {
     "slug": "naval-letter-format-generator",
     "title": "Naval Letter Format Generator",
-    "summary": "Training on Naval Letter Format Generator",
+    "summary": "Tours the Naval Letter Format Generator, a tool for building a correctly formatted naval letter.",
     "roles": [
       "leader"
     ],
@@ -6674,7 +6674,7 @@
   {
     "slug": "navigating-my-learning",
     "title": "Navigating My Learning",
-    "summary": "Training on Navigating My Learning",
+    "summary": "Tours My Learning in MarineNet, from finding courses to tracking completions.",
     "roles": [
       "leader"
     ],
@@ -6726,7 +6726,7 @@
   {
     "slug": "nested-if-functions",
     "title": "Nested IF Functions",
-    "summary": "Training on Nested IF Functions",
+    "summary": "Nests IF functions inside one another to test several conditions in order and return a different result for each.",
     "roles": [
       "leader"
     ],
@@ -6761,7 +6761,7 @@
   {
     "slug": "new-dd-form-137-secondary-dependency-application",
     "title": "New DD Form 137 - Secondary Dependency Application",
-    "summary": "Training on New DD Form 137 - Secondary Dependency Application",
+    "summary": "Covers the new DD Form 137 for secondary dependency applications and how to complete it.",
     "roles": [
       "leader"
     ],
@@ -6778,7 +6778,7 @@
   {
     "slug": "new-site-overview",
     "title": "New site overview",
-    "summary": "Training on New site overview",
+    "summary": "Tours the new MISSA and MISSO site and where its resources sit.",
     "roles": [
       "leader"
     ],
@@ -6795,7 +6795,7 @@
   {
     "slug": "new-site-updates-mp-mf-mi",
     "title": "New Site Updates MP, MF, & MI",
-    "summary": "Training on New Site Updates MP, MF, & MI",
+    "summary": "Covers the updates to the MP, MF, and MI pages on the Manpower and Reserve Affairs website.",
     "roles": [
       "leader"
     ],
@@ -7155,7 +7155,7 @@
   {
     "slug": "offset-function",
     "title": "OFFSET Function",
-    "summary": "Training on OFFSET Function",
+    "summary": "Shows how the OFFSET function returns a cell or range a set number of rows and columns from a starting point.",
     "roles": [
       "leader"
     ],
@@ -7224,7 +7224,7 @@
   {
     "slug": "originating-an-award-in-iaps",
     "title": "Originating an Award in iAPS",
-    "summary": "Training on Originating an Award in iAPS",
+    "summary": "Walks through originating an award recommendation in the Improved Awards Processing System.",
     "roles": [
       "leader"
     ],
@@ -7241,7 +7241,7 @@
   {
     "slug": "overview-of-new-site",
     "title": "Overview of new site",
-    "summary": "Training on Overview of new site",
+    "summary": "Tours the new Manpower and Reserve Affairs website and where its resources sit.",
     "roles": [
       "leader"
     ],
@@ -7275,7 +7275,7 @@
   {
     "slug": "overview-of-the-module",
     "title": "Overview of the Module",
-    "summary": "Training on Overview of the Module",
+    "summary": "Tours the Junior Enlisted Performance Evaluation System module and its main functions.",
     "roles": [
       "leader"
     ],
@@ -7532,7 +7532,7 @@
   {
     "slug": "password-resets",
     "title": "Password Resets",
-    "summary": "Training on Password Resets",
+    "summary": "Walks through resetting a Marine Online password.",
     "roles": [
       "leader"
     ],
@@ -7605,7 +7605,7 @@
   {
     "slug": "personnel-admin-advisory-paa",
     "title": "Personnel Admin Advisory (PAA)",
-    "summary": "Training on Personnel Admin Advisory (PAA)",
+    "summary": "Explains the Personnel Administration Advisory, what it announces, and where to find current ones.",
     "roles": [
       "leader"
     ],
@@ -7727,7 +7727,7 @@
   {
     "slug": "planned-promotions-for-sncos",
     "title": "Planned Promotions for SNCOS",
-    "summary": "Training on Planned Promotions for SNCOS",
+    "summary": "Explains planned promotions for staff noncommissioned officers after selection.",
     "roles": [
       "leader"
     ],
@@ -7778,7 +7778,7 @@
   {
     "slug": "portal-overview",
     "title": "Portal Overview",
-    "summary": "Training on Portal Overview",
+    "summary": "Tours the Semper Admin portal and where to find each type of reference.",
     "roles": [
       "leader"
     ],
@@ -7812,7 +7812,7 @@
   {
     "slug": "post-retirement-0-12-months",
     "title": "Post-Retirement (0-12 Months)",
-    "summary": "Training on Post-Retirement (0-12 Months)",
+    "summary": "Covers what to handle in the first 12 months after retirement.",
     "roles": [
       "leader"
     ],
@@ -8121,7 +8121,7 @@
   {
     "slug": "prompt-components-and-structure",
     "title": "Prompt Components and Structure",
-    "summary": "Training on Prompt Components and Structure",
+    "summary": "Breaks a prompt into its parts, from role and task to context and output format, and shows how to order them.",
     "roles": [
       "leader"
     ],
@@ -8155,7 +8155,7 @@
   {
     "slug": "prompt-engineering-fundamentals",
     "title": "Prompt Engineering Fundamentals",
-    "summary": "Training on Prompt Engineering Fundamentals",
+    "summary": "Covers the fundamentals of writing prompts to get accurate, usable answers from a large language model.",
     "roles": [
       "leader"
     ],
@@ -8262,7 +8262,7 @@
   {
     "slug": "proofreading",
     "title": "Proofreading",
-    "summary": "Training on Proofreading",
+    "summary": "Covers proofreading a naval letter for format, spelling, and content before it goes for signature.",
     "roles": [
       "leader"
     ],
@@ -8314,7 +8314,7 @@
   {
     "slug": "rank-function",
     "title": "RANK Function",
-    "summary": "Training on RANK Function",
+    "summary": "Shows how the RANK function returns the position of a number within a list, highest or lowest first.",
     "roles": [
       "leader"
     ],
@@ -8349,7 +8349,7 @@
   {
     "slug": "readdressing",
     "title": "Readdressing",
-    "summary": "Training on Readdressing",
+    "summary": "Covers how to readdress a letter to forward it to a new addressee.",
     "roles": [
       "leader"
     ],
@@ -8508,7 +8508,7 @@
   {
     "slug": "register-for-training",
     "title": "Register for training",
-    "summary": "Training on Register for training",
+    "summary": "Walks through registering for MISSA and MISSO training.",
     "roles": [
       "leader"
     ],
@@ -8647,7 +8647,7 @@
   {
     "slug": "request-access-to-amps",
     "title": "Request Access to AMPS",
-    "summary": "Training on Request Access to AMPS",
+    "summary": "Walks through requesting an AMPS account for dependency processing.",
     "roles": [
       "leader"
     ],
@@ -8681,7 +8681,7 @@
   {
     "slug": "requesting-access-enterprise-package",
     "title": "Requesting Access Enterprise Package",
-    "summary": "Training on Requesting Access Enterprise Package",
+    "summary": "Walks through requesting access to the Cognos Analytics Enterprise package.",
     "roles": [
       "leader"
     ],
@@ -8698,7 +8698,7 @@
   {
     "slug": "requesting-access-tfas-package",
     "title": "Requesting Access TFAS Package",
-    "summary": "Training on Requesting Access TFAS Package",
+    "summary": "Walks through requesting access to the Cognos Analytics TFAS package.",
     "roles": [
       "leader"
     ],
@@ -8733,7 +8733,7 @@
   {
     "slug": "requesting-permissions-to-iaps",
     "title": "Requesting Permissions to iAPS",
-    "summary": "Training on Requesting Permissions to iAPS",
+    "summary": "Walks through requesting permissions in the Improved Awards Processing System.",
     "roles": [
       "leader"
     ],
@@ -8891,7 +8891,7 @@
   {
     "slug": "reviewer-management",
     "title": "Reviewer Management",
-    "summary": "Training on Reviewer Management",
+    "summary": "Covers adding and managing reviewers in the Inbound Interview.",
     "roles": [
       "leader"
     ],
@@ -8926,7 +8926,7 @@
   {
     "slug": "rff-advisory-notifications-ican-paan-fan-tan",
     "title": "RFF Advisory Notifications (ICAN, PAAN, FAN, TAN)",
-    "summary": "Training on RFF Advisory Notifications (ICAN, PAAN, FAN, TAN)",
+    "summary": "Explains the ICAN, PAAN, FAN, and TAN advisory notifications and what each one announces.",
     "roles": [
       "leader"
     ],
@@ -9104,7 +9104,7 @@
   {
     "slug": "scoring-and-performance-anchored-rating-scales-pars",
     "title": "Scoring and Performance Anchored Rating Scales (PARS)",
-    "summary": "Training on Scoring and Performance Anchored Rating Scales (PARS)",
+    "summary": "Explains how fitness report attributes are scored against the Performance Anchored Rating Scales.",
     "roles": [
       "leader"
     ],
@@ -9389,7 +9389,7 @@
   {
     "slug": "signature-and-copy-to-lines-with-page-numbering",
     "title": "Signature and Copy To Lines with Page Numbering",
-    "summary": "Training on Signature and Copy To Lines with Page Numbering",
+    "summary": "Covers the signature block, the Copy to line, and page numbering on a multi-page naval letter.",
     "roles": [
       "leader"
     ],
@@ -9458,7 +9458,7 @@
   {
     "slug": "skillbridge-updates",
     "title": "SkillBridge Updates",
-    "summary": "Training on SkillBridge Updates",
+    "summary": "Covers the SkillBridge updates reflected in the Outbound Interview.",
     "roles": [
       "leader"
     ],
@@ -9687,7 +9687,7 @@
   {
     "slug": "staying-current-with-rapid-technology-changes",
     "title": "Staying Current with Rapid Technology Changes",
-    "summary": "Training on Staying Current with Rapid Technology Changes",
+    "summary": "Covers habits for staying current as the software and tools used in administrative work change.",
     "roles": [
       "leader"
     ],
@@ -9777,7 +9777,7 @@
   {
     "slug": "subject-reference-and-enclosure-lines",
     "title": "Subject, Reference, and Enclosure lines",
-    "summary": "Training on Subject, Reference, and Enclosure lines",
+    "summary": "Covers the Subject, Reference, and Enclosure lines of a naval letter and how to list each one.",
     "roles": [
       "leader"
     ],
@@ -9847,7 +9847,7 @@
   {
     "slug": "sum-function",
     "title": "SUM Function",
-    "summary": "Training on SUM Function",
+    "summary": "Shows how the SUM function adds a range of numbers in Excel.",
     "roles": [
       "leader"
     ],
@@ -9864,7 +9864,7 @@
   {
     "slug": "sumif-function",
     "title": "SUMIF Function",
-    "summary": "Training on SUMIF Function",
+    "summary": "Shows how SUMIF totals only the cells in a range meeting one condition.",
     "roles": [
       "leader"
     ],
@@ -10131,7 +10131,7 @@
   {
     "slug": "template-toolbox-overview",
     "title": "Template ToolBox Overview",
-    "summary": "Training on Template ToolBox Overview",
+    "summary": "Tours the Template ToolBox and the administrative templates it holds.",
     "roles": [
       "leader"
     ],
@@ -10218,7 +10218,7 @@
   {
     "slug": "text-and-paragraphs",
     "title": "Text and Paragraphs",
-    "summary": "Training on Text and Paragraphs",
+    "summary": "Covers the text of a naval letter, from paragraph numbering and indentation to subparagraph levels.",
     "roles": [
       "leader"
     ],
@@ -10734,7 +10734,7 @@
   {
     "slug": "tracking-personnel-movement",
     "title": "Tracking Personnel Movement",
-    "summary": "Training on Tracking Personnel Movement",
+    "summary": "Works an Excel challenge building a tracker for personnel movement, using functions from the Excel series.",
     "roles": [
       "leader"
     ],
@@ -10769,7 +10769,7 @@
   {
     "slug": "transitional-assistance-management-program",
     "title": "Transitional Assistance Management Program",
-    "summary": "Training on Transitional Assistance Management Program",
+    "summary": "Explains the Transitional Assistance Management Program for health care coverage after leaving active duty.",
     "roles": [
       "leader"
     ],
@@ -10894,7 +10894,7 @@
   {
     "slug": "understanding-leave-and-liberty",
     "title": "Understanding Leave and Liberty",
-    "summary": "Training on Understanding Leave and Liberty",
+    "summary": "Explains the difference between leave and liberty and the basic rules for each.",
     "roles": [
       "leader"
     ],
@@ -11018,7 +11018,7 @@
   {
     "slug": "understanding-promotion-zones",
     "title": "Understanding Promotion Zones",
-    "summary": "Training on Understanding Promotion Zones",
+    "summary": "Explains the above, in, and below promotion zones and how a Marine falls into each.",
     "roles": [
       "leader"
     ],
@@ -11035,7 +11035,7 @@
   {
     "slug": "understanding-ptad-permissive-temporary-additional-duty-explained",
     "title": "Understanding PTAD - Permissive Temporary Additional Duty Explained",
-    "summary": "Training on Understanding PTAD - Permissive Temporary Additional Duty Explained",
+    "summary": "Explains permissive temporary additional duty, when it applies, and how it differs from leave.",
     "roles": [
       "leader"
     ],
@@ -11052,7 +11052,7 @@
   {
     "slug": "understanding-selection-numbers",
     "title": "Understanding Selection Numbers",
-    "summary": "Training on Understanding Selection Numbers",
+    "summary": "Explains selection numbers, how they set the order of promotion, and how to read yours.",
     "roles": [
       "leader"
     ],
@@ -11367,7 +11367,7 @@
   {
     "slug": "usmap-enrollment",
     "title": "USMAP Enrollment",
-    "summary": "Training on USMAP Enrollment",
+    "summary": "Walks through enrolling in the United Services Military Apprenticeship Program.",
     "roles": [
       "leader"
     ],
@@ -11402,7 +11402,7 @@
   {
     "slug": "various-location-tracking",
     "title": "Various Location Tracking",
-    "summary": "Training on Various Location Tracking",
+    "summary": "Works an Excel challenge tracking Marines across several locations, using functions from the Excel series.",
     "roles": [
       "leader"
     ],
@@ -11491,7 +11491,7 @@
   {
     "slug": "vlookup-function",
     "title": "VLOOKUP Function",
-    "summary": "Training on VLOOKUP Function",
+    "summary": "Shows how VLOOKUP finds a value in the first column of a table and returns a matching value from another column.",
     "roles": [
       "leader"
     ],
@@ -11599,7 +11599,7 @@
   {
     "slug": "what-is-a-large-language-model",
     "title": "What is a Large Language Model?",
-    "summary": "Training on What is a Large Language Model?",
+    "summary": "Explains what a large language model is, how it produces answers, and where it fits in administrative work.",
     "roles": [
       "leader"
     ],
@@ -11633,7 +11633,7 @@
   {
     "slug": "what-is-it-and-how-to-access-via-mol",
     "title": "What is it and how to access via MOL",
-    "summary": "Training on What is it and how to access via MOL",
+    "summary": "Explains what Cognos Analytics is and how to reach it through Marine Online.",
     "roles": [
       "leader"
     ],
@@ -11774,7 +11774,7 @@
   {
     "slug": "who-can-receive-your-benefits-dependent-eligibility",
     "title": "Who Can Receive Your Benefits? Dependent Eligibility",
-    "summary": "Training on Who Can Receive Your Benefits? Dependent Eligibility",
+    "summary": "Explains which dependents are eligible to receive education benefits you transfer.",
     "roles": [
       "leader"
     ],
@@ -11915,7 +11915,7 @@
   {
     "slug": "writing-counseling-statements-and-page-11-entries",
     "title": "Writing Counseling Statements and Page 11 Entries",
-    "summary": "Training on Writing Counseling Statements and Page 11 Entries",
+    "summary": "Uses a large language model to draft counseling statements and Page 11 entries you then check against policy.",
     "roles": [
       "leader"
     ],
@@ -12147,7 +12147,7 @@
   {
     "slug": "your-service-obligation-the-48-month-commitment",
     "title": "Your Service Obligation - The 48-Month Commitment",
-    "summary": "Training on Your Service Obligation - The 48-Month Commitment",
+    "summary": "Explains the 48-month additional service commitment tied to transferring your education benefits.",
     "roles": [
       "leader"
     ],
