@@ -8327,7 +8327,6 @@
     "title": "Preparing Promotion Warrants in MOL",
     "summary": "Shows you how to generate a Cpl or Sgt warrant in Prom Rec, check every line, and get it signed and delivered on time, per MCO P1400.32D and MCO 1616.1.",
     "roles": [
-      "marine",
       "admin"
     ],
     "durationSeconds": 0,
@@ -8363,7 +8362,6 @@
     "title": "Processing Approved Remedials",
     "summary": "Walks you through a remedial promotion from the commander's review in Prom Rec to the warrant dates, PR occasion, and delivery, per MARADMIN 559/23.",
     "roles": [
-      "marine",
       "admin"
     ],
     "durationSeconds": 0,
