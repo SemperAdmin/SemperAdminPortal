@@ -68,6 +68,24 @@
     "lastVerified": "2026-06-02"
   },
   {
+    "slug": "account-maintenance",
+    "title": "Account Maintenance",
+    "summary": "Keeps the GTCC hierarchy current in CitiManager, from the roster and account pull to transfers and check-out, per MCO 4600.40.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10304C876D93",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10304C876D93",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "admin-dashboard-archive-tab",
     "title": "Admin Dashboard (Archive tab)",
     "summary": "Shows you how to use the JEPES Admin Dashboard Archive tab to view approved occasions and modify them to process corrections.",
@@ -168,57 +186,6 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
-  },
-  {
-    "slug": "advance-bah-application-process-and-documentation-requirements",
-    "title": "Advance BAH - Application Process and Documentation Requirements",
-    "summary": "Walks you through the Advance BAH package, including the signed lease, utility receipts and deposit statements, and the statement of understanding.",
-    "roles": [
-      "leader"
-    ],
-    "durationSeconds": 0,
-    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=84822D964C7C",
-    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=84822D964C7C",
-    "source": {
-      "title": "Pay and Entitlements",
-      "publisher": "MCeLE",
-      "url": ""
-    },
-    "lastVerified": "2025-08-19"
-  },
-  {
-    "slug": "advance-bah-eligibility-and-authorized-uses",
-    "title": "Advance BAH - Eligibility and Authorized Uses",
-    "summary": "Explains how you qualify for Advance BAH while already receiving BAH, the 3-month limit for rental housing costs, and the 30-day window to apply.",
-    "roles": [
-      "leader"
-    ],
-    "durationSeconds": 0,
-    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=84818EE91264",
-    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=84818EE91264",
-    "source": {
-      "title": "Pay and Entitlements",
-      "publisher": "MCeLE",
-      "url": ""
-    },
-    "lastVerified": "2025-08-19"
-  },
-  {
-    "slug": "advance-bah-repayment-and-liquidation-procedures",
-    "title": "Advance BAH - Repayment and Liquidation Procedures",
-    "summary": "Covers Advance BAH repayment over 12 months, extension to 24 months with CO approval, and recoupment on vacating, PCS, or moving to government quarters.",
-    "roles": [
-      "leader"
-    ],
-    "durationSeconds": 0,
-    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=84838D95EF40",
-    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=84838D95EF40",
-    "source": {
-      "title": "Pay and Entitlements",
-      "publisher": "MCeLE",
-      "url": ""
-    },
-    "lastVerified": "2025-08-19"
   },
   {
     "slug": "advance-oha",
@@ -505,6 +472,61 @@
     "lastVerified": "2026-06-02"
   },
   {
+    "slug": "appointing-an-apc",
+    "title": "Appointing an APC",
+    "summary": "Covers who picks the Agency Program Coordinator, the training required before appointment, and the appointment letter, per MCO 4600.40.",
+    "roles": [
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10305730A6D4",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10305730A6D4",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "slug": "approved-status-report-for-the-dmm",
+    "title": "Approved Status Report for the DMM",
+    "summary": "Uses the weekly Approved Status Report to find rejects for the Debt Management Monitor and get them corrected, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10287438147E",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10287438147E",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "slug": "approved-status-report-for-the-fdta",
+    "title": "Approved Status Report for the FDTA",
+    "summary": "Finds rejects on the Approved Status Report for the Finance DTA, accounting first, with four DAI error codes, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1028803D87DC",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1028803D87DC",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "approver-management",
     "title": "Approver Management",
     "summary": "Training on Approver Management",
@@ -784,40 +806,6 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
-  },
-  {
-    "slug": "bah-rate-protection-maintaining-higher-rates",
-    "title": "BAH Rate Protection - Maintaining Higher Rates",
-    "summary": "Covers how BAH rate protection blocks cuts from area or national cost changes and promotion, resets on PCS, and holds for Reserves in continuous service.",
-    "roles": [
-      "leader"
-    ],
-    "durationSeconds": 0,
-    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8484904F64E6",
-    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=8484904F64E6",
-    "source": {
-      "title": "Pay and Entitlements",
-      "publisher": "MCeLE",
-      "url": ""
-    },
-    "lastVerified": "2025-08-20"
-  },
-  {
-    "slug": "bah-waivers-criteria-and-authorization-process",
-    "title": "BAH Waivers - Criteria and Authorization Process",
-    "summary": "Walks you through four BAH waiver types, proximity, PME/training, delayed dependent travel, and advance family travel, with proximity eligibility checks.",
-    "roles": [
-      "leader"
-    ],
-    "durationSeconds": 0,
-    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=848587F19DF2",
-    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=848587F19DF2",
-    "source": {
-      "title": "Pay and Entitlements",
-      "publisher": "MCeLE",
-      "url": ""
-    },
-    "lastVerified": "2025-08-20"
   },
   {
     "slug": "bah-waivers-location-rate",
@@ -1159,6 +1147,24 @@
       "url": ""
     },
     "lastVerified": "2026-06-02"
+  },
+  {
+    "slug": "budget-transaction-report",
+    "title": "Budget Transaction Report",
+    "summary": "Matches each entry on a two-month Budget Transaction Report, handles other organizations, and resolves and files the result, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102895AB1CBB",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102895AB1CBB",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "build-a-prompt-library-that-works",
@@ -1535,6 +1541,24 @@
     "lastVerified": "2026-12-20"
   },
   {
+    "slug": "check-in-and-check-out",
+    "title": "Check-In and Check-Out",
+    "summary": "Covers the commander's rule for DTS profiles, receiving at check-in, transfers, new profiles, and keeping profiles current, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10290BCE028E",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10290BCE028E",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "childcare-provider-travel-pilot",
     "title": "Childcare Provider Travel Pilot",
     "summary": "Covers the Childcare Provider Travel Pilot, who qualifies, what it pays, and how you build and file the claim, per JTR par. 050108 and MARADMIN 537/24.",
@@ -1888,6 +1912,26 @@
     "lastVerified": "2026-11-09"
   },
   {
+    "slug": "commander-authority-administrative-separations",
+    "title": "Commander Authority - Administrative Separations",
+    "summary": "Shows who holds separation authority by default, when an SPCMCA does not, and when a case goes above the GCMCA, per MCO 1900.16.",
+    "roles": [
+      "marine",
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=103179FD58DF",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=103179FD58DF",
+    "source": {
+      "title": "Legal",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "commander-authority-chain-of-command-vs-chains-of-authority",
     "title": "Commander Authority - Chain of Command vs Chains of Authority",
     "summary": "Separates the chain of command from the six chains of authority and shows how they split on joint staff, temporary duty, and ship, per JAGINST 5800.7G.",
@@ -1903,6 +1947,26 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
+  },
+  {
+    "slug": "commander-authority-command-investigations",
+    "title": "Commander Authority - Command Investigations",
+    "summary": "Walks through the preliminary inquiry and the convening order, then a vehicle rollover case a company commander has to decide.",
+    "roles": [
+      "marine",
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10318E629F67",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10318E629F67",
+    "source": {
+      "title": "Legal",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "commander-authority-commander-acting-by-direction-and-delegation",
@@ -1923,6 +1987,86 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
+  },
+  {
+    "slug": "commander-authority-court-martial-convening",
+    "title": "Commander Authority - Court-Martial Convening",
+    "summary": "Covers the three courts-martial, the accuser rule, and the special trial counsel, with a battalion commander charging case.",
+    "roles": [
+      "marine",
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10319A24022A",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10319A24022A",
+    "source": {
+      "title": "Legal",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "slug": "commander-authority-nonjudicial-punishment",
+    "title": "Commander Authority - Nonjudicial Punishment",
+    "summary": "Covers who imposes nonjudicial punishment, the punishment limits, and a reduction decision for a company commander.",
+    "roles": [
+      "marine",
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1032090B90F6",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1032090B90F6",
+    "source": {
+      "title": "Legal",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "slug": "commander-authority-sexual-assault-cases",
+    "title": "Commander Authority - Sexual Assault Cases",
+    "summary": "Shows what moved to the special trial counsel, the initial disposition authority, and what commanders keep for separations and boards, per MCO 1752.5.",
+    "roles": [
+      "marine",
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10321E6A741D",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10321E6A741D",
+    "source": {
+      "title": "Legal",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
+    "slug": "commander-authority-who-signs-what",
+    "title": "Commander Authority - Who Signs What",
+    "summary": "Sorts which actions a commander delegates and which stay with the commander, from leave and liberty to Page 11 entries and fitness reports.",
+    "roles": [
+      "marine",
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1032247CB922",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1032247CB922",
+    "source": {
+      "title": "Legal",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "commander-s-non-medical-assessments",
@@ -2030,6 +2174,24 @@
       "url": ""
     },
     "lastVerified": "2026-11-09"
+  },
+  {
+    "slug": "complete-traveler-information-list",
+    "title": "Complete Traveler Information List",
+    "summary": "Pulls the Complete Traveler Information List for weekly permission checks, the monthly profile check, and card settings, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10291D9A55A8",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10291D9A55A8",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "completing-marinenet-courses",
@@ -2832,6 +2994,24 @@
     "lastVerified": "2026-10-15"
   },
   {
+    "slug": "debt-management-report",
+    "title": "Debt Management Report",
+    "summary": "Tracks DTS debts from approval to notice with the weekly Debt Management Report, including day 27 and day 32, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1029327A988E",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1029327A988E",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "decorating-departing-marines-awards-and-pcs-orders",
     "title": "Decorating Departing Marines - Awards and PCS Orders",
     "summary": "Decorating Departing Marines - Awards and PCS Orders.",
@@ -2869,6 +3049,25 @@
     "lastVerified": "2026-11-09"
   },
   {
+    "slug": "delinquency-45-to-121-days",
+    "title": "Delinquency, 45 to 121 Days",
+    "summary": "Tracks a past-due GTCC balance from pre-suspension at day 45 through suspension at day 61 and the day 91 actions, per MCO 4600.40.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030656BF3EA",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030656BF3EA",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "demographics",
     "title": "Demographics",
     "summary": "Covers the three Command Profile Demographics pages, age, education, and diversity, and how to read their percentages without being misled.",
@@ -2885,6 +3084,24 @@
       "url": ""
     },
     "lastVerified": "2026-11-09"
+  },
+  {
+    "slug": "depart-status-report",
+    "title": "Depart Status Report",
+    "summary": "Covers the weekly Depart Status Report pull, reconciling with each authorizing official, and clearing weekend departures, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10294F1211D1",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10294F1211D1",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "dependency-applications-navmc-10922",
@@ -3443,6 +3660,24 @@
     "lastVerified": "2026-11-09"
   },
   {
+    "slug": "dts-roles-who-does-what",
+    "title": "DTS Roles, Who Does What",
+    "summary": "Sorts the DTS administrator, approver, and support roles, with a stalled document case, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1029270895F4",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1029270895F4",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "duplicates-when-one-marine-shows-up-twice",
     "title": "Duplicates, When One Marine Shows Up Twice",
     "summary": "Shows you how to spot a Marine listed twice in Cognos, tell a true duplicate from real history, and keep the latest row.",
@@ -3815,6 +4050,24 @@
     "lastVerified": "2024-12-29"
   },
   {
+    "slug": "finding-and-downloading-reports",
+    "title": "Finding and Downloading Reports",
+    "summary": "Walks through the DTS Report Scheduler, the four reports, the request, and downloading and filing the result, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102959CBEECE",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102959CBEECE",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "finding-canned-unit-reports-and-copying-them-to-my-content",
     "title": "Finding Canned Unit Reports and Copying Them to My Content",
     "summary": "Shows you where the canned unit reports live in Cognos Team content, how to copy one to My content, and how to treat shared folders.",
@@ -4148,6 +4401,25 @@
       "url": ""
     },
     "lastVerified": "2026-10-15"
+  },
+  {
+    "slug": "getting-a-card",
+    "title": "Getting a Card",
+    "summary": "Lists the three items on file before a GTCC application, the credit check, a routine application, and the CitiManager passcode, per MCO 4600.40.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030753464BB",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030753464BB",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "getting-started",
@@ -4996,6 +5268,25 @@
     "lastVerified": "2026-12-20"
   },
   {
+    "slug": "inspection-ready-the-gtcc-fa-checklist",
+    "title": "Inspection Ready, the GTCC FA Checklist",
+    "summary": "Prepares the APC for the GTCC functional area checklist, from people and access to worked reports, per MCO 4600.40.",
+    "roles": [
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030804C740C",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030804C740C",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "install-it-and-work-offline",
     "title": "Install It and Work Offline",
     "summary": "Installs Semper Scribe as an app, uses it with no network connection, and covers the command palette.",
@@ -5340,6 +5631,25 @@
     "lastVerified": "2026-11-09"
   },
   {
+    "slug": "ldta-oversight",
+    "title": "LDTA Oversight",
+    "summary": "Covers how the Lead Defense Travel Administrator sends appointments, keeps proof, places reviewers, and sets read-only access, per MCO 4650.39A.",
+    "roles": [
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102960B9CCCB",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=102960B9CCCB",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "leave-and-liberty-module-overview",
     "title": "Leave and Liberty Module Overview",
     "summary": "Covers the Leave and Liberty Module, from accessing it and applying for leave to checking leave balances and the approval process.",
@@ -5535,6 +5845,25 @@
       "url": ""
     },
     "lastVerified": "2026-08-08"
+  },
+  {
+    "slug": "mandatory-use-and-exemptions",
+    "title": "Mandatory Use and Exemptions",
+    "summary": "Covers who must use the GTCC, the eleven exemptions, what does not count as one, and local travel expenses, per MCO 4600.40.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10309EBA5E09",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10309EBA5E09",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "manning-document-analysis-and-shortfall-management",
@@ -6098,23 +6427,6 @@
     "lastVerified": "2024-12-29"
   },
   {
-    "slug": "missed-meals",
-    "title": "Missed Meals",
-    "summary": "Explains the missed meal exception to BAS collection, the twenty-percent threshold, the rates, and your role verifying the certification, per DoD FMR Vol 7A.",
-    "roles": [
-      "leader"
-    ],
-    "durationSeconds": 0,
-    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9912F9903926",
-    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=9912F9903926",
-    "source": {
-      "title": "Pay and Entitlements",
-      "publisher": "MCeLE",
-      "url": ""
-    },
-    "lastVerified": "2026-10-15"
-  },
-  {
     "slug": "missed-meals-getting-the-credit",
     "title": "Missed Meals - Getting the Credit",
     "summary": "Covers the four conditions for a missed meal credit, when it is barred, and the reporting path, per MCTFS PRIUM 80404 and DoD FMR Vol 7A, Ch 25.",
@@ -6150,6 +6462,25 @@
     "lastVerified": "2026-10-15"
   },
   {
+    "slug": "mission-critical-and-pcs-status",
+    "title": "Mission Critical and PCS Status",
+    "summary": "Explains mission critical and PCS status on the GTCC, who sets each one and when, with a temporary duty case, per MCO 4600.40.",
+    "roles": [
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10310442ECB3",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10310442ECB3",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "misso-vs-aau-vs-mcaat-vs-igmc-what-s-the-difference",
     "title": "MISSO vs AAU vs MCAAT vs IGMC - What's the Difference?",
     "summary": "Training on MISSO vs AAU vs MCAAT vs IGMC - What's the Difference?",
@@ -6165,6 +6496,25 @@
       "url": ""
     },
     "lastVerified": "2025-06-19"
+  },
+  {
+    "slug": "misuse-abuse-and-fraud",
+    "title": "Misuse, Abuse and Fraud",
+    "summary": "Defines GTCC misuse, abuse, and fraud, lists prohibited charges, and shows where the reports flag them, per MCO 4600.40.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10311AFE7056",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10311AFE7056",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "mmsr-resources-guide",
@@ -6784,6 +7134,25 @@
     "lastVerified": "2026-10-31"
   },
   {
+    "slug": "official-lodging-in-dts",
+    "title": "Official Lodging in DTS",
+    "summary": "Covers the change to official lodging in DTS, mandatory use, how the authorizing official sets the duty point, and non-availability.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10297958C333",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10297958C333",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "offset-function",
     "title": "OFFSET Function",
     "summary": "Training on OFFSET Function",
@@ -7195,6 +7564,24 @@
       "url": ""
     },
     "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "pending-airline-cancellation-report",
+    "title": "Pending Airline Cancellation Report",
+    "summary": "Covers the daily Pending Airline Cancellation Report pull and notifying the authorizing official before tickets cancel, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10298B83023C",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10298B83023C",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "permanent-and-expanded-permanent-limited-duty",
@@ -8344,23 +8731,6 @@
     "lastVerified": "2026-11-09"
   },
   {
-    "slug": "requesting-ipcot-travel",
-    "title": "Requesting IPCOT Travel",
-    "summary": "Training on Requesting IPCOT Travel",
-    "roles": [
-      "leader"
-    ],
-    "durationSeconds": 0,
-    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7920F8290F58",
-    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=7920F8290F58",
-    "source": {
-      "title": "Pay and Entitlements",
-      "publisher": "MCeLE",
-      "url": ""
-    },
-    "lastVerified": "2025-06-10"
-  },
-  {
     "slug": "requesting-permissions-to-iaps",
     "title": "Requesting Permissions to iAPS",
     "summary": "Training on Requesting Permissions to iAPS",
@@ -8591,6 +8961,25 @@
     "lastVerified": "2026-10-15"
   },
   {
+    "slug": "roles-from-cpm-to-cardholder",
+    "title": "Roles, From CPM to Cardholder",
+    "summary": "Walks the GTCC hierarchy from the component program manager through the commander and the APC to the supervisor and cardholder, per MCO 4600.40.",
+    "roles": [
+      "leader",
+      "commander",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031260E8542",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031260E8542",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "round-roundup-rounddown-functions",
     "title": "ROUND, ROUNDUP, ROUNDDOWN Functions",
     "summary": "Explains the syntax of the Excel ROUND, ROUNDUP, and ROUNDDOWN functions and when to use each, with Marine Corps examples such as PFT run times.",
@@ -8606,6 +8995,24 @@
       "url": ""
     },
     "lastVerified": "2025-08-18"
+  },
+  {
+    "slug": "routing-status-report",
+    "title": "Routing Status Report",
+    "summary": "Pulls the Routing Status Report on a schedule to find stuck documents and move them, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10299CE09397",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10299CE09397",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "running-a-report-and-exporting-to-excel-without-losing-leading-zeros",
@@ -9170,6 +9577,25 @@
       "url": ""
     },
     "lastVerified": "2025-09-28"
+  },
+  {
+    "slug": "split-disbursement-and-the-voucher",
+    "title": "Split Disbursement and the Voucher",
+    "summary": "Covers the split disbursement rule, what DTS fills in on the voucher, and what you add yourself, per MCO 4600.40.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=103134265708",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=103134265708",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "split-pay-option",
@@ -9876,6 +10302,25 @@
     "lastVerified": "2026-08-29"
   },
   {
+    "slug": "the-basics",
+    "title": "The Basics",
+    "summary": "Explains what the Government Travel Charge Card covers, the four layers of policy behind it, and the two kinds of account, per MCO 4600.40.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031446E3E8A",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031446E3E8A",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "the-cpg-and-strategic-context-force-design-2030-and-talent-management",
     "title": "The CPG and Strategic Context - Force Design 2030 and Talent Management",
     "summary": "Covers how the 39th CMC Planning Guidance, Force Design 2030, Talent Management 2030, and MARADMIN 034/26 drive manning and staffing decisions.",
@@ -9944,6 +10389,24 @@
       "url": ""
     },
     "lastVerified": "2026-11-09"
+  },
+  {
+    "slug": "the-five-mandatory-iba-reports",
+    "title": "The Five Mandatory IBA Reports",
+    "summary": "Covers the rule for the five mandatory individually billed account reports, starting with the account listing and activity text, per MCO 4600.40.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031563AFB02",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031563AFB02",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "the-gar-and-staffing-goals-from-asr-to-assignments",
@@ -10142,6 +10605,24 @@
       "url": ""
     },
     "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "tier-i-help-desk-and-the-escalation-path",
+    "title": "Tier I Help Desk and the Escalation Path",
+    "summary": "Shows where DTS problems go, from the Tier I and Tier II help desks to Tier III service levels, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030029B53E3",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1030029B53E3",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "tla-packets",
@@ -10775,6 +11256,24 @@
     "lastVerified": "2026-10-15"
   },
   {
+    "slug": "unsubmitted-voucher-report",
+    "title": "Unsubmitted Voucher Report",
+    "summary": "Covers the Unsubmitted Voucher Report, the voucher standard, the weekly pull, and the day-one reminder, per MCO 4650.39A.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=103013E87EF3",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=103013E87EF3",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "updating-your-own-ompf",
     "title": "Updating your own OMPF",
     "summary": "Walks you through updating your own OMPF in O-RMA, from choosing the document type and creating the batch to verifying the folder before you submit.",
@@ -10955,6 +11454,24 @@
     "lastVerified": "2026-10-15"
   },
   {
+    "slug": "vicm-monthly-reviews",
+    "title": "VICM Monthly Reviews",
+    "summary": "Explains Visa IntelliLink Compliance Management, the access and training it requires, and the monthly case review cycle, per MCO 4600.40.",
+    "roles": [
+      "admin",
+      "leader"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031609954C9",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=1031609954C9",
+    "source": {
+      "title": "Government Travel Charge Card Program",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
+  },
+  {
     "slug": "visit-board-search-and-seizure-vbss-pay",
     "title": "Visit Board Search and Seizure (VBSS) Pay",
     "summary": "Covers what VBSS pay is, who qualifies, who draws it today, and how a Marine shop handles a case it has no way to report yet, per DoD FMR Vol 7A, Ch 24.",
@@ -11005,6 +11522,25 @@
       "url": ""
     },
     "lastVerified": "2026-12-20"
+  },
+  {
+    "slug": "voucher-timelines",
+    "title": "Voucher Timelines",
+    "summary": "Covers the three DTS voucher clocks, from five days to sign and two days to review to the ten-day numbers, per MCO 4650.39A.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10302DE2027D",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10302DE2027D",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "what-are-remedial-promotions",
@@ -11624,6 +12160,25 @@
       "url": ""
     },
     "lastVerified": "2025-09-28"
+  },
+  {
+    "slug": "zero-dollar-vouchers",
+    "title": "Zero-Dollar Vouchers",
+    "summary": "Shows when to cancel or zero a DTS authorization, how to build the zero-dollar voucher, and how to label and route it, per MARADMIN 359/25.",
+    "roles": [
+      "marine",
+      "leader",
+      "admin"
+    ],
+    "durationSeconds": 0,
+    "videoUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10303B3B1FB9",
+    "mceleUrl": "https://portal.mcele.usmc.mil/content/mcele-portal/en/media/detail.html?Id=10303B3B1FB9",
+    "source": {
+      "title": "Defense Travel System",
+      "publisher": "MCeLE",
+      "url": ""
+    },
+    "lastVerified": "2026-12-27"
   },
   {
     "slug": "zero-shot-prompting",

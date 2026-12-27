@@ -29,7 +29,7 @@ since local paths leak developer environment detail into a public repo.
 
 Usage:
     VANGUARD_DB=/path/to/vanguard.db python scripts/sync-videos.py
-    python scripts/sync-videos.py --db "E:\\Videos\\...\\vanguard.db" --dry-run
+    python scripts/sync-videos.py --db "D:\\Videos\\...\\vanguard.db" --dry-run
     python scripts/sync-videos.py --prune      # drop entries with no DB row
     python scripts/sync-videos.py --check      # audit only, exit 1 on drift
 

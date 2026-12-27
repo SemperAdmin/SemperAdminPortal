@@ -266,8 +266,10 @@ the previous run. The generator never removes a page it did not create, so
 hand-authored pages outside the catalog stay put.
 
 Thumbnails are a separate step. `npm run sync:thumbnails` copies from
-`THUMBNAILS_SRC`, defaulting to `E:\Videos\Photos\Thumbnails`. Convention is
-`public/thumbnails/<Series>/<Exact Video Title>.jpg`. When the source is absent
+`THUMBNAILS_SRC`, defaulting to `D:\Videos\Photos\Thumbnails`. Convention is
+`public/thumbnails/<Series>/<Exact Video Title>.jpg`. The E: copies of the
+Vanguard database and thumbnails are no longer current. Both moved to D: on
+2026-12-27. When the source is absent
 the script rebuilds from whatever already sits in `public/thumbnails` and exits
 0, so a missing source degrades quietly rather than failing.
 
