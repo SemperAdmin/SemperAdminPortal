@@ -115,7 +115,7 @@ export const MARINES_CATEGORIES: MarinesCategory[] = [
     slug: "enterprise-ai-data-software-platforms",
     label: "Enterprise AI, Data, and Software Platforms",
     shortLabel: "Enterprise Platforms",
-    description: "Enterprise SI, data, and software baseline per MARADMIN 325/26. Announces the ADS Information Resource Manual (IRM). Six platforms: War Data Platform, Maven Smart System, GenAI.mil, LCAP, Local Development and Data Science Environment, TAK. Enterprise data across manpower, readiness, logistics, financial. FAM coordination and quarterly portfolio-management assessment.",
+    description: "Enterprise SI, data, and software baseline per MARADMIN 325/26 and MARADMIN 591/26, which released Version 2.0 of the Information Resource Manual (IRM). Six platforms: War Data Platform, Maven Smart System, GenAI.mil, LCAP, Local Development and Data Science Environment, TAK. Enterprise data across manpower, readiness, logistics, financial. FAM coordination and quarterly portfolio-management assessment.",
     icon: "Star",
     pageType: "leaf",
   },
@@ -517,6 +517,14 @@ export const MARINES_CATEGORIES: MarinesCategory[] = [
     shortLabel: "SOFA",
     description: "Status of Forces Agreements. When U.S. has primary jurisdiction vs host nation. Common OCONUS legal concerns (Japan, Korea, Germany, etc.). Pre-departure legal briefings. What to do if arrested overseas. Per MCO 5800.16 Vol 16 and applicable SOFAs.",
     icon: "LifeBuoy",
+    pageType: "leaf",
+  },
+  {
+    slug: "barracks-room-standards",
+    label: "Barracks Room Standards and Repairs",
+    shortLabel: "Barracks",
+    description: "What a barracks room must have, repair timelines, the right to refuse an uninhabitable room, and Request Mast. Per MARADMIN 546/26.",
+    icon: "Home",
     pageType: "leaf",
   },
   {
@@ -1987,6 +1995,7 @@ export const MARINES_PARENT_GROUPS: MarinesParentGroup[] = [
     icon: "Truck",
     // Children listed in alphabetical order by label (case-insensitive).
     children: [
+      "barracks-room-standards",
       "childcare-provider-travel",
       "dislocation-allowance",
       "household-goods-and-ppm",

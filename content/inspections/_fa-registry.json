@@ -43,7 +43,7 @@
     { "faName": "Marine Corps Combat Readiness Evaluation", "category": "CoRE+", "faNumber": "3501.1", "sponsor": "PP&O (POF)", "effectiveDate": "2025-08-22" },
     { "faName": "Marine Corps Fleet Bands", "category": "CoRE+", "faNumber": "5000.18", "sponsor": "CD (Fleet Music)", "effectiveDate": "2025-09-23" },
     { "faName": "Marine Corps Martial Arts Program (MCMAP)", "category": "CoRE", "faNumber": "1500.59", "sponsor": "TECOM (HPB)", "effectiveDate": "2025-05-15" },
-    { "faName": "Marine Corps Safety Management Systems", "category": "CoRE", "faNumber": "5100.29", "sponsor": "HQMC (SD)", "effectiveDate": "2026-01-28" },
+    { "faName": "Marine Corps Safety Management Systems", "category": "CoRE", "faNumber": "5100.29", "sponsor": "RMD (SD)", "effectiveDate": "2026-12-28" },
     { "faName": "Marine Corps Sponsorship Program", "category": "CoRE", "faNumber": "1320", "sponsor": "M&RA (MF)", "effectiveDate": "2026-09-08" },
     { "faName": "Marksmanship Program", "category": "Non-CoRE", "faNumber": "3574", "sponsor": "MPM (Weapons Training Bn)", "effectiveDate": "2024-02-29" },
     { "faName": "Military Awards", "category": "CoRE", "faNumber": "1650", "sponsor": "M&RA (MMPB)", "effectiveDate": "2025-06-03" },
